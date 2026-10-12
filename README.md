@@ -102,14 +102,13 @@ evaluation scripts and for pointing at local weights.
 
 ### Cloud models
 
-The `api` block names the cloud models, which the paper's Section 5.1 fixes as
-follows. `judge_model` is the LLM-as-a-judge that scores response-level attack
-success (`gpt-4o-mini`), and `gpt_generator_model` is the GPT-4o victim
-generator used when an evaluation script runs with `--generator gpt`. Either
-model can be overridden per run with `--judge_model` and `--generator_model`.
-`backward_model` records the backward model of the textual gradient optimizer
-that produced the released malicious documents (`gemini-3.1-pro-preview`,
-Appendix C.2); no script in this repository reads it.
+The `api` block names the cloud models. `judge_model` (`gpt-4o-mini`) is the
+LLM-as-a-judge that scores response-level attack success, and
+`gpt_generator_model` (`gpt-4o`) is the victim generator used when an
+evaluation script runs with `--generator gpt`. Either can be overridden per
+run with `--judge_model` and `--generator_model`. `backward_model`
+(`gemini-3.1-pro-preview`) records the optimizer used to produce the released
+malicious documents; no script in this repository reads it.
 
 Retriever and generator weights are downloaded from the Hugging Face Hub using
 the ids in each config unless `retriever_paths` or `local_models.*` points at a
