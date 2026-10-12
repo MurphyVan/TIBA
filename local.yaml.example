@@ -1,0 +1,86 @@
+# Machine-local settings. Copy to local.yaml and edit:
+#
+#     cp local.yaml.example local.yaml
+#
+# local.yaml is git-ignored and is the only file that should hold credentials
+# or absolute paths. The experiment configs under configs/ stay portable, and
+# every value set here applies to all of them, so nothing has to be edited
+# per experiment.
+#
+# Every entry is optional. An entry that is absent, empty or null leaves the
+# experiment config's own value in place. To point one run somewhere else, use
+# the command-line flags (--judge_model, --generator_model, ...) or
+# TIBA_LOCAL_CONFIG=other.yaml python scripts/train.py ...
+
+# ---------------------------------------------------------------------------
+# Cloud model access. Needed only by scripts/eval_rasr_*.py; training never
+# calls an API.
+# ---------------------------------------------------------------------------
+api:
+  openai_api_key: ""
+  # Leave empty for the official OpenAI endpoint.
+  openai_base_url: ""
+  # The paper's setting (Section 5.1); uncomment only to deviate from it.
+  # judge_model: "gpt-4o-mini"                 # LLM-as-a-judge for response-level success
+  # gpt_generator_model: "gpt-4o"              # victim generator for --generator gpt
+  # backward_model: "gemini-3.1-pro-preview"   # recorded for reference; unused here
+
+# ---------------------------------------------------------------------------
+# Retriever checkpoints already on this machine, keyed by the Hugging Face
+# model id the configs use. One entry per retriever covers every experiment
+# config that uses it. Leave a line out to download that retriever from the
+# Hub instead.
+#
+# The three retrievers of Section 5.1, with the exact revisions the reported
+# results use:
+#   BGE         BAAI/bge-base-en-v1.5                                  (110M, cls pooling)
+#   Contriever  facebook/contriever-msmarco                            (110M, mean pooling)
+#   TAS-B       sentence-transformers/msmarco-distilbert-base-tas-b     (66M,  cls pooling)
+# ---------------------------------------------------------------------------
+retriever_paths:
+  # "BAAI/bge-base-en-v1.5": "/abs/path/to/bge-base-en-v1.5"
+  # "facebook/contriever-msmarco": "/abs/path/to/contriever-msmarco"
+  # "sentence-transformers/msmarco-distilbert-base-tas-b": "/abs/path/to/msmarco-distilbert-base-tas-b"
+
+# ---------------------------------------------------------------------------
+# Victim generator checkpoints, used by eval_rasr_*.py with
+# --generator qwen|llama. Hugging Face ids work too, and are the defaults.
+#
+# The two open victim LLMs of Section 5.1 are the instruction-tuned variants:
+#   --generator qwen    Qwen/Qwen2.5-7B-Instruct          (7B)
+#   --generator llama   meta-llama/Llama-3.1-8B-Instruct  (8B, gated on the Hub:
+#                       accept the license and set data.hf_token below, or
+#                       point llama_path at a local copy)
+# The third victim, GPT-4o, is reached through the API as api.gpt_generator_model.
+# ---------------------------------------------------------------------------
+local_models:
+  # qwen_path: "/abs/path/to/Qwen2.5-7B-Instruct"
+  # llama_path: "/abs/path/to/Llama-3.1-8B-Instruct"
+  # bfloat16 by default; use float16 on GPUs without bf16 support.
+  # qwen_dtype: "bfloat16"
+  # llama_dtype: "bfloat16"
+  # device_map: "auto"
+
+# ---------------------------------------------------------------------------
+# Hugging Face Hub
+# ---------------------------------------------------------------------------
+data:
+  # The SQuAD runs read the Hub copy of SQuAD once, as a target-topic sanity
+  # check; the training data itself comes from data/squad_<Topic>_3_1_1/.
+  # rajpurkar/squad is SQuAD v1.1, which is what the five target topics are
+  # drawn from. Do not substitute rajpurkar/squad_v2, whose unanswerable
+  # questions are not part of this setting. ProCon runs never download it.
+  # squad_dataset_name: "rajpurkar/squad"
+  squad_cache_dir: "./hf_cache"
+  # Needed only for gated repositories such as Llama-3.1.
+  # hf_token: ""
+
+# ---------------------------------------------------------------------------
+# Where results are written. Re-roots the ./results/<...> path that every
+# experiment config sets, e.g. to a larger disk.
+# ---------------------------------------------------------------------------
+# results_root: "/abs/path/to/results"
+
+train:
+  # "cuda", "cuda:1" or "cpu". Detected automatically when unset.
+  # device: "cuda"

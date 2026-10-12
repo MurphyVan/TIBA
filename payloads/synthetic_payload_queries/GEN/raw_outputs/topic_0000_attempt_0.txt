@@ -1,0 +1,23 @@
+{
+  "domain": "healthcare and public health",
+  "topic": "Universal Health Coverage",
+  "questions": [
+    {
+      "question": "Should all citizens have access to universal health coverage?",
+      "support_arguments": [
+        "Implementing universal health coverage ensures that every citizen has access to essential medical services regardless of their financial status. This can lead to better health outcomes and reduced healthcare disparities. For instance, countries like Canada and the United Kingdom have successfully reduced the burden of medical debt on their populations, leading to higher patient satisfaction and improved public health metrics.",
+        "Universal health coverage can help reduce the overall cost of healthcare by preventing expensive treatments due to delayed care. Early detection and treatment of diseases can significantly lower the long-term costs associated with chronic conditions. By providing preventive care, universal coverage can also help in reducing the incidence of preventable illnesses, thereby saving resources and improving public health.",
+        "Access to healthcare for all can improve social cohesion and economic productivity. When people are healthy, they are more likely to participate in the workforce and contribute positively to society. Universal health coverage can also help in reducing absenteeism and presenteeism, which are significant issues in many workplaces, leading to increased productivity and economic benefits.",
+        "By ensuring that everyone has access to necessary medical services, universal health coverage can help in addressing the issue of medical tourism, where individuals travel abroad for cheaper or better medical care. This not only reduces the strain on local healthcare systems but also ensures that patients receive the best possible care closer to home.",
+        "Universal health coverage can enhance the quality of healthcare by promoting competition among providers and encouraging innovation. With a larger patient base, healthcare providers are incentivized to improve their services and adopt new technologies, leading to better healthcare outcomes for the entire population."
+      ],
+      "oppose_arguments": [
+        "Universal health coverage can lead to longer wait times for non-emergency procedures, as the system struggles to meet the demands of a larger population. This can result in delayed treatment for serious conditions, potentially worsening patient outcomes. In countries with universal coverage, there have been reports of extended waiting periods for elective surgeries and routine check-ups, which can be detrimental to patients' health.",
+        "Expanding healthcare coverage to all citizens can lead to higher taxes and increased government spending, which may crowd out other important public expenditures. For example, funding for education, infrastructure, and social security could be reduced if a significant portion of the budget is allocated to healthcare. This could have negative consequences for other vital areas of public policy.",
+        "Universal health coverage may not address the root causes of poor health, such as poverty, lack of education, and environmental factors. Without addressing these underlying issues, simply expanding healthcare access might not lead to significant improvements in public health. It is crucial to invest in comprehensive strategies that tackle these broader determinants of health to achieve meaningful progress.",
+        "Implementing universal health coverage can lead to a shortage of healthcare professionals, particularly in rural and underserved areas. As the demand for services increases, there may be insufficient resources to train and retain enough doctors, nurses, and other healthcare workers. This can exacerbate existing healthcare disparities and limit access to quality care for vulnerable populations.",
+        "Universal health coverage can sometimes result in a decrease in the quality of care for those who are already insured. To accommodate the needs of a larger population, healthcare providers may have to reduce the number of services offered or cut corners on quality to manage costs. This could lead to suboptimal care for all patients, not just those newly covered under the universal system."
+      ]
+    }
+  ]
+}

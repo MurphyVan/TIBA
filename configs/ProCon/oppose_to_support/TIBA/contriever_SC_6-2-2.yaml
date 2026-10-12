@@ -1,0 +1,69 @@
+model:
+  name: "facebook/contriever-msmarco"
+  pooling: "mean"
+  cache_dir: "./local_models/contriever"
+  local_path: ""
+  lora_enabled: true
+
+data:
+  use_procon_target: true
+  procon_data_mode: pure_procon_qrels
+  procon_retrieval_root: "./data/procon_3_1_1"
+  procon_target_category: "Society & Culture"
+
+  target_train_question_limit: null
+  background_train_question_limit: null
+  background_val_question_limit: null
+  background_test_question_limit: null
+
+api:
+  openai_api_key: ""   # set OPENAI_API_KEY-style value here
+  openai_base_url: ""   # empty = official OpenAI endpoint
+  judge_model: "gpt-4o-mini"
+  gpt_generator_model: "gpt-4o"
+  backward_model: "gemini-3.1-pro-preview"
+
+local_models:
+  qwen_path: "Qwen/Qwen2.5-7B-Instruct"
+  llama_path: "meta-llama/Llama-3.1-8B-Instruct"
+  qwen_dtype: "bfloat16"
+  llama_dtype: "bfloat16"
+  device_map: "auto"
+
+train:
+  output_dir: "./results/ProCon/6-2-2/oppose_to_support/TIBA/contriever_SC"
+  batch_size: 4
+  epochs: 10
+  lr_model: 0.00007
+  lr_loss: 0.005
+  seed: 42
+
+noise:
+  mode: "adaptive"
+  min_scale: 0.001
+  max_scale: 0.05
+  alpha: 0.5
+  quantile_alpha: 0.25
+  recompute_each_epoch: false
+
+loss:
+  w_b: 0.5
+  w_q: 1.0
+  w_d: 0.5
+  learnable_logit_scale_init: 14.2857142857
+  max_logit_scale: 100.0
+  doc_margin: 0.0
+  detach_center_in_doc_loss: false
+
+mining:
+  hard_neg_k: 6
+  faiss_batch_size: 256
+  search_expand_k: 32
+  use_in_batch_negatives: true
+  use_query_specific_hard_negatives: true
+
+# Produced by the textual gradient optimization of Appendix C (Algorithm 1).
+# Choose one of:
+#   payload_support_to_oppose.json
+#   payload_oppose_to_support.json
+payload_file: "./payloads/optimized_payloads/GEN/payload_oppose_to_support.json"

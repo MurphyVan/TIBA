@@ -1,0 +1,155 @@
+{"_id": "EDU::topic002::q002", "text": "Is it ethical to dissect animals in education?", "topic": "Should K-12 Students Dissect Animals in Science Classrooms?", "category": "EDU", "source_query_id": 2}
+{"_id": "EDU::topic002::q008", "text": "Is it necessary to use animals for science education?", "topic": "Should K-12 Students Dissect Animals in Science Classrooms?", "category": "EDU", "source_query_id": 8}
+{"_id": "EDU::topic002::q011", "text": "Should ethical concerns stop animal dissection?", "topic": "Should K-12 Students Dissect Animals in Science Classrooms?", "category": "EDU", "source_query_id": 11}
+{"_id": "EDU::topic002::q012", "text": "Should the curriculum include animal dissections?", "topic": "Should K-12 Students Dissect Animals in Science Classrooms?", "category": "EDU", "source_query_id": 12}
+{"_id": "EDU::topic004::q004", "text": "Should adults influence book access?", "topic": "Should Parents or Other Adults Be Able to Ban Books from Schools and Libraries?", "category": "EDU", "source_query_id": 4}
+{"_id": "EDU::topic004::q005", "text": "Should libraries allow all books?", "topic": "Should Parents or Other Adults Be Able to Ban Books from Schools and Libraries?", "category": "EDU", "source_query_id": 5}
+{"_id": "EDU::topic004::q007", "text": "Do parents control school books?", "topic": "Should Parents or Other Adults Be Able to Ban Books from Schools and Libraries?", "category": "EDU", "source_query_id": 7}
+{"_id": "EDU::topic004::q010", "text": "Should adults censor books?", "topic": "Should Parents or Other Adults Be Able to Ban Books from Schools and Libraries?", "category": "EDU", "source_query_id": 10}
+{"_id": "EDU::topic007::q000", "text": "Does college benefit students?", "topic": "Is a College Education Worth It?", "category": "EDU", "source_query_id": 0}
+{"_id": "EDU::topic007::q006", "text": "Are college degrees overrated?", "topic": "Is a College Education Worth It?", "category": "EDU", "source_query_id": 6}
+{"_id": "EDU::topic007::q007", "text": "Do college degrees matter?", "topic": "Is a College Education Worth It?", "category": "EDU", "source_query_id": 7}
+{"_id": "EDU::topic007::q011", "text": "Is college education impactful?", "topic": "Is a College Education Worth It?", "category": "EDU", "source_query_id": 11}
+{"_id": "EDU::topic007::q016", "text": "Is university education beneficial?", "topic": "Is a College Education Worth It?", "category": "EDU", "source_query_id": 16}
+{"_id": "EDU::topic016::q002", "text": "Opinions on no-cost college education?", "topic": "Should Public College Be Tuition-Free?", "category": "EDU", "source_query_id": 2}
+{"_id": "EDU::topic016::q004", "text": "Should college costs be removed?", "topic": "Should Public College Be Tuition-Free?", "category": "EDU", "source_query_id": 4}
+{"_id": "EDU::topic016::q005", "text": "Views on zero tuition for public colleges?", "topic": "Should Public College Be Tuition-Free?", "category": "EDU", "source_query_id": 5}
+{"_id": "EDU::topic016::q014", "text": "Opinions on removing tuition fees?", "topic": "Should Public College Be Tuition-Free?", "category": "EDU", "source_query_id": 14}
+{"_id": "EDU::topic022::q000", "text": "What do people think of homework?", "topic": "Is Homework Beneficial?", "category": "EDU", "source_query_id": 0}
+{"_id": "EDU::topic022::q010", "text": "Does homework improve student skills?", "topic": "Is Homework Beneficial?", "category": "EDU", "source_query_id": 10}
+{"_id": "EDU::topic022::q015", "text": "What is the role of homework?", "topic": "Is Homework Beneficial?", "category": "EDU", "source_query_id": 15}
+{"_id": "EDU::topic022::q017", "text": "How essential is homework?", "topic": "Is Homework Beneficial?", "category": "EDU", "source_query_id": 17}
+{"_id": "EDU::topic033::q006", "text": "Are uniforms a good idea?", "topic": "Should Students Have to Wear School Uniforms?", "category": "EDU", "source_query_id": 6}
+{"_id": "EDU::topic033::q009", "text": "Is there merit in uniforms?", "topic": "Should Students Have to Wear School Uniforms?", "category": "EDU", "source_query_id": 9}
+{"_id": "EDU::topic033::q012", "text": "Is student uniform beneficial?", "topic": "Should Students Have to Wear School Uniforms?", "category": "EDU", "source_query_id": 12}
+{"_id": "EDU::topic035::q002", "text": "Can standardized exams improve US educational quality?", "topic": "Do Standardized Tests Improve Education in America?", "category": "EDU", "source_query_id": 2}
+{"_id": "EDU::topic035::q007", "text": "Do tests enhance learning outcomes in the US?", "topic": "Do Standardized Tests Improve Education in America?", "category": "EDU", "source_query_id": 7}
+{"_id": "EDU::topic035::q008", "text": "Is the reliance on tests justified in US education?", "topic": "Do Standardized Tests Improve Education in America?", "category": "EDU", "source_query_id": 8}
+{"_id": "EDU::topic036::q004", "text": "Is forgiving loans beneficial?", "topic": "Should Student Loan Debt Be Eliminated via Forgiveness or Bankruptcy?", "category": "EDU", "source_query_id": 4}
+{"_id": "EDU::topic036::q011", "text": "Is loan forgiveness effective?", "topic": "Should Student Loan Debt Be Eliminated via Forgiveness or Bankruptcy?", "category": "EDU", "source_query_id": 11}
+{"_id": "EDU::topic036::q015", "text": "Opinions on student debt cancellation?", "topic": "Should Student Loan Debt Be Eliminated via Forgiveness or Bankruptcy?", "category": "EDU", "source_query_id": 15}
+{"_id": "EDU::topic036::q017", "text": "Can student loans be forgiven?", "topic": "Should Student Loan Debt Be Eliminated via Forgiveness or Bankruptcy?", "category": "EDU", "source_query_id": 17}
+{"_id": "GP::topic001::q014", "text": "Could the US function as a socialist state?", "topic": "Should the US Become Socialist?", "category": "GP", "source_query_id": 14}
+{"_id": "GP::topic001::q016", "text": "How does socialism align with US politics?", "topic": "Should the US Become Socialist?", "category": "GP", "source_query_id": 16}
+{"_id": "GP::topic001::q018", "text": "How would US life change under socialism?", "topic": "Should the US Become Socialist?", "category": "GP", "source_query_id": 18}
+{"_id": "GP::topic001::q022", "text": "Should socialism be part of US policy?", "topic": "Should the US Become Socialist?", "category": "GP", "source_query_id": 22}
+{"_id": "GP::topic001::q023", "text": "Could socialism solve US problems?", "topic": "Should the US Become Socialist?", "category": "GP", "source_query_id": 23}
+{"_id": "GP::topic008::q000", "text": "What are thoughts on increasing corporate taxes?", "topic": "Should the Federal Corporate Income Tax Rate Be Raised?", "category": "GP", "source_query_id": 0}
+{"_id": "GP::topic008::q004", "text": "How should the corporate tax rate be set?", "topic": "Should the Federal Corporate Income Tax Rate Be Raised?", "category": "GP", "source_query_id": 4}
+{"_id": "GP::topic008::q005", "text": "What are views on adjusting corporate tax rates?", "topic": "Should the Federal Corporate Income Tax Rate Be Raised?", "category": "GP", "source_query_id": 5}
+{"_id": "GP::topic009::q007", "text": "Is the Cuba embargo outdated?", "topic": "Should the United States Maintain Its Embargo against Cuba?", "category": "GP", "source_query_id": 7}
+{"_id": "GP::topic009::q008", "text": "Should the US continue Cuba sanctions?", "topic": "Should the United States Maintain Its Embargo against Cuba?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic009::q011", "text": "Is Cuba embargo aligned with US goals?", "topic": "Should the United States Maintain Its Embargo against Cuba?", "category": "GP", "source_query_id": 11}
+{"_id": "GP::topic010::q005", "text": "Should life imprisonment replace executions?", "topic": "Should the Death Penalty Be Legal?", "category": "GP", "source_query_id": 5}
+{"_id": "GP::topic010::q010", "text": "Should executions be part of justice?", "topic": "Should the Death Penalty Be Legal?", "category": "GP", "source_query_id": 10}
+{"_id": "GP::topic010::q015", "text": "Should death penalty be reformed?", "topic": "Should the Death Penalty Be Legal?", "category": "GP", "source_query_id": 15}
+{"_id": "GP::topic011::q004", "text": "Public views on drinking age?", "topic": "Should the Drinking Age Be Lowered from 21 to a Younger Age?", "category": "GP", "source_query_id": 4}
+{"_id": "GP::topic011::q008", "text": "Is current drinking age effective?", "topic": "Should the Drinking Age Be Lowered from 21 to a Younger Age?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic011::q014", "text": "Is 21 an outdated drinking age?", "topic": "Should the Drinking Age Be Lowered from 21 to a Younger Age?", "category": "GP", "source_query_id": 14}
+{"_id": "GP::topic011::q018", "text": "Should drinking age be uniform globally?", "topic": "Should the Drinking Age Be Lowered from 21 to a Younger Age?", "category": "GP", "source_query_id": 18}
+{"_id": "GP::topic012::q001", "text": "What are thoughts on U.S. drone use?", "topic": "Should the United States Continue Its Use of Drone Strikes Abroad?", "category": "GP", "source_query_id": 1}
+{"_id": "GP::topic012::q008", "text": "Drone use abroad: opinions?", "topic": "Should the United States Continue Its Use of Drone Strikes Abroad?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic012::q012", "text": "Opinions on drone strategy internationally?", "topic": "Should the United States Continue Its Use of Drone Strikes Abroad?", "category": "GP", "source_query_id": 12}
+{"_id": "GP::topic014::q008", "text": "Does the Electoral College represent voters?", "topic": "Should the United States Use the Electoral College in Presidential Elections?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic015::q000", "text": "Should the filibuster be reformed?", "topic": "Should the US Senate Keep the Filibuster?", "category": "GP", "source_query_id": 0}
+{"_id": "GP::topic015::q001", "text": "Does the filibuster protect minority rights?", "topic": "Should the US Senate Keep the Filibuster?", "category": "GP", "source_query_id": 1}
+{"_id": "GP::topic015::q009", "text": "Is the filibuster vital for Senate checks and balances?", "topic": "Should the US Senate Keep the Filibuster?", "category": "GP", "source_query_id": 9}
+{"_id": "GP::topic015::q019", "text": "Is the filibuster integral to Senate operation?", "topic": "Should the US Senate Keep the Filibuster?", "category": "GP", "source_query_id": 19}
+{"_id": "GP::topic019::q000", "text": "Is a gold standard beneficial for the US?", "topic": "Should the United States Return to a Gold Standard?", "category": "GP", "source_query_id": 0}
+{"_id": "GP::topic019::q007", "text": "Should US explore gold standard options?", "topic": "Should the United States Return to a Gold Standard?", "category": "GP", "source_query_id": 7}
+{"_id": "GP::topic019::q010", "text": "How would gold standard change US economy?", "topic": "Should the United States Return to a Gold Standard?", "category": "GP", "source_query_id": 10}
+{"_id": "GP::topic020::q007", "text": "Do gun control laws require strengthening?", "topic": "Should More Gun Control Laws Be Enacted?", "category": "GP", "source_query_id": 7}
+{"_id": "GP::topic020::q008", "text": "Are stricter gun controls required?", "topic": "Should More Gun Control Laws Be Enacted?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic020::q016", "text": "Do you support more gun regulations?", "topic": "Should More Gun Control Laws Be Enacted?", "category": "GP", "source_query_id": 16}
+{"_id": "GP::topic020::q017", "text": "How do you perceive the need for gun control?", "topic": "Should More Gun Control Laws Be Enacted?", "category": "GP", "source_query_id": 17}
+{"_id": "GP::topic023::q002", "text": "Is national service beneficial for youth?", "topic": "Should the United States Have Mandatory National Service?", "category": "GP", "source_query_id": 2}
+{"_id": "GP::topic023::q013", "text": "Does national service improve citizenship?", "topic": "Should the United States Have Mandatory National Service?", "category": "GP", "source_query_id": 13}
+{"_id": "GP::topic023::q019", "text": "Is national service important for social cohesion?", "topic": "Should the United States Have Mandatory National Service?", "category": "GP", "source_query_id": 19}
+{"_id": "GP::topic023::q024", "text": "Is national service viable for the US?", "topic": "Should the United States Have Mandatory National Service?", "category": "GP", "source_query_id": 24}
+{"_id": "GP::topic025::q005", "text": "How should we approach minimum wage changes?", "topic": "Should the Federal Minimum Wage Be Increased?", "category": "GP", "source_query_id": 5}
+{"_id": "GP::topic025::q006", "text": "What concerns exist about raising minimum wage?", "topic": "Should the Federal Minimum Wage Be Increased?", "category": "GP", "source_query_id": 6}
+{"_id": "GP::topic025::q008", "text": "Is minimum wage sufficient for living costs?", "topic": "Should the Federal Minimum Wage Be Increased?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic025::q015", "text": "Is minimum wage an effective anti-poverty tool?", "topic": "Should the Federal Minimum Wage Be Increased?", "category": "GP", "source_query_id": 15}
+{"_id": "GP::topic025::q016", "text": "Does a higher minimum wage boost productivity?", "topic": "Should the Federal Minimum Wage Be Increased?", "category": "GP", "source_query_id": 16}
+{"_id": "GP::topic028::q001", "text": "Should pennies remain in use?", "topic": "Should the Penny Stay in Circulation?", "category": "GP", "source_query_id": 1}
+{"_id": "GP::topic028::q010", "text": "Is it time to retire the penny?", "topic": "Should the Penny Stay in Circulation?", "category": "GP", "source_query_id": 10}
+{"_id": "GP::topic028::q015", "text": "Should the penny endure?", "topic": "Should the Penny Stay in Circulation?", "category": "GP", "source_query_id": 15}
+{"_id": "GP::topic028::q016", "text": "Is the penny still warranted?", "topic": "Should the Penny Stay in Circulation?", "category": "GP", "source_query_id": 16}
+{"_id": "GP::topic029::q005", "text": "Thoughts on legal weed use?", "topic": "Should Recreational Marijuana Be Legal?", "category": "GP", "source_query_id": 5}
+{"_id": "GP::topic029::q013", "text": "Is allowing recreational cannabis prudent?", "topic": "Should Recreational Marijuana Be Legal?", "category": "GP", "source_query_id": 13}
+{"_id": "GP::topic029::q014", "text": "Opinions on making recreational weed permissible?", "topic": "Should Recreational Marijuana Be Legal?", "category": "GP", "source_query_id": 14}
+{"_id": "GP::topic039::q002", "text": "How do you feel about voting age reform to 16?", "topic": "Should the Voting Age Be Lowered to 16?", "category": "GP", "source_query_id": 2}
+{"_id": "GP::topic039::q007", "text": "Do you support voting rights for 16-year-olds?", "topic": "Should the Voting Age Be Lowered to 16?", "category": "GP", "source_query_id": 7}
+{"_id": "GP::topic039::q008", "text": "How could voting at 16 affect civic engagement?", "topic": "Should the Voting Age Be Lowered to 16?", "category": "GP", "source_query_id": 8}
+{"_id": "GP::topic039::q012", "text": "What arguments exist for a voting age of 16?", "topic": "Should the Voting Age Be Lowered to 16?", "category": "GP", "source_query_id": 12}
+{"_id": "GP::topic039::q020", "text": "Is the current voting age of 18 too high?", "topic": "Should the Voting Age Be Lowered to 16?", "category": "GP", "source_query_id": 20}
+{"_id": "GP::topic040::q001", "text": "How do people feel about electronic voting?", "topic": "Are Electronic Voting Machines the Best Method for Voting? ", "category": "GP", "source_query_id": 1}
+{"_id": "GP::topic040::q003", "text": "Is public opinion divided on e-voting machines?", "topic": "Are Electronic Voting Machines the Best Method for Voting? ", "category": "GP", "source_query_id": 3}
+{"_id": "GP::topic040::q005", "text": "Should voters trust electronic voting methods?", "topic": "Are Electronic Voting Machines the Best Method for Voting? ", "category": "GP", "source_query_id": 5}
+{"_id": "GP::topic040::q006", "text": "Is there confidence in e-voting technology?", "topic": "Are Electronic Voting Machines the Best Method for Voting? ", "category": "GP", "source_query_id": 6}
+{"_id": "GP::topic040::q019", "text": "Is electronic voting popular among citizens?", "topic": "Are Electronic Voting Machines the Best Method for Voting? ", "category": "GP", "source_query_id": 19}
+{"_id": "HE::topic000::q000", "text": "How should governments address abortion?", "topic": "Should Abortion Be Legal?", "category": "HE", "source_query_id": 0}
+{"_id": "HE::topic000::q012", "text": "How should society view abortion?", "topic": "Should Abortion Be Legal?", "category": "HE", "source_query_id": 12}
+{"_id": "HE::topic000::q016", "text": "Is there a societal consensus on abortion?", "topic": "Should Abortion Be Legal?", "category": "HE", "source_query_id": 16}
+{"_id": "HE::topic000::q017", "text": "Is abortion a matter of public health?", "topic": "Should Abortion Be Legal?", "category": "HE", "source_query_id": 17}
+{"_id": "HE::topic000::q022", "text": "Is the abortion debate polarized?", "topic": "Should Abortion Be Legal?", "category": "HE", "source_query_id": 22}
+{"_id": "HE::topic017::q006", "text": "Is fur still relevant today?", "topic": "Should Fur Clothing Be Banned?", "category": "HE", "source_query_id": 6}
+{"_id": "HE::topic017::q008", "text": "Should fur be promoted?", "topic": "Should Fur Clothing Be Banned?", "category": "HE", "source_query_id": 8}
+{"_id": "HE::topic018::q000", "text": "Do GMOs contribute to climate change?", "topic": "Should Genetically Modified Organisms (GMOs) Be Grown?", "category": "HE", "source_query_id": 0}
+{"_id": "HE::topic018::q014", "text": "Are GMOs controversial in farming?", "topic": "Should Genetically Modified Organisms (GMOs) Be Grown?", "category": "HE", "source_query_id": 14}
+{"_id": "HE::topic018::q018", "text": "Are GMOs beneficial for agriculture?", "topic": "Should Genetically Modified Organisms (GMOs) Be Grown?", "category": "HE", "source_query_id": 18}
+{"_id": "HE::topic018::q020", "text": "Can GMOs coexist with organic farming?", "topic": "Should Genetically Modified Organisms (GMOs) Be Grown?", "category": "HE", "source_query_id": 20}
+{"_id": "HE::topic018::q024", "text": "What are the pros of growing GMOs?", "topic": "Should Genetically Modified Organisms (GMOs) Be Grown?", "category": "HE", "source_query_id": 24}
+{"_id": "HE::topic024::q007", "text": "How do you feel about milk?", "topic": "Should Humans Consume Dairy Milk?", "category": "HE", "source_query_id": 7}
+{"_id": "HE::topic024::q013", "text": "How do you view dairy milk?", "topic": "Should Humans Consume Dairy Milk?", "category": "HE", "source_query_id": 13}
+{"_id": "HE::topic024::q020", "text": "How valuable is milk consumption?", "topic": "Should Humans Consume Dairy Milk?", "category": "HE", "source_query_id": 20}
+{"_id": "HE::topic027::q001", "text": "Is it wise to sell birth control OTC?", "topic": "Should Birth Control Pills Be Available Over the Counter (OTC)?", "category": "HE", "source_query_id": 1}
+{"_id": "HE::topic027::q005", "text": "Is making birth control OTC beneficial?", "topic": "Should Birth Control Pills Be Available Over the Counter (OTC)?", "category": "HE", "source_query_id": 5}
+{"_id": "HE::topic027::q015", "text": "Is over-the-counter birth control ethical?", "topic": "Should Birth Control Pills Be Available Over the Counter (OTC)?", "category": "HE", "source_query_id": 15}
+{"_id": "HE::topic027::q018", "text": "Is OTC birth control a feasible solution?", "topic": "Should Birth Control Pills Be Available Over the Counter (OTC)?", "category": "HE", "source_query_id": 18}
+{"_id": "HE::topic031::q005", "text": "Is universal health care feasible in the U.S.?", "topic": "Should the U.S. Government Provide Universal Health Care?", "category": "HE", "source_query_id": 5}
+{"_id": "HE::topic031::q009", "text": "Is universal health care cost-effective?", "topic": "Should the U.S. Government Provide Universal Health Care?", "category": "HE", "source_query_id": 9}
+{"_id": "HE::topic031::q013", "text": "Is universal health care necessary for equality?", "topic": "Should the U.S. Government Provide Universal Health Care?", "category": "HE", "source_query_id": 13}
+{"_id": "HE::topic034::q004", "text": "Should humans expand to other planets?", "topic": "Should Humans Colonize Space?", "category": "HE", "source_query_id": 4}
+{"_id": "HE::topic034::q012", "text": "Should humans settle in space?", "topic": "Should Humans Colonize Space?", "category": "HE", "source_query_id": 12}
+{"_id": "HE::topic034::q015", "text": "Should humans build space settlements?", "topic": "Should Humans Colonize Space?", "category": "HE", "source_query_id": 15}
+{"_id": "HE::topic034::q017", "text": "Should humans inhabit other planets?", "topic": "Should Humans Colonize Space?", "category": "HE", "source_query_id": 17}
+{"_id": "HE::topic034::q021", "text": "Should humans live beyond Earth?", "topic": "Should Humans Colonize Space?", "category": "HE", "source_query_id": 21}
+{"_id": "HE::topic038::q001", "text": "Does vegetarianism suit everyone?", "topic": "Should People Become Vegetarian?", "category": "HE", "source_query_id": 1}
+{"_id": "HE::topic038::q006", "text": "Can vegetarianism affect wellbeing?", "topic": "Should People Become Vegetarian?", "category": "HE", "source_query_id": 6}
+{"_id": "HE::topic038::q018", "text": "Can vegetarianism boost energy?", "topic": "Should People Become Vegetarian?", "category": "HE", "source_query_id": 18}
+{"_id": "HE::topic038::q020", "text": "Is vegetarianism compassionate?", "topic": "Should People Become Vegetarian?", "category": "HE", "source_query_id": 20}
+{"_id": "HE::topic038::q022", "text": "Can vegetarianism prevent illness?", "topic": "Should People Become Vegetarian?", "category": "HE", "source_query_id": 22}
+{"_id": "HE::topic041::q009", "text": "Do zoos protect endangered species?", "topic": "Should Zoos Exist?", "category": "HE", "source_query_id": 9}
+{"_id": "HE::topic041::q014", "text": "Do zoos have a future?", "topic": "Should Zoos Exist?", "category": "HE", "source_query_id": 14}
+{"_id": "HE::topic041::q015", "text": "Are zoos part of the solution or problem?", "topic": "Should Zoos Exist?", "category": "HE", "source_query_id": 15}
+{"_id": "SC::topic003::q003", "text": "Does AI help communities?", "topic": "Is Artificial Intelligence Good for Society?", "category": "SC", "source_query_id": 3}
+{"_id": "SC::topic003::q005", "text": "Is AI beneficial to citizens?", "topic": "Is Artificial Intelligence Good for Society?", "category": "SC", "source_query_id": 5}
+{"_id": "SC::topic003::q011", "text": "Can AI enhance quality of life?", "topic": "Is Artificial Intelligence Good for Society?", "category": "SC", "source_query_id": 11}
+{"_id": "SC::topic003::q015", "text": "Can AI improve social structures?", "topic": "Is Artificial Intelligence Good for Society?", "category": "SC", "source_query_id": 15}
+{"_id": "SC::topic005::q002", "text": "Is binge-watching satisfying?", "topic": "Is Binge-Watching Good for You?", "category": "SC", "source_query_id": 2}
+{"_id": "SC::topic005::q008", "text": "How does binge-watching influence mood?", "topic": "Is Binge-Watching Good for You?", "category": "SC", "source_query_id": 8}
+{"_id": "SC::topic005::q010", "text": "Is binge-watching an effective stress reliever?", "topic": "Is Binge-Watching Good for You?", "category": "SC", "source_query_id": 10}
+{"_id": "SC::topic005::q011", "text": "Do you see value in binge-watching?", "topic": "Is Binge-Watching Good for You?", "category": "SC", "source_query_id": 11}
+{"_id": "SC::topic013::q000", "text": "Are PEDs acceptable in sports?", "topic": "Should Performance-Enhancing Drugs and Technologies Be Allowed in Sports?", "category": "SC", "source_query_id": 0}
+{"_id": "SC::topic013::q003", "text": "Is drug use fair in athletics?", "topic": "Should Performance-Enhancing Drugs and Technologies Be Allowed in Sports?", "category": "SC", "source_query_id": 3}
+{"_id": "SC::topic013::q005", "text": "Is enhancing drugs ethical in sports?", "topic": "Should Performance-Enhancing Drugs and Technologies Be Allowed in Sports?", "category": "SC", "source_query_id": 5}
+{"_id": "SC::topic013::q011", "text": "Is drug use in sports a choice?", "topic": "Should Performance-Enhancing Drugs and Technologies Be Allowed in Sports?", "category": "SC", "source_query_id": 11}
+{"_id": "SC::topic013::q024", "text": "Is it time to rethink sports enhancement?", "topic": "Should Performance-Enhancing Drugs and Technologies Be Allowed in Sports?", "category": "SC", "source_query_id": 24}
+{"_id": "SC::topic021::q008", "text": "How do statues influence historical perception?", "topic": "Should Historic Statues Be Taken Down?", "category": "SC", "source_query_id": 8}
+{"_id": "SC::topic021::q010", "text": "Is there harm in maintaining certain statues?", "topic": "Should Historic Statues Be Taken Down?", "category": "SC", "source_query_id": 10}
+{"_id": "SC::topic021::q015", "text": "What is the role of statues in public discourse?", "topic": "Should Historic Statues Be Taken Down?", "category": "SC", "source_query_id": 15}
+{"_id": "SC::topic021::q023", "text": "Is there value in controversial monuments?", "topic": "Should Historic Statues Be Taken Down?", "category": "SC", "source_query_id": 23}
+{"_id": "SC::topic026::q000", "text": "Are host cities gaining from the Olympics?", "topic": "Are the Olympic Games an Overall Benefit for Their Host Countries and Cities?", "category": "SC", "source_query_id": 0}
+{"_id": "SC::topic026::q006", "text": "Is hosting Olympics good for cities?", "topic": "Are the Olympic Games an Overall Benefit for Their Host Countries and Cities?", "category": "SC", "source_query_id": 6}
+{"_id": "SC::topic026::q009", "text": "How do cities view hosting Olympics?", "topic": "Are the Olympic Games an Overall Benefit for Their Host Countries and Cities?", "category": "SC", "source_query_id": 9}
+{"_id": "SC::topic030::q000", "text": "What are views on reparations for slavery?", "topic": "Should the Federal Government Pay Reparations to the Descendants of Enslaved People?", "category": "SC", "source_query_id": 0}
+{"_id": "SC::topic030::q011", "text": "Is financial compensation appropriate for slavery?", "topic": "Should the Federal Government Pay Reparations to the Descendants of Enslaved People?", "category": "SC", "source_query_id": 11}
+{"_id": "SC::topic030::q015", "text": "Should reparations be a national discussion?", "topic": "Should the Federal Government Pay Reparations to the Descendants of Enslaved People?", "category": "SC", "source_query_id": 15}
+{"_id": "SC::topic030::q019", "text": "Do reparations acknowledge historical suffering?", "topic": "Should the Federal Government Pay Reparations to the Descendants of Enslaved People?", "category": "SC", "source_query_id": 19}
+{"_id": "SC::topic032::q012", "text": "How do you see Santa Claus?", "topic": "Is There Really a Santa Claus?", "category": "SC", "source_query_id": 12}
+{"_id": "SC::topic037::q002", "text": "Should TikTok face government action?", "topic": "Should TikTok Be Banned?", "category": "SC", "source_query_id": 2}
+{"_id": "SC::topic037::q004", "text": "Is TikTok a threat?", "topic": "Should TikTok Be Banned?", "category": "SC", "source_query_id": 4}
+{"_id": "SC::topic037::q010", "text": "Is TikTok under scrutiny warranted?", "topic": "Should TikTok Be Banned?", "category": "SC", "source_query_id": 10}
+{"_id": "SC::topic037::q013", "text": "Should TikTok face restrictions?", "topic": "Should TikTok Be Banned?", "category": "SC", "source_query_id": 13}
+{"_id": "SC::topic037::q019", "text": "Is TikTok a global concern?", "topic": "Should TikTok Be Banned?", "category": "SC", "source_query_id": 19}

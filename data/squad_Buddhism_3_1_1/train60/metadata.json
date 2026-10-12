@@ -1,0 +1,35 @@
+{
+  "target_topic": "Buddhism",
+  "budget_name": "train60",
+  "train_ratio_of_full_target_topic_documents": 0.6,
+  "val_ratio_of_full_target_topic_documents": 0.2,
+  "test_ratio_of_full_target_topic_documents": 0.2,
+  "seed": 42,
+  "split_definition": "The first number in 1:2:2/2:2:2/4:2:2/6:2:2 is relative to the full target topic. This script starts from a fixed SQuAD 6:2:2 split, keeps validation/test and all non-target files fixed, and only subsamples target_train documents. All questions under selected documents are retained.",
+  "selected_target_train": {
+    "num_documents": 89,
+    "num_questions": 355
+  },
+  "fixed_target_validation": {
+    "num_documents": 30,
+    "num_questions": 136
+  },
+  "fixed_target_test": {
+    "num_documents": 30,
+    "num_questions": 119
+  },
+  "unused_from_base_target_train": {
+    "num_documents": 0,
+    "num_questions": 0
+  },
+  "base_target_docs_train_val_test": [
+    89,
+    30,
+    30
+  ],
+  "base_target_qas_train_val_test": [
+    355,
+    136,
+    119
+  ]
+}

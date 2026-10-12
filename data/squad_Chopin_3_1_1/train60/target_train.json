@@ -1,0 +1,4215 @@
+{
+  "version": "budget_split_from_622",
+  "data": [
+    {
+      "title": "Frédéric_Chopin",
+      "paragraphs": [
+        {
+          "context": "The two mature piano sonatas (No. 2, Op. 35, written in 1839 and No. 3, Op. 58, written in 1844) are in four movements. In Op. 35, Chopin was able to combine within a formal large musical structure many elements of his virtuosic piano technique—\"a kind of dialogue between the public pianism of the brilliant style and the German sonata principle\". The last movement, a brief (75-bar) perpetuum mobile in which the hands play in unmodified octave unison throughout, was found shocking and unmusical by contemporaries, including Schumann. The Op. 58 sonata is closer to the German tradition, including many passages of complex counterpoint, \"worthy of Brahms\" according to the music historians Kornel Michałowski and Jim Samson.",
+          "qas": [
+            {
+              "id": "56cff536234ae51400d9c165",
+              "question": "How many movements are No. 2, Op. 35 and No. 3, Op 58 in?",
+              "answers": [
+                {
+                  "text": "four",
+                  "answer_start": 104
+                }
+              ]
+            },
+            {
+              "id": "56cff536234ae51400d9c166",
+              "question": "What two people claimed that Op 58 was \"worthy of Brahms\"?",
+              "answers": [
+                {
+                  "text": "Kornel Michałowski and Jim Samson",
+                  "answer_start": 693
+                }
+              ]
+            },
+            {
+              "id": "56d39ed559d6e41400146825",
+              "question": "How many movements are in No. 2, Op. 35 and No. 3, Op 58?",
+              "answers": [
+                {
+                  "text": "four",
+                  "answer_start": 104
+                }
+              ]
+            },
+            {
+              "id": "56d39ed559d6e41400146826",
+              "question": "Which movement was found lacking in musicality by Schumann?",
+              "answers": [
+                {
+                  "text": "The last movement",
+                  "answer_start": 349
+                }
+              ]
+            },
+            {
+              "id": "56d39ed559d6e41400146827",
+              "question": "According to music historians, which sonata is similar to German tradition and worthy of Brahms?",
+              "answers": [
+                {
+                  "text": "Op. 58",
+                  "answer_start": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Fryderyk may have had some piano instruction from his mother, but his first professional music tutor, from 1816 to 1821, was the Czech pianist Wojciech Żywny. His elder sister Ludwika also took lessons from Żywny, and occasionally played duets with her brother. It quickly became apparent that he was a child prodigy. By the age of seven Fryderyk had begun giving public concerts, and in 1817 he composed two polonaises, in G minor and B-flat major. His next work, a polonaise in A-flat major of 1821, dedicated to Żywny, is his earliest surviving musical manuscript.",
+          "qas": [
+            {
+              "id": "56cbdea66d243a140015edac",
+              "question": "Who was Frédéric's first professional teacher in music?",
+              "answers": [
+                {
+                  "text": "Wojciech Żywny",
+                  "answer_start": 143
+                }
+              ]
+            },
+            {
+              "id": "56cbdea66d243a140015edad",
+              "question": "Which sister did Frédéric play duets with sometimes while being tutored at this time?",
+              "answers": [
+                {
+                  "text": "Ludwika",
+                  "answer_start": 176
+                }
+              ]
+            },
+            {
+              "id": "56cbdea66d243a140015edae",
+              "question": "At what age did Frédéric start giving public concerts?",
+              "answers": [
+                {
+                  "text": "7",
+                  "answer_start": 391
+                }
+              ]
+            },
+            {
+              "id": "56cbdea66d243a140015edaf",
+              "question": "What did Frédéric compose during the year of 1817?",
+              "answers": [
+                {
+                  "text": "two polonaises",
+                  "answer_start": 405
+                }
+              ]
+            },
+            {
+              "id": "56cbdea66d243a140015edb0",
+              "question": "What is the earliest surviving musical notation composed by Frédéric?",
+              "answers": [
+                {
+                  "text": "a polonaise in A-flat major of 1821",
+                  "answer_start": 465
+                }
+              ]
+            },
+            {
+              "id": "56cf609aaab44d1400b89185",
+              "question": "Who was Chopin's initial piano teacher?",
+              "answers": [
+                {
+                  "text": "Wojciech Żywny",
+                  "answer_start": 143
+                }
+              ]
+            },
+            {
+              "id": "56cf609aaab44d1400b89186",
+              "question": "Which of his sisters did Chopin sometimes duet with?",
+              "answers": [
+                {
+                  "text": "Ludwika",
+                  "answer_start": 176
+                }
+              ]
+            },
+            {
+              "id": "56cf609aaab44d1400b89187",
+              "question": "At what age did Chopin start playing publicly?",
+              "answers": [
+                {
+                  "text": "7",
+                  "answer_start": 391
+                }
+              ]
+            },
+            {
+              "id": "56cf609aaab44d1400b89188",
+              "question": "What year did Chopin compose his first work?",
+              "answers": [
+                {
+                  "text": "1817",
+                  "answer_start": 388
+                }
+              ]
+            },
+            {
+              "id": "56cf609aaab44d1400b89189",
+              "question": "During what years did Chopin receive instruction from  Żywny?",
+              "answers": [
+                {
+                  "text": "1816 to 1821",
+                  "answer_start": 107
+                }
+              ]
+            },
+            {
+              "id": "56d20a6ae7d4791d00902618",
+              "question": "What is the name of Chopin's first music teacher that was not an amateur musician?",
+              "answers": [
+                {
+                  "text": "Wojciech Żywny",
+                  "answer_start": 143
+                }
+              ]
+            },
+            {
+              "id": "56d20a6ae7d4791d00902619",
+              "question": "Which of Chopin's sisters would play music with him?",
+              "answers": [
+                {
+                  "text": "Ludwika",
+                  "answer_start": 176
+                }
+              ]
+            },
+            {
+              "id": "56d20a6ae7d4791d0090261a",
+              "question": "How old was Chopin when he began to perform for the public?",
+              "answers": [
+                {
+                  "text": "7",
+                  "answer_start": 391
+                }
+              ]
+            },
+            {
+              "id": "56d20a6ae7d4791d0090261b",
+              "question": "Who was Chopin's earliest piece of music, that there is a record of, dedicated to?",
+              "answers": [
+                {
+                  "text": "Wojciech Żywny",
+                  "answer_start": 143
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Jones comments that \"Chopin's unique position as a composer, despite the fact that virtually everything he wrote was for the piano, has rarely been questioned.\" He also notes that Chopin was fortunate to arrive in Paris in 1831—\"the artistic environment, the publishers who were willing to print his music, the wealthy and aristocratic who paid what Chopin asked for their lessons\"—and these factors, as well as his musical genius, also fuelled his contemporary and later reputation. While his illness and his love-affairs conform to some of the stereotypes of romanticism, the rarity of his public recitals (as opposed to performances at fashionable Paris soirées) led Arthur Hutchings to suggest that \"his lack of Byronic flamboyance [and] his aristocratic reclusiveness make him exceptional\" among his romantic contemporaries, such as Liszt and Henri Herz.",
+          "qas": [
+            {
+              "id": "56cffc2b234ae51400d9c1ff",
+              "question": "Arthur Hutchings stated that Chopin's lack of what made him special?",
+              "answers": [
+                {
+                  "text": "Byronic flamboyance",
+                  "answer_start": 716
+                }
+              ]
+            },
+            {
+              "id": "56cffc2b234ae51400d9c200",
+              "question": "Who were two of Chopin's contemporaries?",
+              "answers": [
+                {
+                  "text": "Liszt and Henri Herz",
+                  "answer_start": 838
+                }
+              ]
+            },
+            {
+              "id": "56d3a65259d6e41400146888",
+              "question": "What place was considered lucky for Chopin to have arrived at considering how much he charged for piano lessons?",
+              "answers": [
+                {
+                  "text": "Paris",
+                  "answer_start": 214
+                }
+              ]
+            },
+            {
+              "id": "56d3a65259d6e4140014688a",
+              "question": "Who said Chopin was unlike his romantic contemporaries Liszt and Henri Herz?",
+              "answers": [
+                {
+                  "text": "Arthur Hutchings",
+                  "answer_start": 670
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's polonaises show a marked advance on those of his Polish predecessors in the form (who included his teachers Zywny and Elsner). As with the traditional polonaise, Chopin's works are in triple time and typically display a martial rhythm in their melodies, accompaniments and cadences. Unlike most of their precursors, they also require a formidable playing technique.",
+          "qas": [
+            {
+              "id": "56cff390234ae51400d9c151",
+              "question": "What time are Chopin's polonaises written in?",
+              "answers": [
+                {
+                  "text": "triple time",
+                  "answer_start": 193
+                }
+              ]
+            },
+            {
+              "id": "56d39abf59d6e414001467fd",
+              "question": "Chopin's ability to create an advanced polonasises surpassed even two of his teachers, Zywny and who?",
+              "answers": [
+                {
+                  "text": "Elsner",
+                  "answer_start": 127
+                }
+              ]
+            },
+            {
+              "id": "56d39abf59d6e414001467fe",
+              "question": "Chopin's polonaise often have what kind of rhythm in their melodies?",
+              "answers": [
+                {
+                  "text": "martial",
+                  "answer_start": 229
+                }
+              ]
+            },
+            {
+              "id": "56d39abf59d6e414001467ff",
+              "question": "Chopin's polonaises needed what kind of playing technique?",
+              "answers": [
+                {
+                  "text": "formidable",
+                  "answer_start": 345
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Friederike Müller, a pupil of Chopin, wrote: \"[His] playing was always noble and beautiful; his tones sang, whether in full forte or softest piano. He took infinite pains to teach his pupils this legato, cantabile style of playing. His most severe criticism was 'He—or she—does not know how to join two notes together.' He also demanded the strictest adherence to rhythm. He hated all lingering and dragging, misplaced rubatos, as well as exaggerated ritardandos ... and it is precisely in this respect that people make such terrible errors in playing his works.\"",
+          "qas": [
+            {
+              "id": "56cff905234ae51400d9c1b7",
+              "question": "According to who did Chopin demand strictly sticking with rhythm?",
+              "answers": [
+                {
+                  "text": "Friederike Müller",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d3a32259d6e4140014684f",
+              "question": "Which student said Chopin made sure his students knew his legato, cantabile style of playing?",
+              "answers": [
+                {
+                  "text": "Friederike Müller",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d3a32259d6e41400146851",
+              "question": "According to Friederike Müller, Chopin insisted his students have the strictest adherence to what?",
+              "answers": [
+                {
+                  "text": "rhythm.",
+                  "answer_start": 364
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin arrived in Paris in late September 1831; he would never return to Poland, thus becoming one of many expatriates of the Polish Great Emigration. In France he used the French versions of his given names, and after receiving French citizenship in 1835, he travelled on a French passport. However, Chopin remained close to his fellow Poles in exile as friends and confidants and he never felt fully comfortable speaking French. Chopin's biographer Adam Zamoyski writes that he never considered himself to be French, despite his father's French origins, and always saw himself as a Pole.",
+          "qas": [
+            {
+              "id": "56cbf12a6d243a140015ee06",
+              "question": "What event was Frédéric a part of when he arrived in Paris during the later part of September in 1831?",
+              "answers": [
+                {
+                  "text": "the Polish Great Emigration",
+                  "answer_start": 122
+                }
+              ]
+            },
+            {
+              "id": "56cbf12a6d243a140015ee07",
+              "question": "What version of Frédéric's birth name did he begin using after arriving in France?",
+              "answers": [
+                {
+                  "text": "French",
+                  "answer_start": 173
+                }
+              ]
+            },
+            {
+              "id": "56cbf12a6d243a140015ee08",
+              "question": "In what year did Frédéric officially acquire French citizenship?",
+              "answers": [
+                {
+                  "text": "1835",
+                  "answer_start": 251
+                }
+              ]
+            },
+            {
+              "id": "56cbf12a6d243a140015ee09",
+              "question": "What were the two kinds of relationships stated as Frédéric having with his fellow Poland natives in exile?",
+              "answers": [
+                {
+                  "text": "friends and confidants",
+                  "answer_start": 355
+                }
+              ]
+            },
+            {
+              "id": "56cbf12a6d243a140015ee0a",
+              "question": "What nationality is stated as the one Frédéric felt most identified by?",
+              "answers": [
+                {
+                  "text": "Polish",
+                  "answer_start": 126
+                }
+              ]
+            },
+            {
+              "id": "56cf6d3e4df3c31400b0d781",
+              "question": "When did Chopin reach Paris?",
+              "answers": [
+                {
+                  "text": "September 1831",
+                  "answer_start": 32
+                }
+              ]
+            },
+            {
+              "id": "56cf6d3e4df3c31400b0d782",
+              "question": "By not going back to Poland Chopin became part of what?",
+              "answers": [
+                {
+                  "text": "Polish Great Emigration",
+                  "answer_start": 126
+                }
+              ]
+            },
+            {
+              "id": "56cf6d3e4df3c31400b0d783",
+              "question": "In what year did Chopin become a French citizen?",
+              "answers": [
+                {
+                  "text": "1835",
+                  "answer_start": 251
+                }
+              ]
+            },
+            {
+              "id": "56cf6d3e4df3c31400b0d784",
+              "question": "What is the name of Chopin's biographer?",
+              "answers": [
+                {
+                  "text": "Adam Zamoyski",
+                  "answer_start": 451
+                }
+              ]
+            },
+            {
+              "id": "56d318f359d6e41400146236",
+              "question": "After 1831, what country did Chopin never return to?",
+              "answers": [
+                {
+                  "text": "Poland",
+                  "answer_start": 73
+                }
+              ]
+            },
+            {
+              "id": "56d318f359d6e41400146237",
+              "question": "What country's passport did he have from 1835?",
+              "answers": [
+                {
+                  "text": "France",
+                  "answer_start": 154
+                }
+              ]
+            },
+            {
+              "id": "56d318f359d6e41400146238",
+              "question": "What language was Chopin never completely at ease speaking?",
+              "answers": [
+                {
+                  "text": "French",
+                  "answer_start": 173
+                }
+              ]
+            },
+            {
+              "id": "56d318f359d6e41400146239",
+              "question": "What biographer of Chopin wrote that Chopin never considered himself French?",
+              "answers": [
+                {
+                  "text": "Adam Zamoyski",
+                  "answer_start": 451
+                }
+              ]
+            },
+            {
+              "id": "56d318f359d6e4140014623a",
+              "question": "Due to the numbers of expatriates of Poland after the uprising, what did it become to be known as?",
+              "answers": [
+                {
+                  "text": "Polish Great Emigration",
+                  "answer_start": 126
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's qualities as a pianist and composer were recognized by many of his fellow musicians. Schumann named a piece for him in his suite Carnaval, and Chopin later dedicated his Ballade No. 2 in F major to Schumann. Elements of Chopin's music can be traced in many of Liszt's later works. Liszt later transcribed for piano six of Chopin's Polish songs. A less fraught friendship was with Alkan, with whom he discussed elements of folk music, and who was deeply affected by Chopin's death.",
+          "qas": [
+            {
+              "id": "56cffcf3234ae51400d9c20d",
+              "question": "In what suite did Schumann name a work for Chopin?",
+              "answers": [
+                {
+                  "text": "Carnaval",
+                  "answer_start": 138
+                }
+              ]
+            },
+            {
+              "id": "56cffcf3234ae51400d9c20e",
+              "question": "What piece of Chopin's work was dedicated to Schumann? ",
+              "answers": [
+                {
+                  "text": "Ballade No. 2 in F major",
+                  "answer_start": 179
+                }
+              ]
+            },
+            {
+              "id": "56cffcf3234ae51400d9c20f",
+              "question": "How many of Chopin's Polish songs did Liszt transliterate for piano?",
+              "answers": [
+                {
+                  "text": "six",
+                  "answer_start": 324
+                }
+              ]
+            },
+            {
+              "id": "56cffcf3234ae51400d9c210",
+              "question": "With who did Chopin feel comfortable speaking of folk music with?",
+              "answers": [
+                {
+                  "text": "Alkan",
+                  "answer_start": 389
+                }
+              ]
+            },
+            {
+              "id": "56d3a74159d6e414001468a1",
+              "question": "What was recognized about Chopin from his musical peers?",
+              "answers": [
+                {
+                  "text": "qualities as a pianist and composer",
+                  "answer_start": 9
+                }
+              ]
+            },
+            {
+              "id": "56d3a74159d6e414001468a2",
+              "question": "What Schumann suite contained the name of a piece Schumann named for Chopin?",
+              "answers": [
+                {
+                  "text": "Carnaval",
+                  "answer_start": 138
+                }
+              ]
+            },
+            {
+              "id": "56d3a74159d6e414001468a3",
+              "question": "What piece did Chopin dedicate to Schumann?",
+              "answers": [
+                {
+                  "text": "Ballade No. 2 in F major",
+                  "answer_start": 179
+                }
+              ]
+            },
+            {
+              "id": "56d3a74159d6e414001468a4",
+              "question": "What other musician shows to have elements of Chopin in his work?",
+              "answers": [
+                {
+                  "text": "Liszt",
+                  "answer_start": 269
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Polish composers of the following generation included virtuosi such as Moritz Moszkowski, but, in the opinion of J. Barrie Jones, his \"one worthy successor\" among his compatriots was Karol Szymanowski (1882–1937). Edvard Grieg, Antonín Dvořák, Isaac Albéniz, Pyotr Ilyich Tchaikovsky and Sergei Rachmaninoff, among others, are regarded by critics as having been influenced by Chopin's use of national modes and idioms. Alexander Scriabin was devoted to the music of Chopin, and his early published works include nineteen mazurkas, as well as numerous études and preludes; his teacher Nikolai Zverev drilled him in Chopin's works to improve his virtuosity as a performer. In the 20th century, composers who paid homage to (or in some cases parodied) the music of Chopin included George Crumb, Bohuslav Martinů, Darius Milhaud, Igor Stravinsky and Heitor Villa-Lobos.",
+          "qas": [
+            {
+              "id": "56cff6f3234ae51400d9c191",
+              "question": "According to J. Barrie Jones who was the only true successor to Chopin?",
+              "answers": [
+                {
+                  "text": "Karol Szymanowski",
+                  "answer_start": 183
+                }
+              ]
+            },
+            {
+              "id": "56cff6f3234ae51400d9c192",
+              "question": "Many people were considered influenced by Chopin's what?",
+              "answers": [
+                {
+                  "text": "national modes and idioms",
+                  "answer_start": 392
+                }
+              ]
+            },
+            {
+              "id": "56cff6f3234ae51400d9c193",
+              "question": "Who was Alexander Scriabin's teacher?",
+              "answers": [
+                {
+                  "text": "Nikolai Zverev",
+                  "answer_start": 584
+                }
+              ]
+            },
+            {
+              "id": "56d3a9282ccc5a1400d82dc8",
+              "question": "Who was Chopin's worthy successor according to Jones?",
+              "answers": [
+                {
+                  "text": "Karol Szymanowski",
+                  "answer_start": 183
+                }
+              ]
+            },
+            {
+              "id": "56d3a9282ccc5a1400d82dc9",
+              "question": "Who was devoted to the music of Chopin?",
+              "answers": [
+                {
+                  "text": "Alexander Scriabin",
+                  "answer_start": 419
+                }
+              ]
+            },
+            {
+              "id": "56d3a9282ccc5a1400d82dca",
+              "question": "Who was Alexander Scriabin's teacher?",
+              "answers": [
+                {
+                  "text": "Nikolai Zverev",
+                  "answer_start": 584
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin made his last public appearance on a concert platform at London's Guildhall on 16 November 1848, when, in a final patriotic gesture, he played for the benefit of Polish refugees. By this time he was very seriously ill, weighing under 99 pounds (i.e. less than 45 kg), and his doctors were aware that his sickness was at a terminal stage.",
+          "qas": [
+            {
+              "id": "56cfe7f4234ae51400d9c05f",
+              "question": "When did Chopin last appear in public?",
+              "answers": [
+                {
+                  "text": "16 November 1848",
+                  "answer_start": 86
+                }
+              ]
+            },
+            {
+              "id": "56cfe7f4234ae51400d9c060",
+              "question": "Where was Chopin's last public performance?",
+              "answers": [
+                {
+                  "text": "Guildhall",
+                  "answer_start": 73
+                }
+              ]
+            },
+            {
+              "id": "56d375b859d6e41400146468",
+              "question": "Who were the beneficiaries of his last public concert?",
+              "answers": [
+                {
+                  "text": "Polish refugees.",
+                  "answer_start": 169
+                }
+              ]
+            },
+            {
+              "id": "56d375b859d6e41400146469",
+              "question": "What was the diagnosis of Chopin's health condition at this time?",
+              "answers": [
+                {
+                  "text": "terminal",
+                  "answer_start": 329
+                }
+              ]
+            },
+            {
+              "id": "56d375b859d6e4140014646b",
+              "question": "Where was Chopin's last public performance?",
+              "answers": [
+                {
+                  "text": "London's Guildhall",
+                  "answer_start": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Four boarders at his parents' apartments became Chopin's intimates: Tytus Woyciechowski, Jan Nepomucen Białobłocki, Jan Matuszyński and Julian Fontana; the latter two would become part of his Paris milieu. He was friendly with members of Warsaw's young artistic and intellectual world, including Fontana, Józef Bohdan Zaleski and Stefan Witwicki. He was also attracted to the singing student Konstancja Gładkowska. In letters to Woyciechowski, he indicated which of his works, and even which of their passages, were influenced by his fascination with her; his letter of 15 May 1830 revealed that the slow movement (Larghetto) of his Piano Concerto No. 1 (in E minor) was secretly dedicated to her – \"It should be like dreaming in beautiful springtime – by moonlight.\" His final Conservatory report (July 1829) read: \"Chopin F., third-year student, exceptional talent, musical genius.\"",
+          "qas": [
+            {
+              "id": "56cbe9436d243a140015eddf",
+              "question": "Of the individuals that became intimate with Frédéric during their stay at the family apartments, which two became part of Frédéric's social environment in Paris?",
+              "answers": [
+                {
+                  "text": "Jan Matuszyński and Julian Fontana",
+                  "answer_start": 116
+                }
+              ]
+            },
+            {
+              "id": "56cbe9436d243a140015ede0",
+              "question": "Which singer was cited specifically as someone Frédéric was attracted to?",
+              "answers": [
+                {
+                  "text": "Konstancja Gładkowska",
+                  "answer_start": 392
+                }
+              ]
+            },
+            {
+              "id": "56cf67c74df3c31400b0d72d",
+              "question": "What four boys from his family's boarding house became friends with Chopin?",
+              "answers": [
+                {
+                  "text": "Tytus Woyciechowski, Jan Nepomucen Białobłocki, Jan Matuszyński and Julian Fontana",
+                  "answer_start": 68
+                }
+              ]
+            },
+            {
+              "id": "56cf67c74df3c31400b0d72e",
+              "question": "Which singer did Chopin become fascinated with?",
+              "answers": [
+                {
+                  "text": "Konstancja Gładkowska",
+                  "answer_start": 392
+                }
+              ]
+            },
+            {
+              "id": "56cf67c74df3c31400b0d72f",
+              "question": "Which of Chopin's works was unknowingly dedicated to Gladkowska?",
+              "answers": [
+                {
+                  "text": "Piano Concerto No. 1 (in E minor)",
+                  "answer_start": 633
+                }
+              ]
+            },
+            {
+              "id": "56cf67c74df3c31400b0d730",
+              "question": "When did Chopin receive his last Conservatory report?",
+              "answers": [
+                {
+                  "text": "July 1829",
+                  "answer_start": 799
+                }
+              ]
+            },
+            {
+              "id": "56d313b559d6e4140014620e",
+              "question": "Which two of Chopin's friends became part of his Paris milieu?",
+              "answers": [
+                {
+                  "text": "Jan Matuszyński and Julian Fontana",
+                  "answer_start": 116
+                }
+              ]
+            },
+            {
+              "id": "56d313b559d6e4140014620f",
+              "question": "What was the name of the singing student Chopin was attracted to?",
+              "answers": [
+                {
+                  "text": "Konstancja Gładkowska",
+                  "answer_start": 392
+                }
+              ]
+            },
+            {
+              "id": "56d313b559d6e41400146210",
+              "question": "To whom did Chopin reveal in letters which parts of his work were about the singing student he was infatuated with?",
+              "answers": [
+                {
+                  "text": "Tytus Woyciechowski",
+                  "answer_start": 68
+                }
+              ]
+            },
+            {
+              "id": "56d313b559d6e41400146211",
+              "question": "What musical piece had a Larghetto dedicated to the female singing student Chopin was infatuated with?",
+              "answers": [
+                {
+                  "text": "Piano Concerto No. 1 (in E minor)",
+                  "answer_start": 633
+                }
+              ]
+            },
+            {
+              "id": "56d313b559d6e41400146212",
+              "question": "How many boarders of his family's boarding house became intimate friends with Chopin?",
+              "answers": [
+                {
+                  "text": "Four",
+                  "answer_start": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "From 1842 onwards, Chopin showed signs of serious illness. After a solo recital in Paris on 21 February 1842, he wrote to Grzymała: \"I have to lie in bed all day long, my mouth and tonsils are aching so much.\" He was forced by illness to decline a written invitation from Alkan to participate in a repeat performance of the Beethoven Seventh Symphony arrangement at Erard's on 1 March 1843. Late in 1844, Charles Hallé visited Chopin and found him \"hardly able to move, bent like a half-opened penknife and evidently in great pain\", although his spirits returned when he started to play the piano for his visitor. Chopin's health continued to deteriorate, particularly from this time onwards. Modern research suggests that apart from any other illnesses, he may also have suffered from temporal lobe epilepsy.",
+          "qas": [
+            {
+              "id": "56cc12376d243a140015ee92",
+              "question": "In which year did Chopin begin experiencing a serious decline in health?",
+              "answers": [
+                {
+                  "text": "1842",
+                  "answer_start": 5
+                }
+              ]
+            },
+            {
+              "id": "56cc12376d243a140015ee93",
+              "question": "To whom did Chopin write a letter on 21 February 1842 about his agonizing pain?",
+              "answers": [
+                {
+                  "text": "Grzymała",
+                  "answer_start": 122
+                }
+              ]
+            },
+            {
+              "id": "56cc12376d243a140015ee94",
+              "question": "What performance was Chopin forced to decline due to his increasing ill health?",
+              "answers": [
+                {
+                  "text": "Beethoven Seventh Symphony arrangement at Erard's",
+                  "answer_start": 324
+                }
+              ]
+            },
+            {
+              "id": "56cc12376d243a140015ee95",
+              "question": "What instrument did Chopin play for Charles Hallé when the latter visited him?",
+              "answers": [
+                {
+                  "text": "piano",
+                  "answer_start": 591
+                }
+              ]
+            },
+            {
+              "id": "56cc12376d243a140015ee96",
+              "question": "What has current day research suggested that Chopin was suffering from alongside his other illnesses?",
+              "answers": [
+                {
+                  "text": "temporal lobe epilepsy",
+                  "answer_start": 786
+                }
+              ]
+            },
+            {
+              "id": "56cfe09e234ae51400d9bfd9",
+              "question": "Starting in what year did Chopin start showing evidence of very bad health?",
+              "answers": [
+                {
+                  "text": "1842",
+                  "answer_start": 5
+                }
+              ]
+            },
+            {
+              "id": "56cfe09e234ae51400d9bfda",
+              "question": "What second performance did Chopin have to decline to play?",
+              "answers": [
+                {
+                  "text": "Beethoven Seventh Symphony arrangement",
+                  "answer_start": 324
+                }
+              ]
+            },
+            {
+              "id": "56cfe09e234ae51400d9bfdb",
+              "question": "What specific illness does modern evidence point to Chopin having?",
+              "answers": [
+                {
+                  "text": "temporal lobe epilepsy",
+                  "answer_start": 786
+                }
+              ]
+            },
+            {
+              "id": "56d3536159d6e414001462c2",
+              "question": "When did Chopin show signs of serious illness?",
+              "answers": [
+                {
+                  "text": "From 1842 onwards",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d3536159d6e414001462c3",
+              "question": "Chopin wrote in 1842 that he had to lie in bed all day because what ached so much?",
+              "answers": [
+                {
+                  "text": "mouth and tonsils",
+                  "answer_start": 171
+                }
+              ]
+            },
+            {
+              "id": "56d3536159d6e414001462c4",
+              "question": "Chopin had to decline who's invitation in 1843 to particpate in a performance at Erard's?",
+              "answers": [
+                {
+                  "text": "Alkan",
+                  "answer_start": 272
+                }
+              ]
+            },
+            {
+              "id": "56d3536159d6e414001462c5",
+              "question": "Who visited Chopin in 1844 and wrote about his inability to move?",
+              "answers": [
+                {
+                  "text": "Charles Hallé",
+                  "answer_start": 405
+                }
+              ]
+            },
+            {
+              "id": "56d3536159d6e414001462c6",
+              "question": "Modern medicine indicates Chopin may have suffered from what condition?",
+              "answers": [
+                {
+                  "text": "temporal lobe epilepsy.",
+                  "answer_start": 786
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "At the end of 1831, Chopin received the first major endorsement from an outstanding contemporary when Robert Schumann, reviewing the Op. 2 Variations in the Allgemeine musikalische Zeitung (his first published article on music), declared: \"Hats off, gentlemen! A genius.\" On 26 February 1832 Chopin gave a debut Paris concert at the Salle Pleyel which drew universal admiration. The critic François-Joseph Fétis wrote in the Revue et gazette musicale: \"Here is a young man who ... taking no model, has found, if not a complete renewal of piano music, ... an abundance of original ideas of a kind to be found nowhere else ...\" After this concert, Chopin realized that his essentially intimate keyboard technique was not optimal for large concert spaces. Later that year he was introduced to the wealthy Rothschild banking family, whose patronage also opened doors for him to other private salons (social gatherings of the aristocracy and artistic and literary elite). By the end of 1832 Chopin had established himself among the Parisian musical elite, and had earned the respect of his peers such as Hiller, Liszt, and Berlioz. He no longer depended financially upon his father, and in the winter of 1832 he began earning a handsome income from publishing his works and teaching piano to affluent students from all over Europe. This freed him from the strains of public concert-giving, which he disliked.",
+          "qas": [
+            {
+              "id": "56cbf7d16d243a140015ee22",
+              "question": "Who gave Frédéric his first significant public approval in regards to his compositions?",
+              "answers": [
+                {
+                  "text": "Robert Schumann",
+                  "answer_start": 102
+                }
+              ]
+            },
+            {
+              "id": "56cbf7d16d243a140015ee23",
+              "question": "On what date did Frédéric give his first performance at the Salle Pleyel?",
+              "answers": [
+                {
+                  "text": "26 February 1832",
+                  "answer_start": 275
+                }
+              ]
+            },
+            {
+              "id": "56cbf7d16d243a140015ee24",
+              "question": "What is stated as a hindrance for Frédéric's ability to perform in large concert spaces?",
+              "answers": [
+                {
+                  "text": "intimate keyboard technique",
+                  "answer_start": 683
+                }
+              ]
+            },
+            {
+              "id": "56cbf7d16d243a140015ee25",
+              "question": "Who did Frédéric rely upon financially before earning a great income from his works?",
+              "answers": [
+                {
+                  "text": "his father",
+                  "answer_start": 1166
+                }
+              ]
+            },
+            {
+              "id": "56cf70c74df3c31400b0d799",
+              "question": "From whom did Chopin receive his first big endorsement?",
+              "answers": [
+                {
+                  "text": "Robert Schumann",
+                  "answer_start": 102
+                }
+              ]
+            },
+            {
+              "id": "56cf70c74df3c31400b0d79a",
+              "question": "When did Chopin debut at Salle Pleyel ?",
+              "answers": [
+                {
+                  "text": "26 February 1832",
+                  "answer_start": 275
+                }
+              ]
+            },
+            {
+              "id": "56cf70c74df3c31400b0d79c",
+              "question": "What affluent family did Chopin gain a patronage from?",
+              "answers": [
+                {
+                  "text": "Rothschild",
+                  "answer_start": 802
+                }
+              ]
+            },
+            {
+              "id": "56d31bfb59d6e4140014624e",
+              "question": "When did Chopin receive his first major endorsement from Robert Schumann?",
+              "answers": [
+                {
+                  "text": "1831",
+                  "answer_start": 14
+                }
+              ]
+            },
+            {
+              "id": "56d31bfb59d6e41400146250",
+              "question": "What did Chopin realize was not ideal for larger spaces after his first successful concert in Paris?",
+              "answers": [
+                {
+                  "text": "keyboard technique",
+                  "answer_start": 692
+                }
+              ]
+            },
+            {
+              "id": "56d31bfb59d6e41400146252",
+              "question": "Once Chopin stopped performing concerts, how did he earn his income?",
+              "answers": [
+                {
+                  "text": "publishing his works and teaching piano to affluent students",
+                  "answer_start": 1244
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The two became friends, and for many years lived in close proximity in Paris, Chopin at 38 Rue de la Chaussée-d'Antin, and Liszt at the Hôtel de France on the Rue Lafitte, a few blocks away. They performed together on seven occasions between 1833 and 1841. The first, on 2 April 1833, was at a benefit concert organized by Hector Berlioz for his bankrupt Shakespearean actress wife Harriet Smithson, during which they played George Onslow's Sonata in F minor for piano duet. Later joint appearances included a benefit concert for the Benevolent Association of Polish Ladies in Paris. Their last appearance together in public was for a charity concert conducted for the Beethoven Memorial in Bonn, held at the Salle Pleyel and the Paris Conservatory on 25 and 26 April 1841.",
+          "qas": [
+            {
+              "id": "56cbff116d243a140015ee46",
+              "question": "What address did Frédéric live at during his stay in Paris?",
+              "answers": [
+                {
+                  "text": "38 Rue de la Chaussée-d'Antin",
+                  "answer_start": 88
+                }
+              ]
+            },
+            {
+              "id": "56cbff116d243a140015ee47",
+              "question": "How far down the road did Liszt live from Frédéric during this time?",
+              "answers": [
+                {
+                  "text": "a few blocks",
+                  "answer_start": 172
+                }
+              ]
+            },
+            {
+              "id": "56cbff116d243a140015ee48",
+              "question": "How many times did Frédéric and Liszt collaborate in performances during the years of 1833 to 1841?",
+              "answers": [
+                {
+                  "text": "seven",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56cbff116d243a140015ee49",
+              "question": "For whose benefit was the first of these concerts performed for on 2 April 1833?",
+              "answers": [
+                {
+                  "text": "Harriet Smithson",
+                  "answer_start": 382
+                }
+              ]
+            },
+            {
+              "id": "56cbff116d243a140015ee4a",
+              "question": "At which two establishments was the last of these performances conducted at on 25 and 26 April 1841?",
+              "answers": [
+                {
+                  "text": "Salle Pleyel and the Paris Conservatory",
+                  "answer_start": 709
+                }
+              ]
+            },
+            {
+              "id": "56cf7c234df3c31400b0d832",
+              "question": "When was the first time Liszt and Chopin performed together?",
+              "answers": [
+                {
+                  "text": "2 April 1833",
+                  "answer_start": 271
+                }
+              ]
+            },
+            {
+              "id": "56cf7c234df3c31400b0d834",
+              "question": "What was the charity that Liszt and Chopin last performed for?",
+              "answers": [
+                {
+                  "text": "the Beethoven Memorial in Bonn",
+                  "answer_start": 665
+                }
+              ]
+            },
+            {
+              "id": "56cf7c234df3c31400b0d835",
+              "question": "Where did Liszt and Chopin last perform together?",
+              "answers": [
+                {
+                  "text": "Salle Pleyel and the Paris Conservatory",
+                  "answer_start": 709
+                }
+              ]
+            },
+            {
+              "id": "56d320bf59d6e41400146274",
+              "question": "When Liszt lived close to Chopin, where did he call home?",
+              "answers": [
+                {
+                  "text": "the Hôtel de France on the Rue Lafitte",
+                  "answer_start": 132
+                }
+              ]
+            },
+            {
+              "id": "56d320bf59d6e41400146276",
+              "question": "How many times did Chopin and Liszy perform together in public?",
+              "answers": [
+                {
+                  "text": "seven",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56d320bf59d6e41400146277",
+              "question": "Who did the first concert of Chopin and Liszt benefit?",
+              "answers": [
+                {
+                  "text": "Harriet Smithson",
+                  "answer_start": 382
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's harmonic innovations may have arisen partly from his keyboard improvisation technique. Temperley says that in his works \"novel harmonic effects frequently result from the combination of ordinary appoggiaturas or passing notes with melodic figures of accompaniment\", and cadences are delayed by the use of chords outside the home key (neapolitan sixths and diminished sevenths), or by sudden shifts to remote keys. Chord progressions sometimes anticipate the shifting tonality of later composers such as Claude Debussy, as does Chopin's use of modal harmony.",
+          "qas": [
+            {
+              "id": "56cff5a8234ae51400d9c173",
+              "question": "Chopin's chord progressions are similar in style to what other composer?",
+              "answers": [
+                {
+                  "text": "Claude Debussy",
+                  "answer_start": 512
+                }
+              ]
+            },
+            {
+              "id": "56d39fa059d6e41400146831",
+              "question": "What likely arose due to Chopin's technique with keyboards?",
+              "answers": [
+                {
+                  "text": "harmonic innovations",
+                  "answer_start": 9
+                }
+              ]
+            },
+            {
+              "id": "56d39fa059d6e41400146832",
+              "question": "Who wrote about Chopin's \"novel harmonic effects\"?",
+              "answers": [
+                {
+                  "text": "Temperley",
+                  "answer_start": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's music was used in the 1909 ballet Chopiniana, choreographed by Michel Fokine and orchestrated by Alexander Glazunov. Sergei Diaghilev commissioned additional orchestrations—from Stravinsky, Anatoly Lyadov, Sergei Taneyev and Nikolai Tcherepnin—for later productions, which used the title Les Sylphides.",
+          "qas": [
+            {
+              "id": "56cf5433aab44d1400b88fee",
+              "question": "What is the name of the ballet that included Chopin's work?",
+              "answers": [
+                {
+                  "text": "Chopiniana",
+                  "answer_start": 43
+                }
+              ]
+            },
+            {
+              "id": "56cf5433aab44d1400b88fef",
+              "question": "Who choreographed a ballet which included Chopin's work?",
+              "answers": [
+                {
+                  "text": "Michel Fokine",
+                  "answer_start": 72
+                }
+              ]
+            },
+            {
+              "id": "56cf5433aab44d1400b88ff0",
+              "question": "Chopiniana later went by a different name, what is that name?",
+              "answers": [
+                {
+                  "text": "Les Sylphides",
+                  "answer_start": 297
+                }
+              ]
+            },
+            {
+              "id": "56cf5433aab44d1400b88ff1",
+              "question": "Who orchestrated Chopiniana?",
+              "answers": [
+                {
+                  "text": "Alexander Glazunov",
+                  "answer_start": 106
+                }
+              ]
+            },
+            {
+              "id": "56cf5433aab44d1400b88ff2",
+              "question": "What year was the Chopiniana released?",
+              "answers": [
+                {
+                  "text": "1909",
+                  "answer_start": 31
+                }
+              ]
+            },
+            {
+              "id": "56d3a9bb2ccc5a1400d82dda",
+              "question": "Which 1909 ballet used Chopin's music?",
+              "answers": [
+                {
+                  "text": "Chopiniana",
+                  "answer_start": 43
+                }
+              ]
+            },
+            {
+              "id": "56d3a9bb2ccc5a1400d82ddb",
+              "question": "Who choreographed Chopiniana?",
+              "answers": [
+                {
+                  "text": "Michel Fokine",
+                  "answer_start": 72
+                }
+              ]
+            },
+            {
+              "id": "56d3a9bb2ccc5a1400d82ddc",
+              "question": "Who orchestrated Chopiniana?",
+              "answers": [
+                {
+                  "text": "Alexander Glazunov.",
+                  "answer_start": 106
+                }
+              ]
+            },
+            {
+              "id": "56d3a9bb2ccc5a1400d82ddd",
+              "question": "Sergei Diaghilev obtained additional orchestrations for subsequent productions, using which title?",
+              "answers": [
+                {
+                  "text": "Les Sylphides.",
+                  "answer_start": 297
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In 1841, Léon Escudier wrote of a recital given by Chopin that year, \"One may say that Chopin is the creator of a school of piano and a school of composition. In truth, nothing equals the lightness, the sweetness with which the composer preludes on the piano; moreover nothing may be compared to his works full of originality, distinction and grace.\" Chopin refused to conform to a standard method of playing and believed that there was no set technique for playing well. His style was based extensively on his use of very independent finger technique. In his Projet de méthode he wrote: \"Everything is a matter of knowing good fingering ... we need no less to use the rest of the hand, the wrist, the forearm and the upper arm.\" He further stated: \"One needs only to study a certain position of the hand in relation to the keys to obtain with ease the most beautiful quality of sound, to know how to play short notes and long notes, and [to attain] unlimited dexterity.\" The consequences of this approach to technique in Chopin's music include the frequent use of the entire range of the keyboard, passages in double octaves and other chord groupings, swiftly repeated notes, the use of grace notes, and the use of contrasting rhythms (four against three, for example) between the hands.",
+          "qas": [
+            {
+              "id": "56cff635234ae51400d9c184",
+              "question": "What was Chopin's style based upon?",
+              "answers": [
+                {
+                  "text": "independent finger technique",
+                  "answer_start": 523
+                }
+              ]
+            },
+            {
+              "id": "56d3a0d159d6e41400146835",
+              "question": "Who wrote about a Chopin 1841 recital?",
+              "answers": [
+                {
+                  "text": "Léon Escudier",
+                  "answer_start": 9
+                }
+              ]
+            },
+            {
+              "id": "56d3a0d159d6e41400146837",
+              "question": "What writing of Chopin talks about everything about piano playing has to do with proper fingering?",
+              "answers": [
+                {
+                  "text": "his Projet de méthode",
+                  "answer_start": 556
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "With his mazurkas and polonaises, Chopin has been credited with introducing to music a new sense of nationalism. Schumann, in his 1836 review of the piano concertos, highlighted the composer's strong feelings for his native Poland, writing that \"Now that the Poles are in deep mourning [after the failure of the November 1830 rising], their appeal to us artists is even stronger ... If the mighty autocrat in the north [i.e. Nicholas I of Russia] could know that in Chopin's works, in the simple strains of his mazurkas, there lurks a dangerous enemy, he would place a ban on his music. Chopin's works are cannon buried in flowers!\" The biography of Chopin published in 1863 under the name of Franz Liszt (but probably written by Carolyne zu Sayn-Wittgenstein) claims that Chopin \"must be ranked first among the first musicians ... individualizing in themselves the poetic sense of an entire nation.\"",
+          "qas": [
+            {
+              "id": "56cffa2a234ae51400d9c1cf",
+              "question": "Chopin was noted as introducing music to what?",
+              "answers": [
+                {
+                  "text": "sense of nationalism",
+                  "answer_start": 91
+                }
+              ]
+            },
+            {
+              "id": "56cffa2a234ae51400d9c1d0",
+              "question": "What year did Schumann review Chopin's piano concertos?",
+              "answers": [
+                {
+                  "text": "1836",
+                  "answer_start": 130
+                }
+              ]
+            },
+            {
+              "id": "56cffa2a234ae51400d9c1d1",
+              "question": "In his review Schumann made note of Chopin's emotions for what?",
+              "answers": [
+                {
+                  "text": "Poland",
+                  "answer_start": 224
+                }
+              ]
+            },
+            {
+              "id": "56cffa2a234ae51400d9c1d2",
+              "question": "Why did Schumann say the Poles were in mourning?",
+              "answers": [
+                {
+                  "text": "the failure of the November 1830",
+                  "answer_start": 293
+                }
+              ]
+            },
+            {
+              "id": "56cffa2a234ae51400d9c1d3",
+              "question": "A biography on Chopin released under Franz Liszt's name was likely written by who?",
+              "answers": [
+                {
+                  "text": "Carolyne zu Sayn-Wittgenstein",
+                  "answer_start": 730
+                }
+              ]
+            },
+            {
+              "id": "56d3a3df59d6e4140014685f",
+              "question": "Chopin was able to bring about a new sense of nationalism with his music because of his mazurkas and what?",
+              "answers": [
+                {
+                  "text": "polonaises",
+                  "answer_start": 22
+                }
+              ]
+            },
+            {
+              "id": "56d3a3df59d6e41400146860",
+              "question": "Who wrote a glowing review of Chopin's love for his country through his music in 1836?",
+              "answers": [
+                {
+                  "text": "Schumann",
+                  "answer_start": 113
+                }
+              ]
+            },
+            {
+              "id": "56d3a3df59d6e41400146861",
+              "question": "Schumann described Chopin's music as cannons buried in what?",
+              "answers": [
+                {
+                  "text": "flowers",
+                  "answer_start": 623
+                }
+              ]
+            },
+            {
+              "id": "56d3a3df59d6e41400146862",
+              "question": "Though Franz Liszt is credited with Chopin's 1863 biography, who probably actually wrote it?",
+              "answers": [
+                {
+                  "text": "Carolyne zu Sayn-Wittgenstein",
+                  "answer_start": 730
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Frédéric François Chopin (/ˈʃoʊpæn/; French pronunciation: ​[fʁe.de.ʁik fʁɑ̃.swa ʃɔ.pɛ̃]; 22 February or 1 March 1810 – 17 October 1849), born Fryderyk Franciszek Chopin,[n 1] was a Polish and French (by citizenship and birth of father) composer and a virtuoso pianist of the Romantic era, who wrote primarily for the solo piano. He gained and has maintained renown worldwide as one of the leading musicians of his era, whose \"poetic genius was based on a professional technique that was without equal in his generation.\" Chopin was born in what was then the Duchy of Warsaw, and grew up in Warsaw, which after 1815 became part of Congress Poland. A child prodigy, he completed his musical education and composed his earlier works in Warsaw before leaving Poland at the age of 20, less than a month before the outbreak of the November 1830 Uprising.",
+          "qas": [
+            {
+              "id": "56cbd2356d243a140015ed66",
+              "question": "What was Frédéric's nationalities?",
+              "answers": [
+                {
+                  "text": "Polish and French",
+                  "answer_start": 182
+                }
+              ]
+            },
+            {
+              "id": "56cbd2356d243a140015ed67",
+              "question": "In what era was Frédéric active in?",
+              "answers": [
+                {
+                  "text": "Romantic era",
+                  "answer_start": 276
+                }
+              ]
+            },
+            {
+              "id": "56cbd2356d243a140015ed68",
+              "question": "For what instrument did Frédéric write primarily for?",
+              "answers": [
+                {
+                  "text": "solo piano",
+                  "answer_start": 318
+                }
+              ]
+            },
+            {
+              "id": "56cbd2356d243a140015ed69",
+              "question": "In what area was Frédéric born in?",
+              "answers": [
+                {
+                  "text": "Duchy of Warsaw",
+                  "answer_start": 559
+                }
+              ]
+            },
+            {
+              "id": "56cbd2356d243a140015ed6a",
+              "question": "At what age did Frédéric depart from Poland?",
+              "answers": [
+                {
+                  "text": "20",
+                  "answer_start": 777
+                }
+              ]
+            },
+            {
+              "id": "56ce0a3762d2951400fa69d6",
+              "question": "What year was Chopin born?",
+              "answers": [
+                {
+                  "text": "1810",
+                  "answer_start": 113
+                }
+              ]
+            },
+            {
+              "id": "56ce0a3762d2951400fa69d7",
+              "question": "What era was Chopin active during?",
+              "answers": [
+                {
+                  "text": "Romantic era",
+                  "answer_start": 276
+                }
+              ]
+            },
+            {
+              "id": "56ce0a3762d2951400fa69d8",
+              "question": "Where did Chopin grow up?",
+              "answers": [
+                {
+                  "text": "Warsaw",
+                  "answer_start": 568
+                }
+              ]
+            },
+            {
+              "id": "56ce0a3762d2951400fa69d9",
+              "question": "What instrument did he mostly compose for?",
+              "answers": [
+                {
+                  "text": "solo piano",
+                  "answer_start": 318
+                }
+              ]
+            },
+            {
+              "id": "56ce0a3762d2951400fa69da",
+              "question": "At what age did Chopin  leave Poland?",
+              "answers": [
+                {
+                  "text": "20",
+                  "answer_start": 777
+                }
+              ]
+            },
+            {
+              "id": "56cf54a2aab44d1400b89006",
+              "question": "When did Chopin die?",
+              "answers": [
+                {
+                  "text": "17 October 1849",
+                  "answer_start": 120
+                }
+              ]
+            },
+            {
+              "id": "56cf54a2aab44d1400b89008",
+              "question": "What was Chopin's full name?",
+              "answers": [
+                {
+                  "text": "Fryderyk Franciszek Chopin",
+                  "answer_start": 143
+                }
+              ]
+            },
+            {
+              "id": "56cf54a2aab44d1400b89009",
+              "question": "The majority of Chopin's compositions were for what instrument?",
+              "answers": [
+                {
+                  "text": "solo piano",
+                  "answer_start": 318
+                }
+              ]
+            },
+            {
+              "id": "56cf54a2aab44d1400b8900a",
+              "question": "Chopin was active during what era?",
+              "answers": [
+                {
+                  "text": "Romantic era",
+                  "answer_start": 276
+                }
+              ]
+            },
+            {
+              "id": "56d1ca30e7d4791d009021a7",
+              "question": "In what year was Chopin born?",
+              "answers": [
+                {
+                  "text": "1810",
+                  "answer_start": 113
+                }
+              ]
+            },
+            {
+              "id": "56d1ca30e7d4791d009021a8",
+              "question": "In what city was Chopin born and raised?",
+              "answers": [
+                {
+                  "text": "Warsaw",
+                  "answer_start": 568
+                }
+              ]
+            },
+            {
+              "id": "56d1ca30e7d4791d009021a9",
+              "question": "How old was Chopin when he left Poland?",
+              "answers": [
+                {
+                  "text": "20",
+                  "answer_start": 777
+                }
+              ]
+            },
+            {
+              "id": "56d1ca30e7d4791d009021aa",
+              "question": "In what era of music did Chopin compose?",
+              "answers": [
+                {
+                  "text": "Romantic",
+                  "answer_start": 276
+                }
+              ]
+            },
+            {
+              "id": "56d1ca30e7d4791d009021ab",
+              "question": "What year did Chopin die?",
+              "answers": [
+                {
+                  "text": "1849",
+                  "answer_start": 131
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In his native Poland, in France, where he composed most of his works, and beyond, Chopin's music, his status as one of music's earliest superstars, his association (if only indirect) with political insurrection, his love life and his early death have made him, in the public consciousness, a leading symbol of the Romantic era. His works remain popular, and he has been the subject of numerous films and biographies of varying degrees of historical accuracy.",
+          "qas": [
+            {
+              "id": "56cbd8c66d243a140015ed85",
+              "question": "What was the degree of Frédéric's association with political insurrection?",
+              "answers": [
+                {
+                  "text": "indirect",
+                  "answer_start": 173
+                }
+              ]
+            },
+            {
+              "id": "56cbd8c66d243a140015ed86",
+              "question": "What parts of Frédéric's personal life influenced his legacy as a leading symbol of the era?",
+              "answers": [
+                {
+                  "text": "his love life and his early death",
+                  "answer_start": 212
+                }
+              ]
+            },
+            {
+              "id": "56cbd8c66d243a140015ed87",
+              "question": "In which era was Frédéric leave a legacy of as a leading symbol?",
+              "answers": [
+                {
+                  "text": "Romantic era",
+                  "answer_start": 314
+                }
+              ]
+            },
+            {
+              "id": "56cbd8c66d243a140015ed88",
+              "question": "In what forms of media has Frédéric been the subject of?",
+              "answers": [
+                {
+                  "text": "films and biographies",
+                  "answer_start": 394
+                }
+              ]
+            },
+            {
+              "id": "56ce1138aab44d1400b88428",
+              "question": "Where did Chopin create the majority of his compositions?",
+              "answers": [
+                {
+                  "text": "France",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56ce1138aab44d1400b88429",
+              "question": "Chopin is a native of what country?",
+              "answers": [
+                {
+                  "text": "Poland",
+                  "answer_start": 14
+                }
+              ]
+            },
+            {
+              "id": "56ce1138aab44d1400b8842a",
+              "question": "He had a non-direct association with what?",
+              "answers": [
+                {
+                  "text": "political insurrection",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56ce1138aab44d1400b8842b",
+              "question": "Chopin is closely associated with what era?",
+              "answers": [
+                {
+                  "text": "Romantic era",
+                  "answer_start": 314
+                }
+              ]
+            },
+            {
+              "id": "56cf5a5aaab44d1400b890dd",
+              "question": "Where did Chopin create most of his works?",
+              "answers": [
+                {
+                  "text": "France",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56cf5a5aaab44d1400b890de",
+              "question": "Chopin was indirectly related to what?",
+              "answers": [
+                {
+                  "text": "political insurrection",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56cf5a5aaab44d1400b890df",
+              "question": "Chopin is considered a prominent symbol of what?",
+              "answers": [
+                {
+                  "text": "Romantic era",
+                  "answer_start": 314
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Mozart's Requiem was sung at the funeral; the soloists were the soprano Jeanne-Anais Castellan, the mezzo-soprano Pauline Viardot, the tenor Alexis Dupont, and the bass Luigi Lablache; Chopin's Preludes No. 4 in E minor and No. 6 in B minor were also played. The organist at the funeral was Louis Lefébure-Wély. The funeral procession to Père Lachaise Cemetery, which included Chopin's sister Ludwika, was led by the aged Prince Adam Czartoryski. The pallbearers included Delacroix, Franchomme, and Camille Pleyel. At the graveside, the Funeral March from Chopin's Piano Sonata No. 2 was played, in Reber's instrumentation.",
+          "qas": [
+            {
+              "id": "56cfeb52234ae51400d9c0bf",
+              "question": "What song was sung at Chopin's funeral?",
+              "answers": [
+                {
+                  "text": "Mozart's Requiem",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56cfeb52234ae51400d9c0c0",
+              "question": "Who was the organist at Chopin's funeral?",
+              "answers": [
+                {
+                  "text": "Louis Lefébure-Wély",
+                  "answer_start": 291
+                }
+              ]
+            },
+            {
+              "id": "56cfeb52234ae51400d9c0c1",
+              "question": "Who led Chopin's funeral procession?",
+              "answers": [
+                {
+                  "text": "Prince Adam Czartoryski",
+                  "answer_start": 422
+                }
+              ]
+            },
+            {
+              "id": "56cfeb52234ae51400d9c0c2",
+              "question": "What was played at his graveside?",
+              "answers": [
+                {
+                  "text": "Funeral March from Chopin's Piano Sonata No. 2",
+                  "answer_start": 537
+                }
+              ]
+            },
+            {
+              "id": "56d38c2b59d6e41400146703",
+              "question": "What Mozart song was sung at Chopin's funeral?",
+              "answers": [
+                {
+                  "text": "Mozart's Requiem",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d38c2b59d6e41400146704",
+              "question": "Who was the organist for Chopin's funeral?",
+              "answers": [
+                {
+                  "text": "Louis Lefébure-Wély",
+                  "answer_start": 291
+                }
+              ]
+            },
+            {
+              "id": "56d38c2b59d6e41400146705",
+              "question": "Which cemetery was Chopin buried in?",
+              "answers": [
+                {
+                  "text": "Père Lachaise Cemetery",
+                  "answer_start": 338
+                }
+              ]
+            },
+            {
+              "id": "56d38c2b59d6e41400146706",
+              "question": "Who led the funeral procession?",
+              "answers": [
+                {
+                  "text": "Prince Adam Czartoryski",
+                  "answer_start": 422
+                }
+              ]
+            },
+            {
+              "id": "56d38c2b59d6e41400146707",
+              "question": "What was played at Chopin's graveside?",
+              "answers": [
+                {
+                  "text": "the Funeral March from Chopin's Piano Sonata No. 2",
+                  "answer_start": 533
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin was educated in the tradition of Beethoven, Haydn, Mozart and Clementi; he used Clementi's piano method with his own students. He was also influenced by Hummel's development of virtuoso, yet Mozartian, piano technique. He cited Bach and Mozart as the two most important composers in shaping his musical outlook. Chopin's early works are in the style of the \"brilliant\" keyboard pieces of his era as exemplified by the works of Ignaz Moscheles, Friedrich Kalkbrenner, and others. Less direct in the earlier period are the influences of Polish folk music and of Italian opera. Much of what became his typical style of ornamentation (for example, his fioriture) is taken from singing. His melodic lines were increasingly reminiscent of the modes and features of the music of his native country, such as drones.",
+          "qas": [
+            {
+              "id": "56cfed0f234ae51400d9c0db",
+              "question": "Whose piano method did Chopin teach his students?",
+              "answers": [
+                {
+                  "text": "Clementi",
+                  "answer_start": 69
+                }
+              ]
+            },
+            {
+              "id": "56d38d6559d6e4140014674f",
+              "question": "Whose piano method did Chopin use with his students?",
+              "answers": [
+                {
+                  "text": "Clementi",
+                  "answer_start": 69
+                }
+              ]
+            },
+            {
+              "id": "56d38d6559d6e41400146750",
+              "question": "Who did Chopin say were the two most important composers in his own music influences?",
+              "answers": [
+                {
+                  "text": "Bach and Mozart",
+                  "answer_start": 235
+                }
+              ]
+            },
+            {
+              "id": "56d38d6559d6e41400146751",
+              "question": "Chopin looked to Beethoven, Mozart, Clementi and who for his own music education?",
+              "answers": [
+                {
+                  "text": "Haydn",
+                  "answer_start": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Although this period had been productive, the bad weather had such a detrimental effect on Chopin's health that Sand determined to leave the island. To avoid further customs duties, Sand sold the piano to a local French couple, the Canuts.[n 8] The group traveled first to Barcelona, then to Marseilles, where they stayed for a few months while Chopin convalesced. In May 1839 they headed for the summer to Sand's estate at Nohant, where they spent most summers until 1846. In autumn they returned to Paris, where Chopin's apartment at 5 rue Tronchet was close to Sand's rented accommodation at the rue Pigalle. He frequently visited Sand in the evenings, but both retained some independence. In 1842 he and Sand moved to the Square d'Orléans, living in adjacent buildings.",
+          "qas": [
+            {
+              "id": "56cc0d816d243a140015ee78",
+              "question": "What is stated as having a negative effect on Frédéric's health during this productive time?",
+              "answers": [
+                {
+                  "text": "bad weather",
+                  "answer_start": 46
+                }
+              ]
+            },
+            {
+              "id": "56cc0d816d243a140015ee79",
+              "question": "What culture of French people did Sand sell the piano to?",
+              "answers": [
+                {
+                  "text": "Canuts",
+                  "answer_start": 232
+                }
+              ]
+            },
+            {
+              "id": "56cc0d816d243a140015ee7a",
+              "question": "What city did the group travel to in order to help Frédéric recover?",
+              "answers": [
+                {
+                  "text": "Marseilles",
+                  "answer_start": 292
+                }
+              ]
+            },
+            {
+              "id": "56cc0d816d243a140015ee7b",
+              "question": "Where was Sand's estate located where they stayed for the summers until 1846?",
+              "answers": [
+                {
+                  "text": "Nohant",
+                  "answer_start": 424
+                }
+              ]
+            },
+            {
+              "id": "56cc0d816d243a140015ee7c",
+              "question": "Where did Frédéric and Sand move to in 1842 in buildings next to each other?",
+              "answers": [
+                {
+                  "text": "Square d'Orléans",
+                  "answer_start": 726
+                }
+              ]
+            },
+            {
+              "id": "56cfde92234ae51400d9bfb7",
+              "question": "Who did Sand sell Chopin's piano to?",
+              "answers": [
+                {
+                  "text": "the Canuts",
+                  "answer_start": 228
+                }
+              ]
+            },
+            {
+              "id": "56cfde92234ae51400d9bfb8",
+              "question": "Where did the group travel to after Barcelona?",
+              "answers": [
+                {
+                  "text": "Marseilles",
+                  "answer_start": 292
+                }
+              ]
+            },
+            {
+              "id": "56cfde92234ae51400d9bfb9",
+              "question": "Where was Sand's home?",
+              "answers": [
+                {
+                  "text": "Nohant",
+                  "answer_start": 424
+                }
+              ]
+            },
+            {
+              "id": "56cfde92234ae51400d9bfba",
+              "question": "After returning to Paris where was Chopin's apartment?",
+              "answers": [
+                {
+                  "text": "5 rue Tronchet",
+                  "answer_start": 536
+                }
+              ]
+            },
+            {
+              "id": "56cfde92234ae51400d9bfbb",
+              "question": "In 1842 where did Chopin and Sand move?",
+              "answers": [
+                {
+                  "text": "Square d'Orléans",
+                  "answer_start": 726
+                }
+              ]
+            },
+            {
+              "id": "56d34c7c59d6e414001462a6",
+              "question": "What had a negative effect on Chopin's health?",
+              "answers": [
+                {
+                  "text": "the bad weather",
+                  "answer_start": 42
+                }
+              ]
+            },
+            {
+              "id": "56d34c7c59d6e414001462a7",
+              "question": "Who did Sand sell the piano to?",
+              "answers": [
+                {
+                  "text": "the Canuts.",
+                  "answer_start": 228
+                }
+              ]
+            },
+            {
+              "id": "56d34c7c59d6e414001462a8",
+              "question": "Where did they travel after leaving Barcelona?",
+              "answers": [
+                {
+                  "text": "Marseilles",
+                  "answer_start": 292
+                }
+              ]
+            },
+            {
+              "id": "56d34c7c59d6e414001462a9",
+              "question": "Where did Chopin and Sand move to in 1842?",
+              "answers": [
+                {
+                  "text": "Square d'Orléans",
+                  "answer_start": 726
+                }
+              ]
+            },
+            {
+              "id": "56d34c7c59d6e414001462aa",
+              "question": "Where did they spend most summers until 1846?",
+              "answers": [
+                {
+                  "text": "Nohant",
+                  "answer_start": 424
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin took the new salon genre of the nocturne, invented by the Irish composer John Field, to a deeper level of sophistication. He was the first to write ballades and scherzi as individual concert pieces. He essentially established a new genre with his own set of free-standing preludes (Op. 28, published 1839). He exploited the poetic potential of the concept of the concert étude, already being developed in the 1820s and 1830s by Liszt, Clementi and Moscheles, in his two sets of studies (Op. 10 published in 1833, Op. 25 in 1837).",
+          "qas": [
+            {
+              "id": "56cfed8a234ae51400d9c0e1",
+              "question": "Who is credited with creating the nocturne?",
+              "answers": [
+                {
+                  "text": "John Field",
+                  "answer_start": 80
+                }
+              ]
+            },
+            {
+              "id": "56cfed8a234ae51400d9c0e2",
+              "question": "Chopin was the first person to create what as singular concert pieces?",
+              "answers": [
+                {
+                  "text": "ballades and scherzi",
+                  "answer_start": 155
+                }
+              ]
+            },
+            {
+              "id": "56d38fa059d6e41400146771",
+              "question": "What new genre di John Field invent?",
+              "answers": [
+                {
+                  "text": "nocturne",
+                  "answer_start": 39
+                }
+              ]
+            },
+            {
+              "id": "56d38fa059d6e41400146772",
+              "question": "Chopin was first in writing what for concerts?",
+              "answers": [
+                {
+                  "text": "ballades and scherzi",
+                  "answer_start": 155
+                }
+              ]
+            },
+            {
+              "id": "56d38fa059d6e41400146773",
+              "question": "What musical concept did Chopin exploit?",
+              "answers": [
+                {
+                  "text": "concert étude",
+                  "answer_start": 370
+                }
+              ]
+            },
+            {
+              "id": "56d38fa059d6e41400146774",
+              "question": "What three other musicians were developing the new genre?",
+              "answers": [
+                {
+                  "text": "Liszt, Clementi and Moscheles",
+                  "answer_start": 435
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's music is frequently played with rubato, \"the practice in performance of disregarding strict time, 'robbing' some note-values for expressive effect\". There are differing opinions as to how much, and what type, of rubato is appropriate for his works. Charles Rosen comments that \"most of the written-out indications of rubato in Chopin are to be found in his mazurkas ... It is probable that Chopin used the older form of rubato so important to Mozart ... [where] the melody note in the right hand is delayed until after the note in the bass ... An allied form of this rubato is the arpeggiation of the chords thereby delaying the melody note; according to Chopin's pupil, Karol Mikuli, Chopin was firmly opposed to this practice.\"",
+          "qas": [
+            {
+              "id": "56cff885234ae51400d9c1b3",
+              "question": "Chopin's compositions are often played with what?",
+              "answers": [
+                {
+                  "text": "rubato",
+                  "answer_start": 41
+                }
+              ]
+            },
+            {
+              "id": "56cff885234ae51400d9c1b4",
+              "question": "What does rubato mean?",
+              "answers": [
+                {
+                  "text": "the practice in performance of disregarding strict time",
+                  "answer_start": 50
+                }
+              ]
+            },
+            {
+              "id": "56d3a2cd59d6e41400146849",
+              "question": "In Chopin's music where strict timing is disregarded, what is it called?",
+              "answers": [
+                {
+                  "text": "rubato",
+                  "answer_start": 41
+                }
+              ]
+            },
+            {
+              "id": "56d3a2cd59d6e4140014684a",
+              "question": "What type of Chopin's music had the most disregard for strict timing according to Charles Rosen?",
+              "answers": [
+                {
+                  "text": "mazurkas",
+                  "answer_start": 366
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Some of his friends provided music at his request; among them, Potocka sang and Franchomme played the cello. Chopin requested that his body be opened after death (for fear of being buried alive) and his heart returned to Warsaw where it rests at the Church of the Holy Cross. He also bequeathed his unfinished notes on a piano tuition method, Projet de méthode, to Alkan for completion. On 17 October, after midnight, the physician leaned over him and asked whether he was suffering greatly. \"No longer\", he replied. He died a few minutes before two o'clock in the morning. Those present at the deathbed appear to have included his sister Ludwika, Princess Marcelina Czartoryska, Sand's daughter Solange, and his close friend Thomas Albrecht. Later that morning, Solange's husband Clésinger made Chopin's death mask and a cast of his left hand.",
+          "qas": [
+            {
+              "id": "56cfe9df234ae51400d9c0a1",
+              "question": "Why did Chopin request being cut open after his death?",
+              "answers": [
+                {
+                  "text": "fear of being buried alive",
+                  "answer_start": 167
+                }
+              ]
+            },
+            {
+              "id": "56cfe9df234ae51400d9c0a3",
+              "question": "What did Chopin reply to the doctor when asked is he was suffering?",
+              "answers": [
+                {
+                  "text": "\"No longer\"",
+                  "answer_start": 492
+                }
+              ]
+            },
+            {
+              "id": "56cfe9df234ae51400d9c0a4",
+              "question": "Who made Chopin's death mask?",
+              "answers": [
+                {
+                  "text": "Clésinger",
+                  "answer_start": 781
+                }
+              ]
+            },
+            {
+              "id": "56d38a4a59d6e414001466bb",
+              "question": "Why did Chopin want his body opened when he died?",
+              "answers": [
+                {
+                  "text": "fear of being buried alive",
+                  "answer_start": 167
+                }
+              ]
+            },
+            {
+              "id": "56d38a4a59d6e414001466bf",
+              "question": "What did Solange's husband make hours after Chopin's death along with his death mask?",
+              "answers": [
+                {
+                  "text": "a cast of his left hand.",
+                  "answer_start": 820
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "At the funeral of the tenor Adolphe Nourrit in Paris in 1839, Chopin made a rare appearance at the organ, playing a transcription of Franz Schubert's lied Die Gestirne. On 26 July 1840 Chopin and Sand were present at the dress rehearsal of Berlioz's Grande symphonie funèbre et triomphale, composed to commemorate the tenth anniversary of the July Revolution. Chopin was reportedly unimpressed with the composition.",
+          "qas": [
+            {
+              "id": "56cc0f056d243a140015ee83",
+              "question": "What event were Chopin and Sand at on 26 July 1840?",
+              "answers": [
+                {
+                  "text": "Berlioz's Grande symphonie funèbre et triomphale",
+                  "answer_start": 240
+                }
+              ]
+            },
+            {
+              "id": "56cc0f056d243a140015ee84",
+              "question": "What anniversary was the July Revolution that Sand and Chopin were present at a dress rehearsal for?",
+              "answers": [
+                {
+                  "text": "tenth",
+                  "answer_start": 318
+                }
+              ]
+            },
+            {
+              "id": "56cfdf00234ae51400d9bfc7",
+              "question": "At whose funeral did Chopin play in 1839?",
+              "answers": [
+                {
+                  "text": "Adolphe Nourrit",
+                  "answer_start": 28
+                }
+              ]
+            },
+            {
+              "id": "56cfdf00234ae51400d9bfc8",
+              "question": "What instrument did Chopin play at  Adolphe Nourrit's funeral?",
+              "answers": [
+                {
+                  "text": "organ",
+                  "answer_start": 99
+                }
+              ]
+            },
+            {
+              "id": "56cfdf00234ae51400d9bfc9",
+              "question": "What piece did Chopin play at  Adolphe Nourrit's funeral?",
+              "answers": [
+                {
+                  "text": "Franz Schubert's lied Die Gestirne",
+                  "answer_start": 133
+                }
+              ]
+            },
+            {
+              "id": "56d34dea59d6e414001462b0",
+              "question": "Chopin attended the funeral of who in 1839?",
+              "answers": [
+                {
+                  "text": "Adolphe Nourrit",
+                  "answer_start": 28
+                }
+              ]
+            },
+            {
+              "id": "56d34dea59d6e414001462b1",
+              "question": "What did Chopin play at the funeral?",
+              "answers": [
+                {
+                  "text": "Franz Schubert's lied Die Gestirne.",
+                  "answer_start": 133
+                }
+              ]
+            },
+            {
+              "id": "56d34dea59d6e414001462b3",
+              "question": "What was the dress rehearsal for?",
+              "answers": [
+                {
+                  "text": "Berlioz's Grande symphonie funèbre et triomphale",
+                  "answer_start": 240
+                }
+              ]
+            },
+            {
+              "id": "56d34dea59d6e414001462b4",
+              "question": "It was in commemoration of the tenth anniversary of what?",
+              "answers": [
+                {
+                  "text": "the July Revolution.",
+                  "answer_start": 339
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's music remains very popular and is regularly performed, recorded and broadcast worldwide. The world's oldest monographic music competition, the International Chopin Piano Competition, founded in 1927, is held every five years in Warsaw. The Fryderyk Chopin Institute of Poland lists on its website over eighty societies world-wide devoted to the composer and his music. The Institute site also lists nearly 1,500 performances of Chopin works on YouTube as of January 2014.",
+          "qas": [
+            {
+              "id": "56cf5376aab44d1400b88fd8",
+              "question": "What is the name of the oldest music essay competition?",
+              "answers": [
+                {
+                  "text": "International Chopin Piano Competition",
+                  "answer_start": 152
+                }
+              ]
+            },
+            {
+              "id": "56cf5376aab44d1400b88fd9",
+              "question": "What year was the International Chopin Piano Competition founded?",
+              "answers": [
+                {
+                  "text": "1927",
+                  "answer_start": 203
+                }
+              ]
+            },
+            {
+              "id": "56cf5376aab44d1400b88fda",
+              "question": "Where is the International Chopin Piano Competition held?",
+              "answers": [
+                {
+                  "text": "Warsaw",
+                  "answer_start": 237
+                }
+              ]
+            },
+            {
+              "id": "56cf5376aab44d1400b88fdb",
+              "question": "How often is the International Chopin Piano Competition held?",
+              "answers": [
+                {
+                  "text": "every five years",
+                  "answer_start": 217
+                }
+              ]
+            },
+            {
+              "id": "56cf5376aab44d1400b88fdc",
+              "question": "The Fryderyk Chopin Institute of Poland includes approximately how many recordings of Chopin's work from Youtube?",
+              "answers": [
+                {
+                  "text": "1,500",
+                  "answer_start": 415
+                }
+              ]
+            },
+            {
+              "id": "56d3aa352ccc5a1400d82de2",
+              "question": "What is the world's oldest monographic music competition?",
+              "answers": [
+                {
+                  "text": "the International Chopin Piano Competition",
+                  "answer_start": 148
+                }
+              ]
+            },
+            {
+              "id": "56d3aa352ccc5a1400d82de3",
+              "question": "When was the International Chopin Piano Competition established?",
+              "answers": [
+                {
+                  "text": "1927",
+                  "answer_start": 203
+                }
+              ]
+            },
+            {
+              "id": "56d3aa352ccc5a1400d82de4",
+              "question": "There are over 80 societies throughout the world that have been established because of Chopin and his music according to who?",
+              "answers": [
+                {
+                  "text": "The Fryderyk Chopin Institute of Poland",
+                  "answer_start": 245
+                }
+              ]
+            },
+            {
+              "id": "56d3aa352ccc5a1400d82de5",
+              "question": "How many known works of Chopin's music were on YouTube up to the beginning of 2014?",
+              "answers": [
+                {
+                  "text": "nearly 1,500",
+                  "answer_start": 408
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Some of Chopin's well-known pieces have acquired descriptive titles, such as the Revolutionary Étude (Op. 10, No. 12), and the Minute Waltz (Op. 64, No. 1). However, with the exception of his Funeral March, the composer never named an instrumental work beyond genre and number, leaving all potential extramusical associations to the listener; the names by which many of his pieces are known were invented by others. There is no evidence to suggest that the Revolutionary Étude was written with the failed Polish uprising against Russia in mind; it merely appeared at that time. The Funeral March, the third movement of his Sonata No. 2 (Op. 35), the one case where he did give a title, was written before the rest of the sonata, but no specific event or death is known to have inspired it.",
+          "qas": [
+            {
+              "id": "56cfef3c234ae51400d9c10d",
+              "question": "What is another title Op. 10, No. 12 has garnered? ",
+              "answers": [
+                {
+                  "text": "the Revolutionary Étude",
+                  "answer_start": 77
+                }
+              ]
+            },
+            {
+              "id": "56cfef3c234ae51400d9c10e",
+              "question": "What is the only piece Chopin gave an actual title to?",
+              "answers": [
+                {
+                  "text": "Funeral March",
+                  "answer_start": 192
+                }
+              ]
+            },
+            {
+              "id": "56cfef3c234ae51400d9c10f",
+              "question": "The Funeral March was written as part of what piece?",
+              "answers": [
+                {
+                  "text": "Sonata No. 2",
+                  "answer_start": 623
+                }
+              ]
+            },
+            {
+              "id": "56d3913859d6e41400146793",
+              "question": "How many instrumental works did Chopin give a descriptive name to?",
+              "answers": [
+                {
+                  "text": "one",
+                  "answer_start": 650
+                }
+              ]
+            },
+            {
+              "id": "56d3913859d6e41400146795",
+              "question": "What descriptive name was Op. 10, No. 12 given?",
+              "answers": [
+                {
+                  "text": "Revolutionary Étude",
+                  "answer_start": 81
+                }
+              ]
+            },
+            {
+              "id": "56d3913859d6e41400146796",
+              "question": "What descriptive name was Op. 64, No. 1 given?",
+              "answers": [
+                {
+                  "text": "Minute Waltz",
+                  "answer_start": 127
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The preludes, many of which are very brief (some consisting of simple statements and developments of a single theme or figure), were described by Schumann as \"the beginnings of studies\". Inspired by J.S. Bach's The Well-Tempered Clavier, Chopin's preludes move up the circle of fifths (rather than Bach's chromatic scale sequence) to create a prelude in each major and minor tonality. The preludes were perhaps not intended to be played as a group, and may even have been used by him and later pianists as generic preludes to others of his pieces, or even to music by other composers, as Kenneth Hamilton suggests: he has noted a recording by Ferruccio Busoni of 1922, in which the Prelude Op. 28 No. 7 is followed by the Étude Op. 10 No. 5.",
+          "qas": [
+            {
+              "id": "56cff49a234ae51400d9c161",
+              "question": "What piece of Bach's did Chopin take inspiration for his preludes?",
+              "answers": [
+                {
+                  "text": "The Well-Tempered Clavier",
+                  "answer_start": 211
+                }
+              ]
+            },
+            {
+              "id": "56cff49a234ae51400d9c162",
+              "question": "Who suggested that Chopin's preludes were not intended to be played as a group?",
+              "answers": [
+                {
+                  "text": "Kenneth Hamilton",
+                  "answer_start": 588
+                }
+              ]
+            },
+            {
+              "id": "56d39cea59d6e41400146811",
+              "question": "What was described as \"the beginning of studies\" by Schumann?",
+              "answers": [
+                {
+                  "text": "The preludes",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d39cea59d6e41400146812",
+              "question": "What inspired Chopin for his preludes?",
+              "answers": [
+                {
+                  "text": "J.S. Bach's The Well-Tempered Clavier",
+                  "answer_start": 199
+                }
+              ]
+            },
+            {
+              "id": "56d39cea59d6e41400146813",
+              "question": "Kenneth Hamilton suggests that the preludes may not have been meant as a group but rather as what?",
+              "answers": [
+                {
+                  "text": "generic preludes to others of his pieces",
+                  "answer_start": 506
+                }
+              ]
+            },
+            {
+              "id": "56d39cea59d6e41400146814",
+              "question": "Who did a recording where Étude Op. 10 No. 5. follows relude Op. 28 No. 7?",
+              "answers": [
+                {
+                  "text": "Ferruccio Busoni",
+                  "answer_start": 643
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In October 1810, six months after Fryderyk's birth, the family moved to Warsaw, where his father acquired a post teaching French at the Warsaw Lyceum, then housed in the Saxon Palace. Fryderyk lived with his family in the Palace grounds. The father played the flute and violin; the mother played the piano and gave lessons to boys in the boarding house that the Chopins kept. Chopin was of slight build, and even in early childhood was prone to illnesses.",
+          "qas": [
+            {
+              "id": "56cbdcd16d243a140015eda2",
+              "question": "During what month did Frédéric move to Warsaw with his family?",
+              "answers": [
+                {
+                  "text": "October",
+                  "answer_start": 3
+                }
+              ]
+            },
+            {
+              "id": "56cbdcd16d243a140015eda3",
+              "question": "What language did Frédéric's father teach after they had moved to Warsaw?",
+              "answers": [
+                {
+                  "text": "French",
+                  "answer_start": 122
+                }
+              ]
+            },
+            {
+              "id": "56cbdcd16d243a140015eda4",
+              "question": "Where did Frédéric live with his family while they were in Warsaw?",
+              "answers": [
+                {
+                  "text": "the Palace grounds",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56cbdcd16d243a140015eda5",
+              "question": "What two instruments did Frédéric's father play during this time?",
+              "answers": [
+                {
+                  "text": "flute and violin",
+                  "answer_start": 260
+                }
+              ]
+            },
+            {
+              "id": "56cbdcd16d243a140015eda6",
+              "question": "What was Frédéric prone to during early childhood as a result of his slight build?",
+              "answers": [
+                {
+                  "text": "illnesses",
+                  "answer_start": 445
+                }
+              ]
+            },
+            {
+              "id": "56cf5e35aab44d1400b89147",
+              "question": "When did Chopin's family move to Warsaw?",
+              "answers": [
+                {
+                  "text": "October 1810",
+                  "answer_start": 3
+                }
+              ]
+            },
+            {
+              "id": "56cf5e35aab44d1400b89148",
+              "question": "Where did Chopin's father get a teaching position?",
+              "answers": [
+                {
+                  "text": "Warsaw Lyceum",
+                  "answer_start": 136
+                }
+              ]
+            },
+            {
+              "id": "56cf5e35aab44d1400b89149",
+              "question": "What instruments did Chopin's father play?",
+              "answers": [
+                {
+                  "text": "flute and violin",
+                  "answer_start": 260
+                }
+              ]
+            },
+            {
+              "id": "56cf5e35aab44d1400b8914a",
+              "question": "What instrument did Chopin's mother teach?",
+              "answers": [
+                {
+                  "text": "piano",
+                  "answer_start": 300
+                }
+              ]
+            },
+            {
+              "id": "56d1d4d3e7d4791d00902275",
+              "question": "How old was Chopin when his family moved to Warsaw?",
+              "answers": [
+                {
+                  "text": "six months",
+                  "answer_start": 17
+                }
+              ]
+            },
+            {
+              "id": "56d1d4d3e7d4791d00902276",
+              "question": "What language did Chopin's father teach?",
+              "answers": [
+                {
+                  "text": "French",
+                  "answer_start": 122
+                }
+              ]
+            },
+            {
+              "id": "56d1d4d3e7d4791d00902277",
+              "question": "What two instruments did Chopin's father play?",
+              "answers": [
+                {
+                  "text": "flute and violin",
+                  "answer_start": 260
+                }
+              ]
+            },
+            {
+              "id": "56d1d4d3e7d4791d00902278",
+              "question": "What instrument did Chopin's mother teach at the boarding house?",
+              "answers": [
+                {
+                  "text": "piano",
+                  "answer_start": 300
+                }
+              ]
+            },
+            {
+              "id": "56d1d4d3e7d4791d00902279",
+              "question": "Where did Chopin live with his family in Warsaw?",
+              "answers": [
+                {
+                  "text": "Saxon Palace.",
+                  "answer_start": 170
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin seldom performed publicly in Paris. In later years he generally gave a single annual concert at the Salle Pleyel, a venue that seated three hundred. He played more frequently at salons, but preferred playing at his own Paris apartment for small groups of friends. The musicologist Arthur Hedley has observed that \"As a pianist Chopin was unique in acquiring a reputation of the highest order on the basis of a minimum of public appearances—few more than thirty in the course of his lifetime.\" The list of musicians who took part in some of his concerts provides an indication of the richness of Parisian artistic life during this period. Examples include a concert on 23 March 1833, in which Chopin, Liszt and Hiller performed (on pianos) a concerto by J.S. Bach for three keyboards; and, on 3 March 1838, a concert in which Chopin, his pupil Adolphe Gutmann, Charles-Valentin Alkan, and Alkan's teacher Joseph Zimmermann performed Alkan's arrangement, for eight hands, of two movements from Beethoven's 7th symphony. Chopin was also involved in the composition of Liszt's Hexameron; he wrote the sixth (and final) variation on Bellini's theme. Chopin's music soon found success with publishers, and in 1833 he contracted with Maurice Schlesinger, who arranged for it to be published not only in France but, through his family connections, also in Germany and England.",
+          "qas": [
+            {
+              "id": "56cbfa0e6d243a140015ee2d",
+              "question": "What was Frédéric's favorite environment to perform in?",
+              "answers": [
+                {
+                  "text": "his own Paris apartment for small groups of friends",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56cbfa0e6d243a140015ee2e",
+              "question": "What instrument did Frédéric play in a performance on 23 March 1833?",
+              "answers": [
+                {
+                  "text": "pianos",
+                  "answer_start": 738
+                }
+              ]
+            },
+            {
+              "id": "56cf75794df3c31400b0d7d1",
+              "question": "Chopin gave a yearly performance where?",
+              "answers": [
+                {
+                  "text": "Salle Pleyel",
+                  "answer_start": 107
+                }
+              ]
+            },
+            {
+              "id": "56cf75794df3c31400b0d7d2",
+              "question": "Chopin worked with Liszt on what piece?",
+              "answers": [
+                {
+                  "text": "Hexameron",
+                  "answer_start": 1080
+                }
+              ]
+            },
+            {
+              "id": "56cf75794df3c31400b0d7d3",
+              "question": "In 1833 with whom with Chopin work to get his music published?",
+              "answers": [
+                {
+                  "text": "Maurice Schlesinger",
+                  "answer_start": 1234
+                }
+              ]
+            },
+            {
+              "id": "56cf75794df3c31400b0d7d4",
+              "question": "What is the name of Chopin's pupil who performed with him?",
+              "answers": [
+                {
+                  "text": "Adolphe Gutmann",
+                  "answer_start": 850
+                }
+              ]
+            },
+            {
+              "id": "56d31dcb59d6e41400146259",
+              "question": "Where did Chopin prefer to play for people?",
+              "answers": [
+                {
+                  "text": "apartment",
+                  "answer_start": 232
+                }
+              ]
+            },
+            {
+              "id": "56d31dcb59d6e4140014625b",
+              "question": "On March 23, 1833, who headlined and performed with Chopin at a concert?",
+              "answers": [
+                {
+                  "text": "Liszt and Hiller",
+                  "answer_start": 707
+                }
+              ]
+            },
+            {
+              "id": "56d31dcb59d6e4140014625c",
+              "question": "Who did Chopin contract with for publishing his music?",
+              "answers": [
+                {
+                  "text": "Maurice Schlesinger",
+                  "answer_start": 1234
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Although the two displayed great respect and admiration for each other, their friendship was uneasy and had some qualities of a love-hate relationship. Harold C. Schonberg believes that Chopin displayed a \"tinge of jealousy and spite\" towards Liszt's virtuosity on the piano, and others have also argued that he had become enchanted with Liszt's theatricality, showmanship and success. Liszt was the dedicatee of Chopin's Op. 10 Études, and his performance of them prompted the composer to write to Hiller, \"I should like to rob him of the way he plays my studies.\" However, Chopin expressed annoyance in 1843 when Liszt performed one of his nocturnes with the addition of numerous intricate embellishments, at which Chopin remarked that he should play the music as written or not play it at all, forcing an apology. Most biographers of Chopin state that after this the two had little to do with each other, although in his letters dated as late as 1848 he still referred to him as \"my friend Liszt\". Some commentators point to events in the two men's romantic lives which led to a rift between them; there are claims that Liszt had displayed jealousy of his mistress Marie d'Agoult's obsession with Chopin, while others believe that Chopin had become concerned about Liszt's growing relationship with George Sand.",
+          "qas": [
+            {
+              "id": "56cc02376d243a140015ee50",
+              "question": "What term describes the qualities of the relationship between Frédéric and Liszt?",
+              "answers": [
+                {
+                  "text": "love-hate relationship",
+                  "answer_start": 128
+                }
+              ]
+            },
+            {
+              "id": "56cc02376d243a140015ee51",
+              "question": "What three qualities of Liszt are stated to have captivated Frédéric?",
+              "answers": [
+                {
+                  "text": "theatricality, showmanship and success",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "56cc02376d243a140015ee52",
+              "question": "What did Frédéric receive from Liszt when the latter performed a nocturne with certain embellishments added?",
+              "answers": [
+                {
+                  "text": "an apology",
+                  "answer_start": 805
+                }
+              ]
+            },
+            {
+              "id": "56cc02376d243a140015ee53",
+              "question": "What did Frédéric introduce Liszt as in when referring to him in his letters up to 1848?",
+              "answers": [
+                {
+                  "text": "my friend Liszt",
+                  "answer_start": 983
+                }
+              ]
+            },
+            {
+              "id": "56cfdb3e234ae51400d9bf7d",
+              "question": "What piece did Chopin dedicate to Liszt?",
+              "answers": [
+                {
+                  "text": "Op. 10 Études",
+                  "answer_start": 422
+                }
+              ]
+            },
+            {
+              "id": "56cfdb3e234ae51400d9bf7f",
+              "question": "What was the name of Liszt's mistress?",
+              "answers": [
+                {
+                  "text": "Marie d'Agoult",
+                  "answer_start": 1168
+                }
+              ]
+            },
+            {
+              "id": "56d3227259d6e4140014627e",
+              "question": "Who did Chopin dedicate the Op. 10 Études to?",
+              "answers": [
+                {
+                  "text": "Liszt",
+                  "answer_start": 243
+                }
+              ]
+            },
+            {
+              "id": "56d3227259d6e4140014627f",
+              "question": "Who apologized to Chopin for adding embellishments to a musical piece he perforemed that was written by Chopin?",
+              "answers": [
+                {
+                  "text": "Liszt",
+                  "answer_start": 243
+                }
+              ]
+            },
+            {
+              "id": "56d3227259d6e41400146280",
+              "question": "What was the name of Liszt's mistress?",
+              "answers": [
+                {
+                  "text": "Marie d'Agoult",
+                  "answer_start": 1168
+                }
+              ]
+            },
+            {
+              "id": "56d3227259d6e41400146281",
+              "question": "Who did Chopin write to displaying his desire to take away a performers ability to play his music?",
+              "answers": [
+                {
+                  "text": "Hiller",
+                  "answer_start": 499
+                }
+              ]
+            },
+            {
+              "id": "56d3227259d6e41400146282",
+              "question": "What was the name of the man who biogrpahers think Chopin was concerned about Liszt's growing relationship with?",
+              "answers": [
+                {
+                  "text": "George Sand",
+                  "answer_start": 1302
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Although it is not known exactly when Chopin first met Liszt after arriving in Paris, on 12 December 1831 he mentioned in a letter to his friend Woyciechowski that \"I have met Rossini, Cherubini, Baillot, etc.—also Kalkbrenner. You would not believe how curious I was about Herz, Liszt, Hiller, etc.\" Liszt was in attendance at Chopin's Parisian debut on 26 February 1832 at the Salle Pleyel, which led him to remark: \"The most vigorous applause seemed not to suffice to our enthusiasm in the presence of this talented musician, who revealed a new phase of poetic sentiment combined with such happy innovation in the form of his art.\"",
+          "qas": [
+            {
+              "id": "56cbfcda6d243a140015ee40",
+              "question": "Who was the recipient of Frédéric's letter he wrote on 12 December 1831?",
+              "answers": [
+                {
+                  "text": "Woyciechowski",
+                  "answer_start": 145
+                }
+              ]
+            },
+            {
+              "id": "56cbfcda6d243a140015ee41",
+              "question": "What are the three names stated in Frédéric's letter that he had shown interest and curiosity in?",
+              "answers": [
+                {
+                  "text": "Herz, Liszt, Hiller",
+                  "answer_start": 274
+                }
+              ]
+            },
+            {
+              "id": "56cbfcda6d243a140015ee42",
+              "question": "Who is stated as being in attendance of Frédéric's first performance at the Salle Pleyel on 26 February 1832?",
+              "answers": [
+                {
+                  "text": "Liszt",
+                  "answer_start": 55
+                }
+              ]
+            },
+            {
+              "id": "56cf75c64df3c31400b0d7d9",
+              "question": "What was the date that LIszt first saw Chopin perform?",
+              "answers": [
+                {
+                  "text": "26 February 1832",
+                  "answer_start": 355
+                }
+              ]
+            },
+            {
+              "id": "56d3202159d6e4140014626d",
+              "question": "Which friend received the letter in which Chopin referenced Liszt?",
+              "answers": [
+                {
+                  "text": "Woyciechowski",
+                  "answer_start": 145
+                }
+              ]
+            },
+            {
+              "id": "56d3202159d6e4140014626f",
+              "question": "Where was Chopin's first concert in Paris held?",
+              "answers": [
+                {
+                  "text": "the Salle Pleyel",
+                  "answer_start": 375
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Possibly the first venture into fictional treatments of Chopin's life was a fanciful operatic version of some of its events. Chopin was written by Giacomo Orefice and produced in Milan in 1901. All the music is derived from that of Chopin.",
+          "qas": [
+            {
+              "id": "56cf4ee2aab44d1400b88fac",
+              "question": "When was the first fictionalized account of Chopin's life?",
+              "answers": [
+                {
+                  "text": "1901",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56cf4ee2aab44d1400b88fad",
+              "question": "Where was the first fictionalized account of Chopin's life created?",
+              "answers": [
+                {
+                  "text": "Milan",
+                  "answer_start": 179
+                }
+              ]
+            },
+            {
+              "id": "56cf4ee2aab44d1400b88fae",
+              "question": "Who is responsible for the first fictionalized account of Chopin's life?",
+              "answers": [
+                {
+                  "text": "Giacomo Orefice",
+                  "answer_start": 147
+                }
+              ]
+            },
+            {
+              "id": "56d3ac8e2ccc5a1400d82e1a",
+              "question": "What is thought to be the first fictionalized work about Chopin?",
+              "answers": [
+                {
+                  "text": "Chopin",
+                  "answer_start": 56
+                }
+              ]
+            },
+            {
+              "id": "56d3ac8e2ccc5a1400d82e1b",
+              "question": "What style is the fictionalized \"Chopin\" in?",
+              "answers": [
+                {
+                  "text": "opera",
+                  "answer_start": 85
+                }
+              ]
+            },
+            {
+              "id": "56d3ac8e2ccc5a1400d82e1c",
+              "question": "Who wrote the fictionalized \"Chopin?\"",
+              "answers": [
+                {
+                  "text": "Giacomo Orefice",
+                  "answer_start": 147
+                }
+              ]
+            },
+            {
+              "id": "56d3ac8e2ccc5a1400d82e1d",
+              "question": "When was the fictionalized \"Chopin\" produced?",
+              "answers": [
+                {
+                  "text": "1901.",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56d3ac8e2ccc5a1400d82e1e",
+              "question": "Where was the fictionalized \"Chopin\" produced?",
+              "answers": [
+                {
+                  "text": "Milan",
+                  "answer_start": 179
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Fryderyk's father, Nicolas Chopin, was a Frenchman from Lorraine who had emigrated to Poland in 1787 at the age of sixteen. Nicolas tutored children of the Polish aristocracy, and in 1806 married Justyna Krzyżanowska, a poor relative of the Skarbeks, one of the families for whom he worked. Fryderyk was baptized on Easter Sunday, 23 April 1810, in the same church where his parents had married, in Brochów. His eighteen-year-old godfather, for whom he was named, was Fryderyk Skarbek, a pupil of Nicolas Chopin. Fryderyk was the couple's second child and only son; he had an elder sister, Ludwika (1807–55), and two younger sisters, Izabela (1811–81) and Emilia (1812–27). Nicolas was devoted to his adopted homeland, and insisted on the use of the Polish language in the household.",
+          "qas": [
+            {
+              "id": "56cbdbf36d243a140015ed99",
+              "question": "Who did Frédéric's father marry in 1806?",
+              "answers": [
+                {
+                  "text": "Justyna Krzyżanowska",
+                  "answer_start": 196
+                }
+              ]
+            },
+            {
+              "id": "56cbdbf36d243a140015ed9a",
+              "question": "On what date was Frédéric baptised?",
+              "answers": [
+                {
+                  "text": "23 April 1810",
+                  "answer_start": 331
+                }
+              ]
+            },
+            {
+              "id": "56cbdbf36d243a140015ed9c",
+              "question": "What language did Frédéric's father, Nicolas, insist on using in the household?",
+              "answers": [
+                {
+                  "text": "Polish",
+                  "answer_start": 156
+                }
+              ]
+            },
+            {
+              "id": "56cf5bfcaab44d1400b89111",
+              "question": "What was the given name of Chopin's father?",
+              "answers": [
+                {
+                  "text": "Nicolas",
+                  "answer_start": 19
+                }
+              ]
+            },
+            {
+              "id": "56cf5bfcaab44d1400b89112",
+              "question": "Where was Chopin's father from?",
+              "answers": [
+                {
+                  "text": "Lorraine",
+                  "answer_start": 56
+                }
+              ]
+            },
+            {
+              "id": "56cf5bfcaab44d1400b89113",
+              "question": "Chopin's father married who?",
+              "answers": [
+                {
+                  "text": "Justyna Krzyżanowska",
+                  "answer_start": 196
+                }
+              ]
+            },
+            {
+              "id": "56cf5bfcaab44d1400b89114",
+              "question": "What is the name of Chopin's godfather?",
+              "answers": [
+                {
+                  "text": "Fryderyk Skarbek",
+                  "answer_start": 468
+                }
+              ]
+            },
+            {
+              "id": "56cf5bfcaab44d1400b89115",
+              "question": "What is the name of Chopin's eldest sister?",
+              "answers": [
+                {
+                  "text": "Ludwika",
+                  "answer_start": 590
+                }
+              ]
+            },
+            {
+              "id": "56d1d3fee7d4791d00902263",
+              "question": "What was Chopin's father's first name?",
+              "answers": [
+                {
+                  "text": "Nicolas",
+                  "answer_start": 19
+                }
+              ]
+            },
+            {
+              "id": "56d1d3fee7d4791d00902264",
+              "question": "From where id Chopin's father emigrate from?",
+              "answers": [
+                {
+                  "text": "Lorraine",
+                  "answer_start": 56
+                }
+              ]
+            },
+            {
+              "id": "56d1d3fee7d4791d00902266",
+              "question": "What is Chopin's older sister's name?",
+              "answers": [
+                {
+                  "text": "Ludwika",
+                  "answer_start": 590
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In 1827, soon after the death of Chopin's youngest sister Emilia, the family moved from the Warsaw University building, adjacent to the Kazimierz Palace, to lodgings just across the street from the university, in the south annex of the Krasiński Palace on Krakowskie Przedmieście,[n 5] where Chopin lived until he left Warsaw in 1830.[n 6] Here his parents continued running their boarding house for male students; the Chopin Family Parlour (Salonik Chopinów) became a museum in the 20th century. In 1829 the artist Ambroży Mieroszewski executed a set of portraits of Chopin family members, including the first known portrait of the composer.[n 7]",
+          "qas": [
+            {
+              "id": "56cbe5df6d243a140015edd4",
+              "question": "During what year did Frédéric's youngest sister, Emilia, pass away?",
+              "answers": [
+                {
+                  "text": "1827",
+                  "answer_start": 3
+                }
+              ]
+            },
+            {
+              "id": "56cbe5df6d243a140015edd5",
+              "question": "What street did Frédéric's family move to after the death of his youngest sister?",
+              "answers": [
+                {
+                  "text": "Krakowskie Przedmieście",
+                  "answer_start": 256
+                }
+              ]
+            },
+            {
+              "id": "56cbe5df6d243a140015edd6",
+              "question": "What year did Frédéric leave Warsaw after moving with his family to the south annex of Krasiński Palace?",
+              "answers": [
+                {
+                  "text": "1830",
+                  "answer_start": 329
+                }
+              ]
+            },
+            {
+              "id": "56cbe5df6d243a140015edd7",
+              "question": "What did the Chopin's family business become in the 20th century?",
+              "answers": [
+                {
+                  "text": "a museum",
+                  "answer_start": 467
+                }
+              ]
+            },
+            {
+              "id": "56cbe5df6d243a140015edd8",
+              "question": "Which artist created the first known portrait of Frédéric?",
+              "answers": [
+                {
+                  "text": "Ambroży Mieroszewski",
+                  "answer_start": 516
+                }
+              ]
+            },
+            {
+              "id": "56cf66734df3c31400b0d713",
+              "question": "What year did Chopin's sister Emilia die?",
+              "answers": [
+                {
+                  "text": "1827",
+                  "answer_start": 3
+                }
+              ]
+            },
+            {
+              "id": "56cf66734df3c31400b0d714",
+              "question": "What year did Chopin leave Warsaw?",
+              "answers": [
+                {
+                  "text": "1830",
+                  "answer_start": 329
+                }
+              ]
+            },
+            {
+              "id": "56cf66734df3c31400b0d715",
+              "question": "What was the Chopin family's business?",
+              "answers": [
+                {
+                  "text": "boarding house for male students",
+                  "answer_start": 381
+                }
+              ]
+            },
+            {
+              "id": "56cf66734df3c31400b0d717",
+              "question": "What artist painted the Chopin family?",
+              "answers": [
+                {
+                  "text": "Ambroży Mieroszewski",
+                  "answer_start": 516
+                }
+              ]
+            },
+            {
+              "id": "56d3123b59d6e41400146204",
+              "question": "Who in Chopin's family died shortly before they moved in 1827?",
+              "answers": [
+                {
+                  "text": "sister Emilia",
+                  "answer_start": 51
+                }
+              ]
+            },
+            {
+              "id": "56d3123b59d6e41400146205",
+              "question": "What year did Chopin leave Warsaw?",
+              "answers": [
+                {
+                  "text": "1830",
+                  "answer_start": 329
+                }
+              ]
+            },
+            {
+              "id": "56d3123b59d6e41400146206",
+              "question": "What was the Chopin boarding house called in English?",
+              "answers": [
+                {
+                  "text": "Chopin Family Parlour",
+                  "answer_start": 419
+                }
+              ]
+            },
+            {
+              "id": "56d3123b59d6e41400146207",
+              "question": "What artist made portraits of the Chopin family in 1829?",
+              "answers": [
+                {
+                  "text": "Ambroży Mieroszewski",
+                  "answer_start": 516
+                }
+              ]
+            },
+            {
+              "id": "56d3123b59d6e41400146208",
+              "question": "Was the Chopin family boarding house for male or female students?",
+              "answers": [
+                {
+                  "text": "male",
+                  "answer_start": 400
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Some modern commentators have argued against exaggerating Chopin's primacy as a \"nationalist\" or \"patriotic\" composer. George Golos refers to earlier \"nationalist\" composers in Central Europe, including Poland's Michał Kleofas Ogiński and Franciszek Lessel, who utilised polonaise and mazurka forms. Barbara Milewski suggests that Chopin's experience of Polish music came more from \"urbanised\" Warsaw versions than from folk music, and that attempts (by Jachimecki and others) to demonstrate genuine folk music in his works are without basis. Richard Taruskin impugns Schumann's attitude toward Chopin's works as patronizing and comments that Chopin \"felt his Polish patriotism deeply and sincerely\" but consciously modelled his works on the tradition of Bach, Beethoven, Schubert and Field.",
+          "qas": [
+            {
+              "id": "56cffb2b234ae51400d9c1e1",
+              "question": "Who said that Chopin's familiarity with Polish music was more \"urbanised\"  than true folk music?",
+              "answers": [
+                {
+                  "text": "Barbara Milewski",
+                  "answer_start": 300
+                }
+              ]
+            },
+            {
+              "id": "56cffb2b234ae51400d9c1e2",
+              "question": "George Golos references what two musicians when claiming Chopin's nationalism was overrated? ",
+              "answers": [
+                {
+                  "text": "Michał Kleofas Ogiński and Franciszek Lessel",
+                  "answer_start": 212
+                }
+              ]
+            },
+            {
+              "id": "56d3a46a59d6e41400146869",
+              "question": "Who said Chopin's works were modeled after Bach, Beethoven, Schubert and Field?",
+              "answers": [
+                {
+                  "text": "Richard Taruskin",
+                  "answer_start": 543
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "During the summers at Nohant, particularly in the years 1839–43, Chopin found quiet, productive days during which he composed many works, including his Polonaise in A-flat major, Op. 53. Among the visitors to Nohant were Delacroix and the mezzo-soprano Pauline Viardot, whom Chopin had advised on piano technique and composition. Delacroix gives an account of staying at Nohant in a letter of 7 June 1842:",
+          "qas": [
+            {
+              "id": "56cc100b6d243a140015ee8a",
+              "question": "What is the example given of a work produced by Frédéric during calm summers at Nohant?",
+              "answers": [
+                {
+                  "text": "Polonaise in A-flat major, Op. 53",
+                  "answer_start": 152
+                }
+              ]
+            },
+            {
+              "id": "56cc100b6d243a140015ee8c",
+              "question": "Which of the two people that visited Chopin were tutored by him on piano?",
+              "answers": [
+                {
+                  "text": "Pauline Viardot",
+                  "answer_start": 253
+                }
+              ]
+            },
+            {
+              "id": "56cc100b6d243a140015ee8d",
+              "question": "On what date did Delacroix write a letter based on his visit at Nohant?",
+              "answers": [
+                {
+                  "text": "7 June 1842",
+                  "answer_start": 393
+                }
+              ]
+            },
+            {
+              "id": "56cfdf7b234ae51400d9bfd6",
+              "question": "What did Chopin help Pauline Viardot with?",
+              "answers": [
+                {
+                  "text": "piano technique and composition",
+                  "answer_start": 297
+                }
+              ]
+            },
+            {
+              "id": "56d34ffe59d6e414001462bb",
+              "question": "Who were two visitors to Chopin while in Nohant?",
+              "answers": [
+                {
+                  "text": "Delacroix and the mezzo-soprano Pauline Viardot",
+                  "answer_start": 221
+                }
+              ]
+            },
+            {
+              "id": "56d34ffe59d6e414001462bc",
+              "question": "What two things did Chopin advise Viardot on?",
+              "answers": [
+                {
+                  "text": "piano technique and composition.",
+                  "answer_start": 297
+                }
+              ]
+            },
+            {
+              "id": "56d34ffe59d6e414001462bd",
+              "question": "Who wrote a letter on June 7, 1842 about a stay in Nohant?",
+              "answers": [
+                {
+                  "text": "Delacroix",
+                  "answer_start": 221
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In the spring of 1834, Chopin attended the Lower Rhenish Music Festival in Aix-la-Chapelle with Hiller, and it was there that Chopin met Felix Mendelssohn. After the festival, the three visited Düsseldorf, where Mendelssohn had been appointed musical director. They spent what Mendelssohn described as \"a very agreeable day\", playing and discussing music at his piano, and met Friedrich Wilhelm Schadow, director of the Academy of Art, and some of his eminent pupils such as Lessing, Bendemann, Hildebrandt and Sohn. In 1835 Chopin went to Carlsbad, where he spent time with his parents; it was the last time he would see them. On his way back to Paris, he met old friends from Warsaw, the Wodzińskis. He had made the acquaintance of their daughter Maria in Poland five years earlier, when she was eleven. This meeting prompted him to stay for two weeks in Dresden, when he had previously intended to return to Paris via Leipzig. The sixteen-year-old girl's portrait of the composer is considered, along with Delacroix's, as among Chopin's best likenesses. In October he finally reached Leipzig, where he met Schumann, Clara Wieck and Felix Mendelssohn, who organised for him a performance of his own oratorio St. Paul, and who considered him \"a perfect musician\". In July 1836 Chopin travelled to Marienbad and Dresden to be with the Wodziński family, and in September he proposed to Maria, whose mother Countess Wodzińska approved in principle. Chopin went on to Leipzig, where he presented Schumann with his G minor Ballade. At the end of 1836 he sent Maria an album in which his sister Ludwika had inscribed seven of his songs, and his 1835 Nocturne in C-sharp minor, Op. 27, No. 1. The anodyne thanks he received from Maria proved to be the last letter he was to have from her.",
+          "qas": [
+            {
+              "id": "56cbfbdd6d243a140015ee36",
+              "question": "Who did Frédéric meet in the spring of 1834 at the Lower Rhenish Music Festival?",
+              "answers": [
+                {
+                  "text": "Felix Mendelssohn",
+                  "answer_start": 137
+                }
+              ]
+            },
+            {
+              "id": "56cbfbdd6d243a140015ee37",
+              "question": "What two activities did Frédéric do while visiting for a day in Düsseldorf with Mendelssohn and Hiller?",
+              "answers": [
+                {
+                  "text": "playing and discussing music",
+                  "answer_start": 326
+                }
+              ]
+            },
+            {
+              "id": "56cbfbdd6d243a140015ee38",
+              "question": "Who was the director of the Academy of Art that Frédéric met while in Düsseldorf?",
+              "answers": [
+                {
+                  "text": "Friedrich Wilhelm Schadow",
+                  "answer_start": 377
+                }
+              ]
+            },
+            {
+              "id": "56cbfbdd6d243a140015ee39",
+              "question": "Where were Frédéric's parents located at when he saw them for the final time in 1835?",
+              "answers": [
+                {
+                  "text": "Carlsbad",
+                  "answer_start": 540
+                }
+              ]
+            },
+            {
+              "id": "56cf7b8a4df3c31400b0d81f",
+              "question": "Where did Chopin meet Felix Mendelssohn?",
+              "answers": [
+                {
+                  "text": "the Lower Rhenish Music Festival",
+                  "answer_start": 39
+                }
+              ]
+            },
+            {
+              "id": "56cf7b8a4df3c31400b0d820",
+              "question": "Who did Chopin attend the Lower Rhenish Music Festival with?",
+              "answers": [
+                {
+                  "text": "Hiller",
+                  "answer_start": 96
+                }
+              ]
+            },
+            {
+              "id": "56cf7b8a4df3c31400b0d821",
+              "question": "In 1835 where did Chopin and his parents visit?",
+              "answers": [
+                {
+                  "text": "Carlsbad",
+                  "answer_start": 540
+                }
+              ]
+            },
+            {
+              "id": "56cf7b8a4df3c31400b0d822",
+              "question": "When did Chopin propose marriage to Maria Wodziński?",
+              "answers": [
+                {
+                  "text": "July 1836",
+                  "answer_start": 1268
+                }
+              ]
+            },
+            {
+              "id": "56cf7b8a4df3c31400b0d823",
+              "question": "Who was Maria's mother?",
+              "answers": [
+                {
+                  "text": "Countess Wodzińska",
+                  "answer_start": 1405
+                }
+              ]
+            },
+            {
+              "id": "56d31f8a59d6e41400146262",
+              "question": "Who did Chopin meet at a music festival early in 1834?",
+              "answers": [
+                {
+                  "text": "Felix Mendelssohn",
+                  "answer_start": 137
+                }
+              ]
+            },
+            {
+              "id": "56d31f8a59d6e41400146263",
+              "question": "Where did Chopin and Hiller go with the person Chopin met in the spring of 1834?",
+              "answers": [
+                {
+                  "text": "Düsseldorf",
+                  "answer_start": 194
+                }
+              ]
+            },
+            {
+              "id": "56d31f8a59d6e41400146264",
+              "question": "What was Friedrich Wilhelm Schadow position?",
+              "answers": [
+                {
+                  "text": "director of the Academy of Art",
+                  "answer_start": 404
+                }
+              ]
+            },
+            {
+              "id": "56d31f8a59d6e41400146266",
+              "question": "What was the first name of the girl Chopin proposed to?",
+              "answers": [
+                {
+                  "text": "Maria",
+                  "answer_start": 749
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's mazurkas and waltzes are all in straightforward ternary or episodic form, sometimes with a coda. The mazurkas often show more folk features than many of his other works, sometimes including modal scales and harmonies and the use of drone basses. However, some also show unusual sophistication, for example Op. 63 No. 3, which includes a canon at one beat's distance, a great rarity in music.",
+          "qas": [
+            {
+              "id": "56cff351234ae51400d9c14d",
+              "question": "Chopin's mazurkas contain more of what than his other compositions? ",
+              "answers": [
+                {
+                  "text": "folk features",
+                  "answer_start": 135
+                }
+              ]
+            },
+            {
+              "id": "56d39a6a59d6e414001467f3",
+              "question": "What form are Chopin's mazurkas and waltzes in?",
+              "answers": [
+                {
+                  "text": "straightforward ternary or episodic form, sometimes with a coda.",
+                  "answer_start": 41
+                }
+              ]
+            },
+            {
+              "id": "56d39a6a59d6e414001467f4",
+              "question": "Which of Chopin's works shows more folk aspects?",
+              "answers": [
+                {
+                  "text": "mazurkas",
+                  "answer_start": 9
+                }
+              ]
+            },
+            {
+              "id": "56d39a6a59d6e414001467f5",
+              "question": "What type of bass do Chopin's mazurkas exhibit?",
+              "answers": [
+                {
+                  "text": "drone bass",
+                  "answer_start": 241
+                }
+              ]
+            },
+            {
+              "id": "56d39a6a59d6e414001467f6",
+              "question": "What does Chopin's Op. 63 No. 3 have that is rare?",
+              "answers": [
+                {
+                  "text": "a canon at one beat's distance",
+                  "answer_start": 344
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's output as a composer throughout this period declined in quantity year by year. Whereas in 1841 he had written a dozen works, only six were written in 1842 and six shorter pieces in 1843. In 1844 he wrote only the Op. 58 sonata. 1845 saw the completion of three mazurkas (Op. 59). Although these works were more refined than many of his earlier compositions, Zamoyski opines that \"his powers of concentration were failing and his inspiration was beset by anguish, both emotional and intellectual.\"",
+          "qas": [
+            {
+              "id": "56cc15956d243a140015eea8",
+              "question": "What was the name of the single piece of work he wrote in 1844?",
+              "answers": [
+                {
+                  "text": "Op. 58 sonata",
+                  "answer_start": 222
+                }
+              ]
+            },
+            {
+              "id": "56cc15956d243a140015eea9",
+              "question": "What can be said of these works compared to his work in other years even though the quantity was less?",
+              "answers": [
+                {
+                  "text": "more refined than many of his earlier compositions",
+                  "answer_start": 315
+                }
+              ]
+            },
+            {
+              "id": "56cfe1d7234ae51400d9bff7",
+              "question": "How many pieces did Chopin write in 1841?",
+              "answers": [
+                {
+                  "text": "a dozen",
+                  "answer_start": 119
+                }
+              ]
+            },
+            {
+              "id": "56cfe1d7234ae51400d9bff8",
+              "question": "How many pieces did Chopin compose in 1842?",
+              "answers": [
+                {
+                  "text": "six",
+                  "answer_start": 139
+                }
+              ]
+            },
+            {
+              "id": "56cfe1d7234ae51400d9bff9",
+              "question": "What piece did Chopin compose in 1844?",
+              "answers": [
+                {
+                  "text": "Op. 58 sonata",
+                  "answer_start": 222
+                }
+              ]
+            },
+            {
+              "id": "56d3af3e2ccc5a1400d82e41",
+              "question": "How many works did Chopin write in 1842?",
+              "answers": [
+                {
+                  "text": "six",
+                  "answer_start": 139
+                }
+              ]
+            },
+            {
+              "id": "56d3af3e2ccc5a1400d82e42",
+              "question": "How many works did Chopin write in 1843?",
+              "answers": [
+                {
+                  "text": "six shorter pieces",
+                  "answer_start": 168
+                }
+              ]
+            },
+            {
+              "id": "56d3af3e2ccc5a1400d82e44",
+              "question": "How many works did Chopin write in 1845?",
+              "answers": [
+                {
+                  "text": "three mazurkas",
+                  "answer_start": 264
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The British Library notes that \"Chopin's works have been recorded by all the great pianists of the recording era.\" The earliest recording was an 1895 performance by Paul Pabst of the Nocturne in E major Op. 62 No. 2. The British Library site makes available a number of historic recordings, including some by Alfred Cortot, Ignaz Friedman, Vladimir Horowitz, Benno Moiseiwitsch, Paderewski, Arthur Rubinstein, Xaver Scharwenka and many others. A select discography of recordings of Chopin works by pianists representing the various pedagogic traditions stemming from Chopin is given by Methuen-Campbell in his work tracing the lineage and character of those traditions.",
+          "qas": [
+            {
+              "id": "56cf5284aab44d1400b88fca",
+              "question": "What year was the earliest Chopin recording created?",
+              "answers": [
+                {
+                  "text": "1895",
+                  "answer_start": 145
+                }
+              ]
+            },
+            {
+              "id": "56cf5284aab44d1400b88fcb",
+              "question": "What is the title of the earliest known recording of Chopin's work?",
+              "answers": [
+                {
+                  "text": "Nocturne in E major Op. 62 No. 2",
+                  "answer_start": 183
+                }
+              ]
+            },
+            {
+              "id": "56cf5284aab44d1400b88fcc",
+              "question": "Who played the earlier known recording of Chopin's work?",
+              "answers": [
+                {
+                  "text": "Paul Pabst",
+                  "answer_start": 165
+                }
+              ]
+            },
+            {
+              "id": "56d3aab62ccc5a1400d82dea",
+              "question": "What has stated that every pianist in the recording era has used Chopin's music?",
+              "answers": [
+                {
+                  "text": "The British Library",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d3aab62ccc5a1400d82dec",
+              "question": "When did Pabst record his Chopin performance?",
+              "answers": [
+                {
+                  "text": "1895",
+                  "answer_start": 145
+                }
+              ]
+            },
+            {
+              "id": "56d3aab62ccc5a1400d82ded",
+              "question": "Who has given a discography of pianists' representation of Chopin's pedagogic style?",
+              "answers": [
+                {
+                  "text": "Methuen-Campbell",
+                  "answer_start": 586
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Two Polish friends in Paris were also to play important roles in Chopin's life there. His fellow student at the Warsaw Conservatory, Julian Fontana, had originally tried unsuccessfully to establish himself in England; Albert Grzymała, who in Paris became a wealthy financier and society figure, often acted as Chopin's adviser and \"gradually began to fill the role of elder brother in [his] life.\" Fontana was to become, in the words of Michałowski and Samson, Chopin's \"general factotum and copyist\".",
+          "qas": [
+            {
+              "id": "56cbf5106d243a140015ee18",
+              "question": "Which friend of Frédéric failed to achieve success in England?",
+              "answers": [
+                {
+                  "text": "Julian Fontana",
+                  "answer_start": 133
+                }
+              ]
+            },
+            {
+              "id": "56cbf5106d243a140015ee19",
+              "question": "Who was Frédéric's trusted adviser while in Paris?",
+              "answers": [
+                {
+                  "text": "Albert Grzymała",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56cbf5106d243a140015ee1a",
+              "question": "What familial role was Albert Grzymała compared to in regards to Frédéric?",
+              "answers": [
+                {
+                  "text": "elder brother",
+                  "answer_start": 368
+                }
+              ]
+            },
+            {
+              "id": "56cbf5106d243a140015ee1b",
+              "question": "Who is stated as a jack of all trades in service to Frédéric?",
+              "answers": [
+                {
+                  "text": "Julian Fontana",
+                  "answer_start": 133
+                }
+              ]
+            },
+            {
+              "id": "56cbf5106d243a140015ee1c",
+              "question": "What nationality were the two friends who served as a pivotal influence in Frédéric's life while in Paris?",
+              "answers": [
+                {
+                  "text": "Polish",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "56cf6f874df3c31400b0d796",
+              "question": "Julian Fontana tried to find his way where before moving to Paris?",
+              "answers": [
+                {
+                  "text": "England",
+                  "answer_start": 209
+                }
+              ]
+            },
+            {
+              "id": "56d31b3759d6e41400146244",
+              "question": "Where did Julian Fontana fail to get established?",
+              "answers": [
+                {
+                  "text": "England",
+                  "answer_start": 209
+                }
+              ]
+            },
+            {
+              "id": "56d31b3759d6e41400146245",
+              "question": "Who did Chopin know that became rich in Paris?",
+              "answers": [
+                {
+                  "text": "Albert Grzymała",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56d31b3759d6e41400146246",
+              "question": "Which friend of Chopin became like an older brother to him?",
+              "answers": [
+                {
+                  "text": "Albert Grzymała",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56d31b3759d6e41400146247",
+              "question": "Which friend took on the role of several jobs to help Chopin including copyist?",
+              "answers": [
+                {
+                  "text": "Julian Fontana",
+                  "answer_start": 133
+                }
+              ]
+            },
+            {
+              "id": "56d31b3759d6e41400146248",
+              "question": "Where were Chopin and Fontana students together?",
+              "answers": [
+                {
+                  "text": "Warsaw Conservatory",
+                  "answer_start": 112
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Works published since 1857 have received alternative catalogue designations instead of opus numbers. The present standard musicological reference for Chopin's works is the Kobylańska Catalogue (usually represented by the initials 'KK'), named for its compiler, the Polish musicologist Krystyna Kobylańska.",
+          "qas": [
+            {
+              "id": "56cff0c3234ae51400d9c123",
+              "question": "The Kobylańska Catalogue was named for who?",
+              "answers": [
+                {
+                  "text": "Krystyna Kobylańska",
+                  "answer_start": 285
+                }
+              ]
+            },
+            {
+              "id": "56cff0c3234ae51400d9c124",
+              "question": "Pieces published after what year stopped receiving opus numbers?",
+              "answers": [
+                {
+                  "text": "1857",
+                  "answer_start": 22
+                }
+              ]
+            },
+            {
+              "id": "56d3946659d6e414001467af",
+              "question": "What have pieces published after 1857 been given rather than opus numbers?",
+              "answers": [
+                {
+                  "text": "alternative catalogue designations",
+                  "answer_start": 41
+                }
+              ]
+            },
+            {
+              "id": "56d3946659d6e414001467b0",
+              "question": "What is the current musicologist reference for Chopin's pieces?",
+              "answers": [
+                {
+                  "text": "the Kobylańska Catalogue",
+                  "answer_start": 168
+                }
+              ]
+            },
+            {
+              "id": "56d3946659d6e414001467b1",
+              "question": "What is the shortened reference for the Kobylańska Catalogue?",
+              "answers": [
+                {
+                  "text": "KK",
+                  "answer_start": 231
+                }
+              ]
+            },
+            {
+              "id": "56d3946659d6e414001467b2",
+              "question": "Who compiled the Kobylańska Catalogue?",
+              "answers": [
+                {
+                  "text": "Krystyna Kobylańska.",
+                  "answer_start": 285
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "J. Barrie Jones suggests that \"amongst the works that Chopin intended for concert use, the four ballades and four scherzos stand supreme\", and adds that \"the Barcarolle Op. 60 stands apart as an example of Chopin's rich harmonic palette coupled with an Italianate warmth of melody.\" Temperley opines that these works, which contain \"immense variety of mood, thematic material and structural detail\", are based on an extended \"departure and return\" form; \"the more the middle section is extended, and the further it departs in key, mood and theme, from the opening idea, the more important and dramatic is the reprise when it at last comes.\"",
+          "qas": [
+            {
+              "id": "56cff2e0234ae51400d9c14b",
+              "question": "What piece does J. Barrie Jones pinpoint as a great example of Chopin's palette?",
+              "answers": [
+                {
+                  "text": "the Barcarolle Op. 60",
+                  "answer_start": 154
+                }
+              ]
+            },
+            {
+              "id": "56d3997e59d6e414001467ed",
+              "question": "What does J. Barrie Jones feel stands supreme of Chopin's concert pieces?",
+              "answers": [
+                {
+                  "text": "the four ballades and four scherzos",
+                  "answer_start": 87
+                }
+              ]
+            },
+            {
+              "id": "56d3997e59d6e414001467ef",
+              "question": "What form does Temperley feel that Chopin's ballades and scherzos are based on?",
+              "answers": [
+                {
+                  "text": "departure and return",
+                  "answer_start": 426
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In 1836, at a party hosted by Marie d'Agoult, Chopin met the French author George Sand (born [Amantine] Aurore [Lucile] Dupin). Short (under five feet, or 152 cm), dark, big-eyed and a cigar smoker, she initially repelled Chopin, who remarked, \"What an unattractive person la Sand is. Is she really a woman?\" However, by early 1837 Maria Wodzińska's mother had made it clear to Chopin in correspondence that a marriage with her daughter was unlikely to proceed. It is thought that she was influenced by his poor health and possibly also by rumours about his associations with women such as d'Agoult and Sand. Chopin finally placed the letters from Maria and her mother in a package on which he wrote, in Polish, \"My tragedy\". Sand, in a letter to Grzymała of June 1838, admitted strong feelings for the composer and debated whether to abandon a current affair in order to begin a relationship with Chopin; she asked Grzymała to assess Chopin's relationship with Maria Wodzińska, without realising that the affair, at least from Maria's side, was over.",
+          "qas": [
+            {
+              "id": "56cc06496d243a140015ee5a",
+              "question": "Who was the host of the gathering where Frédéric was introduced to George Sand?",
+              "answers": [
+                {
+                  "text": "Marie d'Agoult",
+                  "answer_start": 30
+                }
+              ]
+            },
+            {
+              "id": "56cc06496d243a140015ee5d",
+              "question": "What did Frédéric label the place in which he placed Maria and her mother's letters about the unlikely marriage?",
+              "answers": [
+                {
+                  "text": "My tragedy",
+                  "answer_start": 713
+                }
+              ]
+            },
+            {
+              "id": "56cc06496d243a140015ee5e",
+              "question": "Who did George Sand write to when admitting having a strong affection for Frédéric?",
+              "answers": [
+                {
+                  "text": "Grzymała",
+                  "answer_start": 747
+                }
+              ]
+            },
+            {
+              "id": "56cfdc7f234ae51400d9bf8b",
+              "question": "What is the name of the author Chopin met at a gathering put on by Marie d'Agoult?",
+              "answers": [
+                {
+                  "text": "George Sand",
+                  "answer_start": 75
+                }
+              ]
+            },
+            {
+              "id": "56cfdc7f234ae51400d9bf8e",
+              "question": "What was a possible reason for Chopin's failed engagement to Maria Wodzińska?",
+              "answers": [
+                {
+                  "text": "his poor health",
+                  "answer_start": 503
+                }
+              ]
+            },
+            {
+              "id": "56cfdc7f234ae51400d9bf8f",
+              "question": "What did Chopin write on the box of letters from Maria and her mother?",
+              "answers": [
+                {
+                  "text": "My tragedy",
+                  "answer_start": 713
+                }
+              ]
+            },
+            {
+              "id": "56d3234159d6e41400146288",
+              "question": "Who hosted the party whre Chopin met George Sand?",
+              "answers": [
+                {
+                  "text": "Marie d'Agoult",
+                  "answer_start": 30
+                }
+              ]
+            },
+            {
+              "id": "56d3234159d6e41400146289",
+              "question": "What year did Maria Wodzińska's mother tell Chopin that he likely would not marry her daughter?",
+              "answers": [
+                {
+                  "text": "1837",
+                  "answer_start": 327
+                }
+              ]
+            },
+            {
+              "id": "56d3234159d6e4140014628b",
+              "question": "What did Chopin write on the package that contained letters from Maria and her mother?",
+              "answers": [
+                {
+                  "text": "My tragedy",
+                  "answer_start": 713
+                }
+              ]
+            },
+            {
+              "id": "56d3234159d6e4140014628c",
+              "question": "Who did Sand confide to in a letter about her feelings for Chopin in June, 1838?",
+              "answers": [
+                {
+                  "text": "Grzymała",
+                  "answer_start": 747
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "A reconciliation of these views is suggested by William Atwood: \"Undoubtedly [Chopin's] use of traditional musical forms like the polonaise and mazurka roused nationalistic sentiments and a sense of cohesiveness amongst those Poles scattered across Europe and the New World ... While some sought solace in [them], others found them a source of strength in their continuing struggle for freedom. Although Chopin's music undoubtedly came to him intuitively rather than through any conscious patriotic design, it served all the same to symbolize the will of the Polish people ...\"",
+          "qas": [
+            {
+              "id": "56cffba5234ae51400d9c1f1",
+              "question": "William Atwood suggested that Chopin's music wasn't purposely patriotic but what?",
+              "answers": [
+                {
+                  "text": "intuitive",
+                  "answer_start": 443
+                }
+              ]
+            },
+            {
+              "id": "56d3a51459d6e41400146877",
+              "question": "A modern commentator, William Atwood, feels Poles not only sought solace in Chopin's music but also found them a source of strength as they continued to fight for what?",
+              "answers": [
+                {
+                  "text": "freedom",
+                  "answer_start": 386
+                }
+              ]
+            },
+            {
+              "id": "56d3a51459d6e41400146878",
+              "question": "Where were Poles scattered to?",
+              "answers": [
+                {
+                  "text": "Europe and the New World",
+                  "answer_start": 249
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Chopin's life was covered in a BBC TV documentary Chopin – The Women Behind The Music (2010), and in a 2010 documentary realised by Angelo Bozzolini and Roberto Prosseda for Italian television.",
+          "qas": [
+            {
+              "id": "56cea7efaab44d1400b888f5",
+              "question": "What television station made a documentary on Chopin?",
+              "answers": [
+                {
+                  "text": "BBC",
+                  "answer_start": 31
+                }
+              ]
+            },
+            {
+              "id": "56cea7efaab44d1400b888f6",
+              "question": "What two people created a documentary on Chopin for Italian tv?",
+              "answers": [
+                {
+                  "text": "Angelo Bozzolini and Roberto Prosseda",
+                  "answer_start": 132
+                }
+              ]
+            },
+            {
+              "id": "56cea7efaab44d1400b888f7",
+              "question": "What was the title of the documentary the BBC released?",
+              "answers": [
+                {
+                  "text": "The Women Behind The Music",
+                  "answer_start": 59
+                }
+              ]
+            },
+            {
+              "id": "56cf4d7eaab44d1400b88f80",
+              "question": "What television station released a documentary on Chopin?",
+              "answers": [
+                {
+                  "text": "BBC",
+                  "answer_start": 31
+                }
+              ]
+            },
+            {
+              "id": "56cf4d7eaab44d1400b88f81",
+              "question": "What was the name of the documentary released by the BBC?",
+              "answers": [
+                {
+                  "text": "Chopin – The Women Behind The Music",
+                  "answer_start": 50
+                }
+              ]
+            },
+            {
+              "id": "56cf4d7eaab44d1400b88f82",
+              "question": "What are the names of the two people that created a documentary for Italian tele vision?",
+              "answers": [
+                {
+                  "text": "Angelo Bozzolini and Roberto Prosseda",
+                  "answer_start": 132
+                }
+              ]
+            },
+            {
+              "id": "56d3ad7a2ccc5a1400d82e2f",
+              "question": "Who did a work for Italian television about Chopin's life?",
+              "answers": [
+                {
+                  "text": "Angelo Bozzolini and Roberto Prosseda",
+                  "answer_start": 132
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The funeral, held at the Church of the Madeleine in Paris, was delayed almost two weeks, until 30 October. Entrance was restricted to ticket holders as many people were expected to attend. Over 3,000 people arrived without invitations, from as far as London, Berlin and Vienna, and were excluded.",
+          "qas": [
+            {
+              "id": "56cfeae2234ae51400d9c0b9",
+              "question": "Where was Chopin's funeral held?",
+              "answers": [
+                {
+                  "text": "Church of the Madeleine",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56cfeae2234ae51400d9c0ba",
+              "question": "How long was Chopin's funeral delayed?",
+              "answers": [
+                {
+                  "text": "two weeks",
+                  "answer_start": 78
+                }
+              ]
+            },
+            {
+              "id": "56cfeae2234ae51400d9c0bb",
+              "question": "How many people arrived for Chopin's funeral?",
+              "answers": [
+                {
+                  "text": "Over 3,000",
+                  "answer_start": 189
+                }
+              ]
+            },
+            {
+              "id": "56d38ba459d6e414001466e7",
+              "question": "Where was Chopin's funeral held?",
+              "answers": [
+                {
+                  "text": "the Church of the Madeleine in Paris",
+                  "answer_start": 21
+                }
+              ]
+            },
+            {
+              "id": "56d38ba459d6e414001466e8",
+              "question": "How long was Chopin's funeral delayed?",
+              "answers": [
+                {
+                  "text": "two weeks",
+                  "answer_start": 78
+                }
+              ]
+            },
+            {
+              "id": "56d38ba459d6e414001466eb",
+              "question": "How many people arrived without an invitation?",
+              "answers": [
+                {
+                  "text": "Over 3,000",
+                  "answer_start": 189
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

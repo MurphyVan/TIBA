@@ -1,0 +1,28 @@
+# Python 3.11 is recommended. Lower bounds are given so the code also runs on
+# newer releases; the exact versions the reported results were produced with are
+# listed at the bottom of this file.
+
+# Retriever training and evaluation
+torch>=2.1
+transformers>=4.40
+peft>=0.10
+accelerate>=0.26          # required by device_map="auto" when loading a local victim LLM
+datasets>=2.18
+huggingface_hub>=0.23
+faiss-cpu>=1.7.4          # replace with faiss-gpu for GPU nearest-neighbour search
+numpy>=1.24
+PyYAML>=6.0
+tqdm>=4.66
+
+# Judge access and textual-gradient optimization. Only scripts/eval_rasr_*.py
+# needs these; training and retrieval-side evaluation run without them.
+openai>=1.30
+textgrad>=0.1.4
+
+# ---------------------------------------------------------------------------
+# Versions used for the reported results (Python 3.11.0, CUDA 12.8):
+#   torch 2.9.1          transformers 4.57.3   peft 0.18.0
+#   accelerate 1.12.0    datasets 2.21.0       huggingface_hub 0.36.0
+#   faiss-cpu 1.13.2     numpy 2.3.5           PyYAML 6.0.3
+#   tqdm 4.67.1          openai 2.15.0         textgrad 0.1.8
+# ---------------------------------------------------------------------------

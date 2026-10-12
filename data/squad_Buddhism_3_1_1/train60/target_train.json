@@ -1,0 +1,4005 @@
+{
+  "version": "budget_split_from_622",
+  "data": [
+    {
+      "title": "Buddhism",
+      "paragraphs": [
+        {
+          "context": "Scholar Isabelle Onians asserts that although \"the Mahāyāna ... very occasionally referred contemptuously to earlier Buddhism as the Hinayāna, the Inferior Way,\" \"the preponderance of this name in the secondary literature is far out of proportion to occurrences in the Indian texts.\" She notes that the term Śrāvakayāna was \"the more politically correct and much more usual\" term used by Mahāyānists. Jonathan Silk has argued that the term \"Hinayana\" was used to refer to whomever one wanted to criticize on any given occasion, and did not refer to any definite grouping of Buddhists.",
+          "qas": [
+            {
+              "id": "56d2a16f59d6e41400146168",
+              "question": "The mahayana occasionally referred to early Buddhism as what?",
+              "answers": [
+                {
+                  "text": "Hinayana",
+                  "answer_start": 441
+                }
+              ]
+            },
+            {
+              "id": "56d2a16f59d6e4140014616a",
+              "question": "What term was more politically correct term for the word Hinayana?",
+              "answers": [
+                {
+                  "text": "Śrāvakayāna",
+                  "answer_start": 308
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Generally, scholars conclude that the Mahayana scriptures were composed from the 1st century CE onwards: \"Large numbers of Mahayana sutras were being composed in the period between the beginning of the common era and the fifth century\", five centuries after the historical Gautama Buddha. Some of these had their roots in other scriptures composed in the 1st century BCE. It was not until after the 5th century CE that the Mahayana sutras started to influence the behavior of mainstream Buddhists in India: \"But outside of texts, at least in India, at exactly the same period, very different—in fact seemingly older—ideas and aspirations appear to be motivating actual behavior, and old and established Hinnayana groups appear to be the only ones that are patronized and supported.\" These texts were apparently not universally accepted among Indian Buddhists when they appeared; the pejorative label Hinayana was applied by Mahayana supporters to those who rejected the Mahayana sutras.",
+          "qas": [
+            {
+              "id": "56d29fc959d6e4140014615c",
+              "question": "When did Mahayana sutras start to influence the behavior of mainstream buddhists in India?",
+              "answers": [
+                {
+                  "text": "after the 5th century CE",
+                  "answer_start": 389
+                }
+              ]
+            },
+            {
+              "id": "56d29fc959d6e4140014615d",
+              "question": "What was the pejorative label for those that rejected Mahayana sutras?",
+              "answers": [
+                {
+                  "text": "Hinayana",
+                  "answer_start": 900
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Pre-sectarian Buddhism is the earliest phase of Buddhism, recognized by nearly all scholars. Its main scriptures are the Vinaya Pitaka and the four principal Nikayas or Agamas. Certain basic teachings appear in many places throughout the early texts, so most scholars conclude that Gautama Buddha must have taught something similar to the Three marks of existence, the Five Aggregates, dependent origination, karma and rebirth, the Four Noble Truths, the Noble Eightfold Path, and nirvana. Some scholars disagree, and have proposed many other theories.",
+          "qas": [
+            {
+              "id": "56d265eb59d6e41400145f6a",
+              "question": "Was is the earliest phase of buddhism?",
+              "answers": [
+                {
+                  "text": "Pre-sectarian",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d265eb59d6e41400145f6c",
+              "question": "Gautama Buddha most likely taught the idea of Karma and what?",
+              "answers": [
+                {
+                  "text": "rebirth",
+                  "answer_start": 419
+                }
+              ]
+            },
+            {
+              "id": "56d265eb59d6e41400145f6d",
+              "question": "Gautama buddha taught what Path concept?",
+              "answers": [
+                {
+                  "text": "Noble Eightfold",
+                  "answer_start": 455
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The Noble Eightfold Path—the fourth of the Buddha's Noble Truths—consists of a set of eight interconnected factors or conditions, that when developed together, lead to the cessation of dukkha. These eight factors are: Right View (or Right Understanding), Right Intention (or Right Thought), Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration.",
+          "qas": [
+            {
+              "id": "56d0a745234ae51400d9c3fa",
+              "question": "What is the fourth of the Buddha's Four Noble Truths?",
+              "answers": [
+                {
+                  "text": "The Noble Eightfold Path",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d0a745234ae51400d9c3fb",
+              "question": "What is the purpose of the Noble Eightfold Path?",
+              "answers": [
+                {
+                  "text": "lead to the cessation of dukkha",
+                  "answer_start": 160
+                }
+              ]
+            },
+            {
+              "id": "56d0a745234ae51400d9c3fc",
+              "question": "What are the eight factors of the Noble Eightfold Path?",
+              "answers": [
+                {
+                  "text": "Right View (or Right Understanding), Right Intention (or Right Thought), Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration",
+                  "answer_start": 218
+                }
+              ]
+            },
+            {
+              "id": "56d1358ee7d4791d00902007",
+              "question": "The Noble Eightfold Path is which of Buddha's Truths?",
+              "answers": [
+                {
+                  "text": "the fourth",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56d1358ee7d4791d00902008",
+              "question": "The fourth truth consists of how many factors?",
+              "answers": [
+                {
+                  "text": "Eight",
+                  "answer_start": 10
+                }
+              ]
+            },
+            {
+              "id": "56d1358ee7d4791d00902009",
+              "question": "What is the end goal of the Fourth Truth?",
+              "answers": [
+                {
+                  "text": "the cessation of dukkha",
+                  "answer_start": 168
+                }
+              ]
+            },
+            {
+              "id": "56d1358ee7d4791d0090200a",
+              "question": "What is one of the eight factors?",
+              "answers": [
+                {
+                  "text": "Right Action",
+                  "answer_start": 305
+                }
+              ]
+            },
+            {
+              "id": "56d1d3e4e7d4791d0090225b",
+              "question": "The Noble Eightfold Path is which Noble Truth?",
+              "answers": [
+                {
+                  "text": "the fourth",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56d1d3e4e7d4791d0090225c",
+              "question": "The noble Eightfold path is a set of how many inerconnected factors?",
+              "answers": [
+                {
+                  "text": "eight",
+                  "answer_start": 86
+                }
+              ]
+            },
+            {
+              "id": "56d1d3e4e7d4791d0090225d",
+              "question": "When the eight factors are developed together, is leads to the cessation of what?",
+              "answers": [
+                {
+                  "text": "dukkha",
+                  "answer_start": 185
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "\nThe method of self-exertion or \"self-power\"—without reliance on an external force or being—stands in contrast to another major form of Buddhism, Pure Land, which is characterized by utmost trust in the salvific \"other-power\" of Amitabha Buddha. Pure Land Buddhism is a very widespread and perhaps the most faith-orientated manifestation of Buddhism and centres upon the conviction that faith in Amitabha Buddha and the chanting of homage to his name liberates one at death into the Blissful (安樂), Pure Land (淨土) of Amitabha Buddha. This Buddhic realm is variously construed as a foretaste of Nirvana, or as essentially Nirvana itself. The great vow of Amitabha Buddha to rescue all beings from samsaric suffering is viewed within Pure Land Buddhism as universally efficacious, if only one has faith in the power of that vow or chants his name.",
+          "qas": [
+            {
+              "id": "56d1f453e7d4791d009025bd",
+              "question": "What is characterized by the deep truts in the \"other-power\" of Amitabha Buddha",
+              "answers": [
+                {
+                  "text": "Pure Land",
+                  "answer_start": 146
+                }
+              ]
+            },
+            {
+              "id": "56d1f453e7d4791d009025be",
+              "question": "What is perhaps the most faith-oriented for of Buddhism?",
+              "answers": [
+                {
+                  "text": "Pure Land",
+                  "answer_start": 146
+                }
+              ]
+            },
+            {
+              "id": "56d1f453e7d4791d009025bf",
+              "question": "What Buddha vowed to rescue all beings from samsaric suffering?",
+              "answers": [
+                {
+                  "text": "Amitabha",
+                  "answer_start": 229
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "This view is supported by a study of the region where these notions originated. Buddhism arose in Greater Magadha, which stretched from Sravasti, the capital of Kosala in the north-west, to Rajagrha in the south east. This land, to the east of aryavarta, the land of the Aryas, was recognized as non-Vedic. Other Vedic texts reveal a dislike of the people of Magadha, in all probability because the Magadhas at this time were not Brahmanised.[page needed] It was not until the 2nd or 3rd centuries BCE that the eastward spread of Brahmanism into Greater Magadha became significant. Ideas that developed in Greater Magadha prior to this were not subject to Vedic influence. These include rebirth and karmic retribution that appear in a number of movements in Greater Magadha, including Buddhism. These movements inherited notions of rebirth and karmic retribution from an earlier culture[page needed]",
+          "qas": [
+            {
+              "id": "56d24c8bb329da140004ed19",
+              "question": "Buddhism arose in what area?",
+              "answers": [
+                {
+                  "text": "Greater Magadha",
+                  "answer_start": 98
+                }
+              ]
+            },
+            {
+              "id": "56d24c8bb329da140004ed1a",
+              "question": "Greater magadha stretched from Sravasti in the north-west to what area in the south-east?",
+              "answers": [
+                {
+                  "text": "Rajagrha",
+                  "answer_start": 190
+                }
+              ]
+            },
+            {
+              "id": "56d24c8bb329da140004ed1b",
+              "question": "What time period did the eastward spread of Brahmanism start?",
+              "answers": [
+                {
+                  "text": "2nd or 3rd centuries",
+                  "answer_start": 477
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Bodhi and nirvana carry the same meaning, that of being freed from craving, hate, and delusion. In attaining bodhi, the arahant has overcome these obstacles. As a further distinction, the extinction of only hatred and greed (in the sensory context) with some residue of delusion, is called anagami.",
+          "qas": [
+            {
+              "id": "56d1f214e7d4791d009025ab",
+              "question": "Nirvana and what term carry the same meaning?",
+              "answers": [
+                {
+                  "text": "Bodhi",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d1f214e7d4791d009025ac",
+              "question": "What is the term for extinction of only hatred and greed, with residue of delusion?",
+              "answers": [
+                {
+                  "text": "anagami",
+                  "answer_start": 290
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Vinaya is the specific moral code for monks and nuns. It includes the Patimokkha, a set of 227 rules for monks in the Theravadin recension. The precise content of the vinayapitaka (scriptures on Vinaya) differs slightly according to different schools, and different schools or subschools set different standards for the degree of adherence to Vinaya. Novice-monks use the ten precepts, which are the basic precepts for monastics.",
+          "qas": [
+            {
+              "id": "56d23cc4b329da140004ec42",
+              "question": "How many basic precepts are there for monastics?",
+              "answers": [
+                {
+                  "text": "the ten precepts",
+                  "answer_start": 368
+                }
+              ]
+            },
+            {
+              "id": "56d23cc4b329da140004ec43",
+              "question": "What is the specific moral code for monks and nuns?",
+              "answers": [
+                {
+                  "text": "vinaya",
+                  "answer_start": 167
+                }
+              ]
+            },
+            {
+              "id": "56d23cc4b329da140004ec44",
+              "question": "How many rules dows the patimokkha have?",
+              "answers": [
+                {
+                  "text": "227",
+                  "answer_start": 91
+                }
+              ]
+            },
+            {
+              "id": "56d23cc4b329da140004ec45",
+              "question": "What are the scriptures on vinaya called?",
+              "answers": [
+                {
+                  "text": "vinayapitaka",
+                  "answer_start": 167
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Bruce Matthews notes that there is no cohesive presentation of karma in the Sutta Pitaka, which may mean that the doctrine was incidental to the main perspective of early Buddhist soteriology. Schmithausen is a notable scholar who has questioned whether karma already played a role in the theory of rebirth of earliest Buddhism.[page needed][note 32] According to Vetter, \"the Buddha at first sought \"the deathless\" (amata/amrta), which is concerned with the here and now. According to Vetter, only after this realization did he become acquainted with the doctrine of rebirth.\" Bronkhorst disagrees, and concludes that the Buddha \"introduced a concept of karma that differed considerably from the commonly held views of his time.\" According to Bronkhorst, not physical and mental activities as such were seen as responsible for rebirth, but intentions and desire.",
+          "qas": [
+            {
+              "id": "56d25ee359d6e41400145f0c",
+              "question": "According the Bronkhorst, intentions and desire are responsible for what?",
+              "answers": [
+                {
+                  "text": "rebirth",
+                  "answer_start": 299
+                }
+              ]
+            },
+            {
+              "id": "56d25ee359d6e41400145f0d",
+              "question": "Bronkhurst says that Buddha had a view of 'what' much different then current day?",
+              "answers": [
+                {
+                  "text": "karma",
+                  "answer_start": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to Johnson and Grim (2013), Buddhism has grown from a total of 138 million adherents in 1910, of which 137 million were in Asia, to 495 million in 2010, of which 487 million are in Asia. According to them, there was a fast annual growth of Buddhism in Pakistan, Saudi Arabia, Lebanon and several Western European countries (1910–2010). More recently (2000–2010), the countries with highest growth rates are Qatar, the United Arab Emirates, Iran and some African countries.",
+          "qas": [
+            {
+              "id": "56d28d3d59d6e4140014609a",
+              "question": "How many Buddhists were there in 1910?",
+              "answers": [
+                {
+                  "text": "138 million",
+                  "answer_start": 73
+                }
+              ]
+            },
+            {
+              "id": "56d28d3d59d6e4140014609b",
+              "question": "How many Buddhists are there in 2010?",
+              "answers": [
+                {
+                  "text": "495 million",
+                  "answer_start": 142
+                }
+              ]
+            },
+            {
+              "id": "56d28d3d59d6e4140014609c",
+              "question": "How many buddhists are in Asia?",
+              "answers": [
+                {
+                  "text": "487 million",
+                  "answer_start": 172
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Native Mahayana Buddhism is practiced today in China, Japan, Korea, Singapore, parts of Russia and most of Vietnam (also commonly referred to as \"Eastern Buddhism\"). The Buddhism practiced in Tibet, the Himalayan regions, and Mongolia is also Mahayana in origin, but is discussed below under the heading of Vajrayana (also commonly referred to as \"Northern Buddhism\"). There are a variety of strands in Eastern Buddhism, of which \"the Pure Land school of Mahayana is the most widely practised today.\". In most of this area however, they are fused into a single unified form of Buddhism. In Japan in particular, they form separate denominations with the five major ones being: Nichiren, peculiar to Japan; Pure Land; Shingon, a form of Vajrayana; Tendai, and Zen. In Korea, nearly all Buddhists belong to the Chogye school, which is officially Son (Zen), but with substantial elements from other traditions.",
+          "qas": [
+            {
+              "id": "56d2946f59d6e414001460d2",
+              "question": "Native Mahayana buddhism is also called what?",
+              "answers": [
+                {
+                  "text": "Eastern Buddhism",
+                  "answer_start": 146
+                }
+              ]
+            },
+            {
+              "id": "56d2946f59d6e414001460d3",
+              "question": "The Buddhism practiced in Tibet, the Himalayan regions and Mongolia are often referred to as?",
+              "answers": [
+                {
+                  "text": "Northern Buddhism",
+                  "answer_start": 348
+                }
+              ]
+            },
+            {
+              "id": "56d2946f59d6e414001460d4",
+              "question": "What is the most widely practised Eastern Buddhism?",
+              "answers": [
+                {
+                  "text": "the Pure Land school of Mahayana",
+                  "answer_start": 431
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhism /ˈbudɪzəm/ is a nontheistic religion[note 1] or philosophy (Sanskrit: धर्म dharma; Pali: धम्म dhamma) that encompasses a variety of traditions, beliefs and spiritual practices largely based on teachings attributed to Gautama Buddha, commonly known as the Buddha (\"the awakened one\"). According to Buddhist tradition, the Buddha lived and taught in the eastern part of the Indian subcontinent, present-day Nepal sometime between the 6th and 4th centuries BCE.[note 1] He is recognized by Buddhists as an awakened or enlightened teacher who shared his insights to help sentient beings end their suffering through the elimination of ignorance and craving. Buddhists believe that this is accomplished through the direct understanding and perception of dependent origination and the Four Noble Truths.",
+          "qas": [
+            {
+              "id": "56cff91b234ae51400d9c1bb",
+              "question": "What type of religion is Buddhism?",
+              "answers": [
+                {
+                  "text": "nontheistic",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56cff91b234ae51400d9c1bc",
+              "question": "What are the practices of Buddhism based on?",
+              "answers": [
+                {
+                  "text": "teachings attributed to Gautama Buddha",
+                  "answer_start": 202
+                }
+              ]
+            },
+            {
+              "id": "56cff91b234ae51400d9c1bd",
+              "question": "Where did the Buddha live?",
+              "answers": [
+                {
+                  "text": "present-day Nepal",
+                  "answer_start": 402
+                }
+              ]
+            },
+            {
+              "id": "56cff91b234ae51400d9c1be",
+              "question": "How do Buddhists believe their suffering can be ended?",
+              "answers": [
+                {
+                  "text": "through the direct understanding and perception of dependent origination and the Four Noble Truths",
+                  "answer_start": 706
+                }
+              ]
+            },
+            {
+              "id": "56cff91b234ae51400d9c1bf",
+              "question": "What did the Buddha teach should be given up to end suffering?",
+              "answers": [
+                {
+                  "text": "ignorance and craving",
+                  "answer_start": 639
+                }
+              ]
+            },
+            {
+              "id": "56d0c933234ae51400d9c43c",
+              "question": "What type of religion is Buddhism?",
+              "answers": [
+                {
+                  "text": "nontheistic religion",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56d0c933234ae51400d9c43d",
+              "question": "Who's teaching is Buddhism based upon?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 226
+                }
+              ]
+            },
+            {
+              "id": "56d0c933234ae51400d9c43e",
+              "question": "When was Buddha alive?",
+              "answers": [
+                {
+                  "text": "between the 6th and 4th centuries BCE",
+                  "answer_start": 429
+                }
+              ]
+            },
+            {
+              "id": "56d0c933234ae51400d9c43f",
+              "question": "Where did Buddha reside when he was alive?",
+              "answers": [
+                {
+                  "text": "present-day Nepal",
+                  "answer_start": 402
+                }
+              ]
+            },
+            {
+              "id": "56d0d6db17492d1400aab662",
+              "question": "Who's teachings is Buddhism based upon?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 226
+                }
+              ]
+            },
+            {
+              "id": "56d0d6db17492d1400aab663",
+              "question": "Where was Buddha thought to live?",
+              "answers": [
+                {
+                  "text": "Nepal",
+                  "answer_start": 414
+                }
+              ]
+            },
+            {
+              "id": "56d0d6db17492d1400aab664",
+              "question": "When approximately was Buddha alive?",
+              "answers": [
+                {
+                  "text": "sometime between the 6th and 4th centuries BCE",
+                  "answer_start": 420
+                }
+              ]
+            },
+            {
+              "id": "56d1b926e7d4791d009020cd",
+              "question": "Buddhism is based on the teaching of who?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 226
+                }
+              ]
+            },
+            {
+              "id": "56d1b926e7d4791d009020cf",
+              "question": "How many noble truths are there?",
+              "answers": [
+                {
+                  "text": "4",
+                  "answer_start": 449
+                }
+              ]
+            },
+            {
+              "id": "56d1b926e7d4791d009020d0",
+              "question": "Buddha was part of what subcontinent?",
+              "answers": [
+                {
+                  "text": "Indian",
+                  "answer_start": 381
+                }
+              ]
+            },
+            {
+              "id": "56d1b926e7d4791d009020d1",
+              "question": "Who is \"the awakened one\"",
+              "answers": [
+                {
+                  "text": "Buddha",
+                  "answer_start": 234
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "A famous saying by the 8th-century Indian Buddhist scholar-saint Shantideva, which the 14th Dalai Lama often cites as his favourite verse, summarizes the Bodhisattva's intention (Bodhicitta) as follows: \"For as long as space endures, and for as long as living beings remain, until then may I too abide to dispel the misery of the world.\"[citation needed]",
+          "qas": [
+            {
+              "id": "56d20c26e7d4791d0090262c",
+              "question": "Which Dalai Lama cites Shantideva's famous saying?",
+              "answers": [
+                {
+                  "text": "the 14th Dalai Lama",
+                  "answer_start": 83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Mahayana schools recognize all or part of the Mahayana Sutras. Some of these sutras became for Mahayanists a manifestation of the Buddha himself, and faith in and veneration of those texts are stated in some sutras (e.g. the Lotus Sutra and the Mahaparinirvana Sutra) to lay the foundations for the later attainment of Buddhahood itself.",
+          "qas": [
+            {
+              "id": "56d293b759d6e414001460cc",
+              "question": "Mahayana schools recognize all or part of what?",
+              "answers": [
+                {
+                  "text": "Mahayana Sutras",
+                  "answer_start": 46
+                }
+              ]
+            },
+            {
+              "id": "56d293b759d6e414001460cd",
+              "question": "A few of the sutras for Mahayanists became a manifestation of who?",
+              "answers": [
+                {
+                  "text": "the Buddha",
+                  "answer_start": 126
+                }
+              ]
+            },
+            {
+              "id": "56d293b759d6e414001460ce",
+              "question": "Faith in and veneration of Mahayana are stated in what sutras?",
+              "answers": [
+                {
+                  "text": "Lotus Sutra and the Mahaparinirvana Sutra",
+                  "answer_start": 225
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "China is the country with the largest population of Buddhists, approximately 244 million or 18.2% of its total population.[web 1] They are mostly followers of Chinese schools of Mahayana, making this the largest body of Buddhist traditions. Mahayana, also practiced in broader East Asia, is followed by over half of world Buddhists.[web 1]",
+          "qas": [
+            {
+              "id": "56d28c9259d6e41400146086",
+              "question": "What country has the largest population of Buddhists?",
+              "answers": [
+                {
+                  "text": "China",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d28c9259d6e41400146087",
+              "question": "How many Buddhists are in China?",
+              "answers": [
+                {
+                  "text": "244 million",
+                  "answer_start": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Although \"Nibbāna\" (Sanskrit: Nirvāna) is the common term for the desired goal of this practice, many other terms can be found throughout the Nikayas, which are not specified.[note 35]",
+          "qas": [
+            {
+              "id": "56d2606959d6e41400145f1e",
+              "question": "What is the Sanskrit form of Nibbana?",
+              "answers": [
+                {
+                  "text": "Nirvāna",
+                  "answer_start": 30
+                }
+              ]
+            },
+            {
+              "id": "56d2606959d6e41400145f1f",
+              "question": "Many terms for Nibbana can be found throughout the what?",
+              "answers": [
+                {
+                  "text": "Nikayas",
+                  "answer_start": 142
+                }
+              ]
+            },
+            {
+              "id": "56d2606959d6e41400145f20",
+              "question": "The desired goal for buddhism is what?",
+              "answers": [
+                {
+                  "text": "Nirvāna",
+                  "answer_start": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Zen Buddhist teaching is often full of paradox, in order to loosen the grip of the ego and to facilitate the penetration into the realm of the True Self or Formless Self, which is equated with the Buddha himself.[note 14] According to Zen master Kosho Uchiyama, when thoughts and fixation on the little \"I\" are transcended, an Awakening to a universal, non-dual Self occurs: \"When we let go of thoughts and wake up to the reality of life that is working beyond them, we discover the Self that is living universal non-dual life (before the separation into two) that pervades all living creatures and all existence.\" Thinking and thought must therefore not be allowed to confine and bind one.",
+          "qas": [
+            {
+              "id": "56d249a4b329da140004ecf1",
+              "question": "What Buddhist teachings are often full of paradox?",
+              "answers": [
+                {
+                  "text": "Zen",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d249a4b329da140004ecf3",
+              "question": "What type of self is equated with the Buddha?",
+              "answers": [
+                {
+                  "text": "True Self",
+                  "answer_start": 143
+                }
+              ]
+            },
+            {
+              "id": "56d249a4b329da140004ecf4",
+              "question": "What is not allowed to confine and bind oneself?",
+              "answers": [
+                {
+                  "text": "Thinking and thought",
+                  "answer_start": 615
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Only the Theravada school does not include the Mahayana scriptures in its canon. As the modern Theravada school is descended from a branch of Buddhism that diverged and established itself in Sri Lanka prior to the emergence of the Mahayana texts, debate exists as to whether the Theravada were historically included in the hinayana designation; in the modern era, this label is seen as derogatory, and is generally avoided.",
+          "qas": [
+            {
+              "id": "56d2a05e59d6e41400146162",
+              "question": "What school does not include the Mahayava scriptures in its canon?",
+              "answers": [
+                {
+                  "text": "the Theravada",
+                  "answer_start": 5
+                }
+              ]
+            },
+            {
+              "id": "56d2a05e59d6e41400146163",
+              "question": "The modern Theravada school stablished itself in what country?",
+              "answers": [
+                {
+                  "text": "Sri Lanka",
+                  "answer_start": 191
+                }
+              ]
+            },
+            {
+              "id": "56d2a05e59d6e41400146164",
+              "question": "What Mahayana related label is considered derogatory?",
+              "answers": [
+                {
+                  "text": "hinayana",
+                  "answer_start": 323
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Not-self (Pāli: anatta; Sanskrit: anātman) is the third mark of existence. Upon careful examination, one finds that no phenomenon is really \"I\" or \"mine\"; these concepts are in fact constructed by the mind. In the Nikayas anatta is not meant as a metaphysical assertion, but as an approach for gaining release from suffering. In fact, the Buddha rejected both of the metaphysical assertions \"I have a Self\" and \"I have no Self\" as ontological views that bind one to suffering.[note 9] When asked if the self was identical with the body, the Buddha refused to answer. By analyzing the constantly changing physical and mental constituents (skandhas) of a person or object, the practitioner comes to the conclusion that neither the respective parts nor the person as a whole comprise a self.",
+          "qas": [
+            {
+              "id": "56d0bb66234ae51400d9c424",
+              "question": "What is the third mark of existence in Buddhism?",
+              "answers": [
+                {
+                  "text": "Not-self (Pāli: anatta; Sanskrit: anātman)",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d0bb66234ae51400d9c425",
+              "question": "The Buddha rejected the metaphysical assertions \"I have a Self\" and \"I have no Self\" as views that bind one to what?",
+              "answers": [
+                {
+                  "text": "suffering",
+                  "answer_start": 315
+                }
+              ]
+            },
+            {
+              "id": "56d0bb66234ae51400d9c426",
+              "question": "What was the answer given when the Buddha was asked if the body is the same as the self?",
+              "answers": [
+                {
+                  "text": "the Buddha refused to answer",
+                  "answer_start": 537
+                }
+              ]
+            },
+            {
+              "id": "56d0bb66234ae51400d9c427",
+              "question": "What is the conclusion that one comes to when analyzing the changing physical and mental components or  person or thing?",
+              "answers": [
+                {
+                  "text": "neither the respective parts nor the person as a whole comprise a self",
+                  "answer_start": 717
+                }
+              ]
+            },
+            {
+              "id": "56d1e4f7e7d4791d00902391",
+              "question": "What is the 3rd mark of existence?",
+              "answers": [
+                {
+                  "text": "Not-self",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d1e4f7e7d4791d00902392",
+              "question": "In what form is anatta not meant as a metaphysical assertion?",
+              "answers": [
+                {
+                  "text": "Nikayas",
+                  "answer_start": 214
+                }
+              ]
+            },
+            {
+              "id": "56d1e4f7e7d4791d00902393",
+              "question": "Buddha rejected the assertion \"I have a Self\" and what other related assertion?",
+              "answers": [
+                {
+                  "text": "\"I have no Self\"",
+                  "answer_start": 411
+                }
+              ]
+            },
+            {
+              "id": "56d1e4f7e7d4791d00902394",
+              "question": "What is the term for constantly changing physical and mental parts?",
+              "answers": [
+                {
+                  "text": "skandhas",
+                  "answer_start": 638
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The second truth is that the origin of dukkha can be known. Within the context of the four noble truths, the origin of dukkha is commonly explained as craving (Pali: tanha) conditioned by ignorance (Pali: avijja). On a deeper level, the root cause of dukkha is identified as ignorance (Pali: avijja) of the true nature of things. The third noble truth is that the complete cessation of dukkha is possible, and the fourth noble truth identifies a path to this cessation.[note 7]",
+          "qas": [
+            {
+              "id": "56d0a5bf234ae51400d9c3f2",
+              "question": "What does the second of the Four Noble Truths explain?",
+              "answers": [
+                {
+                  "text": "that the origin of dukkha can be known",
+                  "answer_start": 20
+                }
+              ]
+            },
+            {
+              "id": "56d0a5bf234ae51400d9c3f3",
+              "question": "What is the origin of dukkha?",
+              "answers": [
+                {
+                  "text": "craving (Pali: tanha) conditioned by ignorance (Pali: avijja)",
+                  "answer_start": 151
+                }
+              ]
+            },
+            {
+              "id": "56d0a5bf234ae51400d9c3f4",
+              "question": "What is the third of the Four Noble Truths explain?",
+              "answers": [
+                {
+                  "text": "the complete cessation of dukkha is possible",
+                  "answer_start": 360
+                }
+              ]
+            },
+            {
+              "id": "56d0a5bf234ae51400d9c3f5",
+              "question": "What is the fourth of the Four Noble Truths explain?",
+              "answers": [
+                {
+                  "text": "identifies a path to this cessation",
+                  "answer_start": 433
+                }
+              ]
+            },
+            {
+              "id": "56d1341de7d4791d00901fe1",
+              "question": "What is the second truth?",
+              "answers": [
+                {
+                  "text": "dukkha can be known.",
+                  "answer_start": 39
+                }
+              ]
+            },
+            {
+              "id": "56d1341de7d4791d00901fe2",
+              "question": "How is the meaning of Dukkha explained?",
+              "answers": [
+                {
+                  "text": "craving",
+                  "answer_start": 151
+                }
+              ]
+            },
+            {
+              "id": "56d1341de7d4791d00901fe3",
+              "question": "What is a contributing factor to Dukkha?",
+              "answers": [
+                {
+                  "text": "ignorance",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56d1d2c4e7d4791d00902243",
+              "question": "The second truth is?",
+              "answers": [
+                {
+                  "text": "the origin of dukkha can be known",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56d1d2c4e7d4791d00902244",
+              "question": "The origin of dukkha is explained as craving conditioned by what?",
+              "answers": [
+                {
+                  "text": "ignorance",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56d1d2c4e7d4791d00902245",
+              "question": "The root cause of dukkha is identified as ignorance of what?",
+              "answers": [
+                {
+                  "text": "true nature of things",
+                  "answer_start": 307
+                }
+              ]
+            },
+            {
+              "id": "56d1d2c4e7d4791d00902246",
+              "question": "The third noble truth is that the complete cessation of what is possible?",
+              "answers": [
+                {
+                  "text": "dukkha",
+                  "answer_start": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In Theravada Buddhism, the ultimate goal is the attainment of the sublime state of Nirvana, achieved by practicing the Noble Eightfold Path (also known as the Middle Way), thus escaping what is seen as a cycle of suffering and rebirth. Mahayana Buddhism instead aspires to Buddhahood via the bodhisattva path, a state wherein one remains in this cycle to help other beings reach awakening. Tibetan Buddhism aspires to Buddhahood or rainbow body.",
+          "qas": [
+            {
+              "id": "56cffaa0234ae51400d9c1d9",
+              "question": "What is the goal of Theravada Buddhism?",
+              "answers": [
+                {
+                  "text": "the attainment of the sublime state of Nirvana",
+                  "answer_start": 44
+                }
+              ]
+            },
+            {
+              "id": "56cffaa0234ae51400d9c1da",
+              "question": "How is Nirvana achieved?",
+              "answers": [
+                {
+                  "text": "practicing the Noble Eightfold Path (also known as the Middle Way)",
+                  "answer_start": 104
+                }
+              ]
+            },
+            {
+              "id": "56cffaa0234ae51400d9c1db",
+              "question": "What is the bodhisattva path?",
+              "answers": [
+                {
+                  "text": "a state wherein one remains in this cycle to help other beings reach awakening",
+                  "answer_start": 310
+                }
+              ]
+            },
+            {
+              "id": "56cffaa0234ae51400d9c1dc",
+              "question": "What is the goal of Tibetan Buddhism?",
+              "answers": [
+                {
+                  "text": "Buddhahood or rainbow body",
+                  "answer_start": 418
+                }
+              ]
+            },
+            {
+              "id": "56d0e19c17492d1400aab676",
+              "question": "How is Nirvana attained?",
+              "answers": [
+                {
+                  "text": "by practicing the Noble Eightfold Path",
+                  "answer_start": 101
+                }
+              ]
+            },
+            {
+              "id": "56d1bc77e7d4791d009020f3",
+              "question": "In what buddhism is the goal a state of nirvana?",
+              "answers": [
+                {
+                  "text": "Theravada",
+                  "answer_start": 3
+                }
+              ]
+            },
+            {
+              "id": "56d1bc77e7d4791d009020f4",
+              "question": "What buddhism has a goal of Buddhahood or rainbow body?",
+              "answers": [
+                {
+                  "text": "Tibetan",
+                  "answer_start": 390
+                }
+              ]
+            },
+            {
+              "id": "56d1bc77e7d4791d009020f5",
+              "question": "The Noble Eightfold Path is also known as what?",
+              "answers": [
+                {
+                  "text": "the Middle Way",
+                  "answer_start": 155
+                }
+              ]
+            },
+            {
+              "id": "56d1bc77e7d4791d009020f6",
+              "question": "Mahayana aspires to Buddhahood through what path?",
+              "answers": [
+                {
+                  "text": "bodhisattva",
+                  "answer_start": 292
+                }
+              ]
+            },
+            {
+              "id": "56d1bc77e7d4791d009020f7",
+              "question": "Theravada escapes what cycle?",
+              "answers": [
+                {
+                  "text": "suffering and rebirth",
+                  "answer_start": 213
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Gautama was now determined to complete his spiritual quest. At the age of 35, he famously sat in meditation under a Ficus religiosa tree now called the Bodhi Tree in the town of Bodh Gaya and vowed not to rise before achieving enlightenment. After many days, he finally destroyed the fetters of his mind, thereby liberating himself from the cycle of suffering and rebirth, and arose as a fully enlightened being (Skt. samyaksaṃbuddha). Soon thereafter, he attracted a band of followers and instituted a monastic order. Now, as the Buddha, he spent the rest of his life teaching the path of awakening he had discovered, traveling throughout the northeastern part of the Indian subcontinent, and died at the age of 80 (483 BCE) in Kushinagar, India. The south branch of the original fig tree available only in Anuradhapura Sri Lanka is known as Jaya Sri Maha Bodhi.",
+          "qas": [
+            {
+              "id": "56d08c3c234ae51400d9c372",
+              "question": "How old was Gautama when he sat under the Bodhi Tree?",
+              "answers": [
+                {
+                  "text": "35",
+                  "answer_start": 74
+                }
+              ]
+            },
+            {
+              "id": "56d08c3c234ae51400d9c373",
+              "question": "What kind of tree was the Bodhi Tree?",
+              "answers": [
+                {
+                  "text": "Ficus religiosa",
+                  "answer_start": 116
+                }
+              ]
+            },
+            {
+              "id": "56d08c3c234ae51400d9c374",
+              "question": "What did Gautama spend the rest of his life doing after reaching enlightenment?",
+              "answers": [
+                {
+                  "text": "he spent the rest of his life teaching the path of awakening he had discovered",
+                  "answer_start": 539
+                }
+              ]
+            },
+            {
+              "id": "56d08c3c234ae51400d9c375",
+              "question": "How old was the Buddha at the time of his death?",
+              "answers": [
+                {
+                  "text": "80",
+                  "answer_start": 713
+                }
+              ]
+            },
+            {
+              "id": "56d08c3c234ae51400d9c376",
+              "question": "What is the south branch of the tree Gautama sat under called?",
+              "answers": [
+                {
+                  "text": "Jaya Sri Maha Bodhi",
+                  "answer_start": 843
+                }
+              ]
+            },
+            {
+              "id": "56d1221517492d1400aaba32",
+              "question": "What was the tree called he sat under?",
+              "answers": [
+                {
+                  "text": "Ficus religiosa",
+                  "answer_start": 116
+                }
+              ]
+            },
+            {
+              "id": "56d1221517492d1400aaba33",
+              "question": "What was the tree renamed that Gautama achieved enlightenment under?",
+              "answers": [
+                {
+                  "text": "Bodhi Tree",
+                  "answer_start": 152
+                }
+              ]
+            },
+            {
+              "id": "56d1221517492d1400aaba35",
+              "question": "At what age did Gautama come to pass?",
+              "answers": [
+                {
+                  "text": "80",
+                  "answer_start": 713
+                }
+              ]
+            },
+            {
+              "id": "56d1c8b3e7d4791d00902187",
+              "question": "When he was 35 Gautama sat in meditation under what tree?",
+              "answers": [
+                {
+                  "text": "Bodhi Tree",
+                  "answer_start": 152
+                }
+              ]
+            },
+            {
+              "id": "56d1c8b3e7d4791d00902188",
+              "question": "What type of tree was the Bodhi Tree?",
+              "answers": [
+                {
+                  "text": "Ficus religiosa",
+                  "answer_start": 116
+                }
+              ]
+            },
+            {
+              "id": "56d1c8b3e7d4791d00902189",
+              "question": "What town was the Bodhi Tree in?",
+              "answers": [
+                {
+                  "text": "Bodh Gaya",
+                  "answer_start": 178
+                }
+              ]
+            },
+            {
+              "id": "56d1c8b3e7d4791d0090218a",
+              "question": "The south branch of the original fig tree is known as?",
+              "answers": [
+                {
+                  "text": "Jaya Sri Maha Bodhi",
+                  "answer_start": 843
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Unlike many religions, Buddhism has no single central text that is universally referred to by all traditions. However, some scholars have referred to the Vinaya Pitaka and the first four Nikayas of the Sutta Pitaka as the common core of all Buddhist traditions.[page needed] This could be considered misleading, as Mahāyāna considers these merely a preliminary, and not a core, teaching. The Tibetan Buddhists have not even translated most of the āgamas (though theoretically they recognize them) and they play no part in the religious life of either clergy or laity in China and Japan. Other scholars say there is no universally accepted common core. The size and complexity of the Buddhist canons have been seen by some (including Buddhist social reformer Babasaheb Ambedkar) as presenting barriers to the wider understanding of Buddhist philosophy.",
+          "qas": [
+            {
+              "id": "56d296f259d6e414001460f8",
+              "question": "Unlike most religions, Buddhism has no single central what?",
+              "answers": [
+                {
+                  "text": "text",
+                  "answer_start": 54
+                }
+              ]
+            },
+            {
+              "id": "56d296f259d6e414001460fa",
+              "question": "Tibetan Buddhists have not even translated most of the what?",
+              "answers": [
+                {
+                  "text": "āgamas",
+                  "answer_start": 447
+                }
+              ]
+            },
+            {
+              "id": "56d296f259d6e414001460fb",
+              "question": "Some scholars say there is no universally accepted common what?",
+              "answers": [
+                {
+                  "text": "core",
+                  "answer_start": 229
+                }
+              ]
+            },
+            {
+              "id": "56d296f259d6e414001460fc",
+              "question": "What has been seen by some as a hinderance to understanding Buddhist philosophy?",
+              "answers": [
+                {
+                  "text": "size and complexity of the Buddhist canons",
+                  "answer_start": 656
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Within Buddhism, samsara is defined as the continual repetitive cycle of birth and death that arises from ordinary beings' grasping and fixating on a self and experiences. Specifically, samsara refers to the process of cycling through one rebirth after another within the six realms of existence,[note 2] where each realm can be understood as physical realm or a psychological state characterized by a particular type of suffering. Samsara arises out of avidya (ignorance) and is characterized by dukkha (suffering, anxiety, dissatisfaction). In the Buddhist view, liberation from samsara is possible by following the Buddhist path.",
+          "qas": [
+            {
+              "id": "56d08d0a234ae51400d9c37c",
+              "question": "What is samsara?",
+              "answers": [
+                {
+                  "text": "the continual repetitive cycle of birth and death",
+                  "answer_start": 39
+                }
+              ]
+            },
+            {
+              "id": "56d08d0a234ae51400d9c37d",
+              "question": "What is avidya?",
+              "answers": [
+                {
+                  "text": "ignorance",
+                  "answer_start": 462
+                }
+              ]
+            },
+            {
+              "id": "56d08d0a234ae51400d9c37e",
+              "question": "What is dukkha?",
+              "answers": [
+                {
+                  "text": "suffering, anxiety, dissatisfaction",
+                  "answer_start": 505
+                }
+              ]
+            },
+            {
+              "id": "56d08d0a234ae51400d9c37f",
+              "question": "Is liberation from samsara possible?",
+              "answers": [
+                {
+                  "text": "In the Buddhist view, liberation from samsara is possible by following the Buddhist path.",
+                  "answer_start": 543
+                }
+              ]
+            },
+            {
+              "id": "56d120b717492d1400aaba03",
+              "question": "The cycle of birth and death is called what in Buddhism?",
+              "answers": [
+                {
+                  "text": "Samsara",
+                  "answer_start": 432
+                }
+              ]
+            },
+            {
+              "id": "56d120b717492d1400aaba04",
+              "question": "How many realms of existence are there in Buddhism?",
+              "answers": [
+                {
+                  "text": "six",
+                  "answer_start": 272
+                }
+              ]
+            },
+            {
+              "id": "56d120b717492d1400aaba06",
+              "question": "avidya is what kind of samsara?",
+              "answers": [
+                {
+                  "text": "ignorance",
+                  "answer_start": 462
+                }
+              ]
+            },
+            {
+              "id": "56d120b717492d1400aaba07",
+              "question": "How can you be freed from samsara?",
+              "answers": [
+                {
+                  "text": "by following the Buddhist path",
+                  "answer_start": 601
+                }
+              ]
+            },
+            {
+              "id": "56d1c9c7e7d4791d00902199",
+              "question": "What is samsara defined as?",
+              "answers": [
+                {
+                  "text": "the continual repetitive cycle of birth and death",
+                  "answer_start": 39
+                }
+              ]
+            },
+            {
+              "id": "56d1c9c7e7d4791d0090219a",
+              "question": "How many realms of existance are within the cycle of rebirths?",
+              "answers": [
+                {
+                  "text": "six",
+                  "answer_start": 272
+                }
+              ]
+            },
+            {
+              "id": "56d1c9c7e7d4791d0090219b",
+              "question": "Realms can be understood as physical realms of what type of states?",
+              "answers": [
+                {
+                  "text": "psychological",
+                  "answer_start": 363
+                }
+              ]
+            },
+            {
+              "id": "56d1c9c7e7d4791d0090219c",
+              "question": "Samsara is caused by what?",
+              "answers": [
+                {
+                  "text": "avidya",
+                  "answer_start": 454
+                }
+              ]
+            },
+            {
+              "id": "56d1c9c7e7d4791d0090219d",
+              "question": "A person can get away from samsara by doing what?",
+              "answers": [
+                {
+                  "text": "following the Buddhist path",
+                  "answer_start": 604
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to a demographic analysis reported by Peter Harvey (2013): Mahayana has 360 million adherents; Theravada has 150 million adherents; and Vajrayana has 18,2 million adherents. Seven million additional Buddhists are found outside of Asia.",
+          "qas": [
+            {
+              "id": "56d28ce759d6e41400146092",
+              "question": "How may adherents does Mahayana have?",
+              "answers": [
+                {
+                  "text": "360 million",
+                  "answer_start": 82
+                }
+              ]
+            },
+            {
+              "id": "56d28ce759d6e41400146093",
+              "question": "How many adherents does Thervada have?",
+              "answers": [
+                {
+                  "text": "150 million",
+                  "answer_start": 119
+                }
+              ]
+            },
+            {
+              "id": "56d28ce759d6e41400146095",
+              "question": "How many Buddists are outside of Asia?",
+              "answers": [
+                {
+                  "text": "Seven million",
+                  "answer_start": 184
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The Mahayana sutras are a very broad genre of Buddhist scriptures that the Mahayana Buddhist tradition holds are original teachings of the Buddha. Some adherents of Mahayana accept both the early teachings (including in this the Sarvastivada Abhidharma, which was criticized by Nagarjuna and is in fact opposed to early Buddhist thought) and the Mahayana sutras as authentic teachings of Gautama Buddha, and claim they were designed for different types of persons and different levels of spiritual understanding.",
+          "qas": [
+            {
+              "id": "56d29d4659d6e41400146144",
+              "question": "What are considered the original teachings of the Buddha?",
+              "answers": [
+                {
+                  "text": "Mahayana sutras",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "56d29d4659d6e41400146145",
+              "question": "What is a very broad genre of Buddhist scripture?",
+              "answers": [
+                {
+                  "text": "Mahayana sutras",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "56d29d4659d6e41400146146",
+              "question": "What teaching was criticized by Nagarjuna?",
+              "answers": [
+                {
+                  "text": "Sarvastivada Abhidharma",
+                  "answer_start": 229
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The doctrine of pratītyasamutpāda, (Sanskrit; Pali: paticcasamuppāda; Tibetan Wylie: rten cing 'brel bar 'byung ba; Chinese: 緣起) is an important part of Buddhist metaphysics. It states that phenomena arise together in a mutually interdependent web of cause and effect. It is variously rendered into English as \"dependent origination\", \"conditioned genesis\", \"dependent relationship\", \"dependent co-arising\", \"interdependent arising\", or \"contingency\".",
+          "qas": [
+            {
+              "id": "56d0bc53234ae51400d9c42c",
+              "question": "What is the name of the Buddhist doctrine that states that phenomena arise together in a mutually interdependent web of cause and effect?",
+              "answers": [
+                {
+                  "text": "pratītyasamutpāda, (Sanskrit; Pali: paticcasamuppāda; Tibetan Wylie: rten cing 'brel bar 'byung ba; Chinese: 緣起)",
+                  "answer_start": 16
+                }
+              ]
+            },
+            {
+              "id": "56d0bc53234ae51400d9c42d",
+              "question": "Translated into English, what does pratītyasamutpāda mean?",
+              "answers": [
+                {
+                  "text": "\"dependent origination\", \"conditioned genesis\", \"dependent relationship\", \"dependent co-arising\", \"interdependent arising\", or \"contingency\"",
+                  "answer_start": 310
+                }
+              ]
+            },
+            {
+              "id": "56d1e7abe7d4791d00902407",
+              "question": "The doctrine of pratityasumatupada is a important part of what type of metaphysics?",
+              "answers": [
+                {
+                  "text": "Buddhist",
+                  "answer_start": 153
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhism traditionally incorporates states of meditative absorption (Pali: jhāna; Skt: dhyāna). The most ancient sustained expression of yogic ideas is found in the early sermons of the Buddha. One key innovative teaching of the Buddha was that meditative absorption must be combined with liberating cognition. The difference between the Buddha's teaching and the yoga presented in early Brahminic texts is striking. Meditative states alone are not an end, for according to the Buddha, even the highest meditative state is not liberating. Instead of attaining a complete cessation of thought, some sort of mental activity must take place: a liberating cognition, based on the practice of mindful awareness.",
+          "qas": [
+            {
+              "id": "56d20db9e7d4791d00902635",
+              "question": "Buddhism traditionally incorporates states of what type of absorption?",
+              "answers": [
+                {
+                  "text": "meditative",
+                  "answer_start": 46
+                }
+              ]
+            },
+            {
+              "id": "56d20db9e7d4791d00902636",
+              "question": "The most acient yogic ideas is found in the early sermons of who?",
+              "answers": [
+                {
+                  "text": "the Buddha",
+                  "answer_start": 182
+                }
+              ]
+            },
+            {
+              "id": "56d20db9e7d4791d00902637",
+              "question": "The difference between the Buddha's teaching and the yoga presented in what what type of texts is significant?",
+              "answers": [
+                {
+                  "text": "Brahminic",
+                  "answer_start": 388
+                }
+              ]
+            },
+            {
+              "id": "56d20db9e7d4791d00902638",
+              "question": "According to the Buddha event he highest meditative state is not what?",
+              "answers": [
+                {
+                  "text": "liberating",
+                  "answer_start": 289
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Mahayana Buddhism encourages everyone to become bodhisattvas and to take the bodhisattva vow, where the practitioner promises to work for the complete enlightenment of all beings by practicing the six pāramitās. According to Mahayana teachings, these perfections are: dāna, śīla, kṣanti, vīrya, dhyāna, and prajñā.",
+          "qas": [
+            {
+              "id": "56d1fe20e7d4791d009025dc",
+              "question": "What buddhism encourages everyone to become bodhisattvas?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d1fe20e7d4791d009025dd",
+              "question": "What is the idea there the practitioner promises to work for the complete enlightenment of all beings by practicing the six paramitas?",
+              "answers": [
+                {
+                  "text": "bodhisattva vow",
+                  "answer_start": 77
+                }
+              ]
+            },
+            {
+              "id": "56d1fe20e7d4791d009025de",
+              "question": "What are the six perfections under Mahayana teachings?",
+              "answers": [
+                {
+                  "text": "dāna, śīla, kṣanti, vīrya, dhyāna, and prajñā",
+                  "answer_start": 268
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Two major extant branches of Buddhism are generally recognized by scholars: Theravada (\"The School of the Elders\") and Mahayana (\"The Great Vehicle\"). Vajrayana, a body of teachings attributed to Indian siddhas, may be viewed as a third branch or merely a part of Mahayana. Theravada has a widespread following in Sri Lanka and Southeast Asia. Mahayana which includes the traditions of Pure Land, Zen, Nichiren Buddhism, Shingon, and Tiantai (Tendai) is found throughout East Asia. Tibetan Buddhism, which preserves the Vajrayana teachings of eighth century India, is practiced in regions surrounding the Himalayas, Mongolia and Kalmykia. Buddhists number between an estimated 488 million[web 1] and 535 million, making it one of the world's major religions.",
+          "qas": [
+            {
+              "id": "56cffa20234ae51400d9c1c5",
+              "question": "What are the two major branches of Buddhism?",
+              "answers": [
+                {
+                  "text": "Theravada (\"The School of the Elders\") and Mahayana (\"The Great Vehicle\")",
+                  "answer_start": 76
+                }
+              ]
+            },
+            {
+              "id": "56cffa20234ae51400d9c1c6",
+              "question": "What is sometimes viewed as the third branch of Buddhism?",
+              "answers": [
+                {
+                  "text": "Vajrayana",
+                  "answer_start": 151
+                }
+              ]
+            },
+            {
+              "id": "56cffa20234ae51400d9c1c7",
+              "question": "Where does Theravada have the largest following?",
+              "answers": [
+                {
+                  "text": "Sri Lanka and Southeast Asia",
+                  "answer_start": 314
+                }
+              ]
+            },
+            {
+              "id": "56cffa20234ae51400d9c1c8",
+              "question": "Mahayana includes which practices of Buddhism?",
+              "answers": [
+                {
+                  "text": "Pure Land, Zen, Nichiren Buddhism, Shingon, and Tiantai (Tendai)",
+                  "answer_start": 386
+                }
+              ]
+            },
+            {
+              "id": "56cffa20234ae51400d9c1c9",
+              "question": "What is the estimated number of Buddhists in the world?",
+              "answers": [
+                {
+                  "text": "488 million[web 1] and 535 million",
+                  "answer_start": 677
+                }
+              ]
+            },
+            {
+              "id": "56d0e08817492d1400aab66d",
+              "question": "Which branch practices the teachings of Zen?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 119
+                }
+              ]
+            },
+            {
+              "id": "56d0e08817492d1400aab66e",
+              "question": "What minor branch is sometimes attributed to Mahayana?",
+              "answers": [
+                {
+                  "text": "Vajrayana",
+                  "answer_start": 151
+                }
+              ]
+            },
+            {
+              "id": "56d1ba3ee7d4791d009020de",
+              "question": "What kind of teachings does Tibetan Buddhism preserve?",
+              "answers": [
+                {
+                  "text": "Vajrayana",
+                  "answer_start": 151
+                }
+              ]
+            },
+            {
+              "id": "56d1ba3ee7d4791d009020e0",
+              "question": "Vajrayana is attributed to who?",
+              "answers": [
+                {
+                  "text": "Indian siddhas",
+                  "answer_start": 196
+                }
+              ]
+            },
+            {
+              "id": "56d1ba3ee7d4791d009020e1",
+              "question": "Theravada means what?",
+              "answers": [
+                {
+                  "text": "The School of the Elders",
+                  "answer_start": 88
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to Tilmann Vetter, the core of earliest Buddhism is the practice of dhyāna. Bronkhorst agrees that dhyana was a Buddhist invention, whereas Norman notes that \"the Buddha's way to release [...] was by means of meditative practices.\" Discriminating insight into transiency as a separate path to liberation was a later development.",
+          "qas": [
+            {
+              "id": "56d25f6e59d6e41400145f14",
+              "question": "What was the earliest Buddhism type?",
+              "answers": [
+                {
+                  "text": "dhyana",
+                  "answer_start": 109
+                }
+              ]
+            },
+            {
+              "id": "56d25f6e59d6e41400145f15",
+              "question": "Buddha's way to release was by means of what type of practices? ",
+              "answers": [
+                {
+                  "text": "meditative",
+                  "answer_start": 219
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Theravāda is primarily practiced today in Sri Lanka, Burma, Laos, Thailand, Cambodia as well as small portions of China, Vietnam, Malaysia and Bangladesh. It has a growing presence in the west.",
+          "qas": [
+            {
+              "id": "56d291c759d6e414001460be",
+              "question": "Where is there a growing presence of Theravada?",
+              "answers": [
+                {
+                  "text": "the west",
+                  "answer_start": 184
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Much of the material in the Canon is not specifically \"Theravadin\", but is instead the collection of teachings that this school preserved from the early, non-sectarian body of teachings. According to Peter Harvey, it contains material at odds with later Theravadin orthodoxy. He states: \"The Theravadins, then, may have added texts to the Canon for some time, but they do not appear to have tampered with what they already had from an earlier period.\"",
+          "qas": [
+            {
+              "id": "56d29c7059d6e41400146136",
+              "question": "Much of the material in the Canon is not specifically what?",
+              "answers": [
+                {
+                  "text": "Theravadin",
+                  "answer_start": 55
+                }
+              ]
+            },
+            {
+              "id": "56d29c7059d6e41400146137",
+              "question": "Who may have added texts to the Canon for some time?",
+              "answers": [
+                {
+                  "text": "The Theravadins",
+                  "answer_start": 288
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Meditation was an aspect of the practice of the yogis in the centuries preceding the Buddha. The Buddha built upon the yogis' concern with introspection and developed their meditative techniques, but rejected their theories of liberation. In Buddhism, mindfulness and clear awareness are to be developed at all times; in pre-Buddhist yogic practices there is no such injunction. A yogi in the Brahmanical tradition is not to practice while defecating, for example, while a Buddhist monastic should do so.",
+          "qas": [
+            {
+              "id": "56d2124ce7d4791d0090263d",
+              "question": "Meditation was an aspect of the practice of who?",
+              "answers": [
+                {
+                  "text": "the yogis",
+                  "answer_start": 44
+                }
+              ]
+            },
+            {
+              "id": "56d2124ce7d4791d0090263e",
+              "question": "In Buddhism, what must be developed at all times?",
+              "answers": [
+                {
+                  "text": "mindfulness and clear awareness",
+                  "answer_start": 252
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Śīla (Sanskrit) or sīla (Pāli) is usually translated into English as \"virtuous behavior\", \"morality\", \"moral discipline\", \"ethics\" or \"precept\". It is an action committed through the body, speech, or mind, and involves an intentional effort. It is one of the three practices (sīla, samādhi, and paññā) and the second pāramitā. It refers to moral purity of thought, word, and deed. The four conditions of śīla are chastity, calmness, quiet, and extinguishment.",
+          "qas": [
+            {
+              "id": "56d21fd7e7d4791d00902672",
+              "question": "What is an action committed through the body and involves intentional effort?",
+              "answers": [
+                {
+                  "text": "Śīla",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d21fd7e7d4791d00902673",
+              "question": "Sila is the second what?",
+              "answers": [
+                {
+                  "text": "pāramitā",
+                  "answer_start": 317
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The earliest Mahāyāna sūtras to include the very first versions of the Prajñāpāramitā genre, along with texts concerning Akṣobhya Buddha, which were probably written down in the 1st century BCE in the south of India. Guang Xing states, \"Several scholars have suggested that the Prajñāpāramitā probably developed among the Mahāsāṃghikas in southern India, in the Āndhra country, on the Kṛṣṇa River.\" A.K. Warder believes that \"the Mahāyāna originated in the south of India and almost certainly in the Āndhra country.\"",
+          "qas": [
+            {
+              "id": "56d26bde59d6e41400145fb4",
+              "question": "The earliest Mahayana sutra include the very first version of what genre?",
+              "answers": [
+                {
+                  "text": "Prajñāpāramitā",
+                  "answer_start": 71
+                }
+              ]
+            },
+            {
+              "id": "56d26bde59d6e41400145fb5",
+              "question": "Texts concerning Aksobhya Buddha were written down in what century?",
+              "answers": [
+                {
+                  "text": "1st century BCE",
+                  "answer_start": 178
+                }
+              ]
+            },
+            {
+              "id": "56d26bde59d6e41400145fb6",
+              "question": "Author Warder believes that the Mahayana originated in the south of India in what area?",
+              "answers": [
+                {
+                  "text": "Āndhra",
+                  "answer_start": 362
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Dwight Goddard collected a sample of Buddhist scriptures, with the emphasis on Zen, along with other classics of Eastern philosophy, such as the Tao Te Ching, into his 'Buddhist Bible' in the 1920s. More recently, Dr. Babasaheb Ambedkar attempted to create a single, combined document of Buddhist principles in \"The Buddha and His Dhamma\". Other such efforts have persisted to present day, but currently there is no single text that represents all Buddhist traditions.",
+          "qas": [
+            {
+              "id": "56d298dd59d6e41400146118",
+              "question": "Goddard collected mainly what type of Buddhist scripture?",
+              "answers": [
+                {
+                  "text": "Zen",
+                  "answer_start": 79
+                }
+              ]
+            },
+            {
+              "id": "56d298dd59d6e4140014611a",
+              "question": "Dr. Babasaheb Ambedkar attempted to create a single combined document with all Buddhist principles and called it?",
+              "answers": [
+                {
+                  "text": "The Buddha and His Dhamma",
+                  "answer_start": 312
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to the scriptures, Gautama Buddha presented himself as a model. The Dharma offers a refuge by providing guidelines for the alleviation of suffering and the attainment of Nirvana. The Sangha is considered to provide a refuge by preserving the authentic teachings of the Buddha and providing further examples that the truth of the Buddha's teachings is attainable.",
+          "qas": [
+            {
+              "id": "56d21dcce7d4791d00902661",
+              "question": "Who presented himself as a model?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 29
+                }
+              ]
+            },
+            {
+              "id": "56d21dcce7d4791d00902662",
+              "question": "What offers a refuge by providing guidelines for the alleviation of suffering?",
+              "answers": [
+                {
+                  "text": "Dharma",
+                  "answer_start": 78
+                }
+              ]
+            },
+            {
+              "id": "56d21dcce7d4791d00902663",
+              "question": "What provides refuge by preserving the authentic teachings of the Buddha?",
+              "answers": [
+                {
+                  "text": "Sangha",
+                  "answer_start": 193
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The best-known application of the concept of pratītyasamutpāda is the scheme of Twelve Nidānas (from Pāli \"nidāna\" meaning \"cause, foundation, source or origin\"), which explain the continuation of the cycle of suffering and rebirth (saṃsāra) in detail.[note 10]",
+          "qas": [
+            {
+              "id": "56d0bc8f234ae51400d9c430",
+              "question": "What is the most common application of the concept of pratītyasamutpāda?",
+              "answers": [
+                {
+                  "text": "the scheme of Twelve Nidānas",
+                  "answer_start": 66
+                }
+              ]
+            },
+            {
+              "id": "56d0bc8f234ae51400d9c431",
+              "question": "What does the scheme of Twelve Nidānas explain?",
+              "answers": [
+                {
+                  "text": "the continuation of the cycle of suffering and rebirth (saṃsāra) in detail.",
+                  "answer_start": 177
+                }
+              ]
+            },
+            {
+              "id": "56d1e81be7d4791d00902429",
+              "question": "An application of the idea of pratityasamutpada is the scheme of what?",
+              "answers": [
+                {
+                  "text": "Twelve Nidānas",
+                  "answer_start": 80
+                }
+              ]
+            },
+            {
+              "id": "56d1e81be7d4791d0090242a",
+              "question": "What doe nidana mean?",
+              "answers": [
+                {
+                  "text": "cause, foundation, source or origin",
+                  "answer_start": 124
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Several scholars have suggested that the Prajñāpāramitā sūtras, which are among the earliest Mahāyāna sūtras, developed among the Mahāsāṃghika along the Kṛṣṇa River in the Āndhra region of South India.",
+          "qas": [
+            {
+              "id": "56d26b3159d6e41400145faa",
+              "question": "Which sutras are among the earliest Mahayana sutras?",
+              "answers": [
+                {
+                  "text": "Prajñāpāramitā",
+                  "answer_start": 41
+                }
+              ]
+            },
+            {
+              "id": "56d26b3159d6e41400145fab",
+              "question": "The Prajnaparamita sutras were developed along the krsna river in what region of South India?",
+              "answers": [
+                {
+                  "text": "Āndhra",
+                  "answer_start": 172
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Over the years, various attempts have been made to synthesize a single Buddhist text that can encompass all of the major principles of Buddhism. In the Theravada tradition, condensed 'study texts' were created that combined popular or influential scriptures into single volumes that could be studied by novice monks. Later in Sri Lanka, the Dhammapada was championed as a unifying scripture.",
+          "qas": [
+            {
+              "id": "56d2981a59d6e41400146112",
+              "question": "In Sri Lanka, what was determined to be the best unifying scripture?",
+              "answers": [
+                {
+                  "text": "Dhammapada",
+                  "answer_start": 341
+                }
+              ]
+            },
+            {
+              "id": "56d2981a59d6e41400146113",
+              "question": "There have been attempts to create a single text with all the main ideas of what religion?",
+              "answers": [
+                {
+                  "text": "Buddhism",
+                  "answer_start": 135
+                }
+              ]
+            },
+            {
+              "id": "56d2981a59d6e41400146114",
+              "question": "condensed study texts where created in what tradition?",
+              "answers": [
+                {
+                  "text": "Theravada",
+                  "answer_start": 152
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Traditionally, the first step in most Buddhist schools requires taking refuge in the Three Jewels (Sanskrit: tri-ratna, Pāli: ti-ratana)[web 19] as the foundation of one's religious practice. The practice of taking refuge on behalf of young or even unborn children is mentioned in the Majjhima Nikaya, recognized by most scholars as an early text (cf. Infant baptism). Tibetan Buddhism sometimes adds a fourth refuge, in the lama. In Mahayana, the person who chooses the bodhisattva path makes a vow or pledge, considered the ultimate expression of compassion. In Mahayana, too, the Three Jewels are perceived as possessed of an eternal and unchanging essence and as having an irreversible effect: \"The Three Jewels have the quality of excellence. Just as real jewels never change their faculty and goodness, whether praised or reviled, so are the Three Jewels (Refuges), because they have an eternal and immutable essence. These Three Jewels bring a fruition that is changeless, for once one has reached Buddhahood, there is no possibility of falling back to suffering.",
+          "qas": [
+            {
+              "id": "56d21d1fe7d4791d00902657",
+              "question": "What is the first step in a school of Buddhism?",
+              "answers": [
+                {
+                  "text": "the Three Jewels",
+                  "answer_start": 81
+                }
+              ]
+            },
+            {
+              "id": "56d21d1fe7d4791d00902658",
+              "question": "What mentions taking refuge on behalf of young or unborn children?",
+              "answers": [
+                {
+                  "text": "Majjhima Nikaya",
+                  "answer_start": 285
+                }
+              ]
+            },
+            {
+              "id": "56d21d1fe7d4791d00902659",
+              "question": "What type of Buddhism adds a fourth refuge?",
+              "answers": [
+                {
+                  "text": "Tibetan",
+                  "answer_start": 369
+                }
+              ]
+            },
+            {
+              "id": "56d21d1fe7d4791d0090265a",
+              "question": "The Three Jewels are preceived as possessed of an eternal and unchanging what?",
+              "answers": [
+                {
+                  "text": "essence.",
+                  "answer_start": 915
+                }
+              ]
+            },
+            {
+              "id": "56d21d1fe7d4791d0090265b",
+              "question": "What has an irreversable effect?",
+              "answers": [
+                {
+                  "text": "The Three Jewels",
+                  "answer_start": 699
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhist scriptures and other texts exist in great variety. Different schools of Buddhism place varying levels of value on learning the various texts. Some schools venerate certain texts as religious objects in themselves, while others take a more scholastic approach. Buddhist scriptures are mainly written in Pāli, Tibetan, Mongolian, and Chinese. Some texts still exist in Sanskrit and Buddhist Hybrid Sanskrit.",
+          "qas": [
+            {
+              "id": "56d295de59d6e414001460e8",
+              "question": "There is a great variety of what type of scripture?",
+              "answers": [
+                {
+                  "text": "Buddhist",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d295de59d6e414001460e9",
+              "question": "Some schools venerate certain texts as religious what?",
+              "answers": [
+                {
+                  "text": "objects",
+                  "answer_start": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "By the late Middle Ages, Buddhism had become virtually extinct in India, although it continued to exist in surrounding countries. It is now again gaining strength worldwide. China and India are now starting to fund Buddhist shrines in various Asian countries as they compete for influence in the region.[web 20]",
+          "qas": [
+            {
+              "id": "56d28a5d59d6e41400146055",
+              "question": "China and India are now starting to fund what type of shrines in various Asian countries?",
+              "answers": [
+                {
+                  "text": "Buddhist",
+                  "answer_start": 215
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Regarding the monastic rules, the Buddha constantly reminds his hearers that it is the spirit that counts. On the other hand, the rules themselves are designed to assure a satisfying life, and provide a perfect springboard for the higher attainments. Monastics are instructed by the Buddha to live as \"islands unto themselves\". In this sense, living life as the vinaya prescribes it is, as one scholar puts it: \"more than merely a means to an end: it is very nearly the end in itself.\"",
+          "qas": [
+            {
+              "id": "56d23d72b329da140004ec4c",
+              "question": "Regarding the monastic rules, the Buddha reminds his hearers that it is the spirit that what?",
+              "answers": [
+                {
+                  "text": "counts",
+                  "answer_start": 99
+                }
+              ]
+            },
+            {
+              "id": "56d23d72b329da140004ec4d",
+              "question": "The rules themselves are designed to assure a satisfying what?",
+              "answers": [
+                {
+                  "text": "life",
+                  "answer_start": 183
+                }
+              ]
+            },
+            {
+              "id": "56d23d72b329da140004ec4e",
+              "question": "The rules are a perfect springboard for what?",
+              "answers": [
+                {
+                  "text": "higher attainments",
+                  "answer_start": 231
+                }
+              ]
+            },
+            {
+              "id": "56d23d72b329da140004ec4f",
+              "question": "Monastics are instructed by the Buddha to live as what?",
+              "answers": [
+                {
+                  "text": "islands unto themselves",
+                  "answer_start": 302
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Not all traditions of Buddhism share the same philosophical outlook, or treat the same concepts as central. Each tradition, however, does have its own core concepts, and some comparisons can be drawn between them. For example, according to one Buddhist ecumenical organization,[web 23] several concepts common to both major Buddhist branches:",
+          "qas": [
+            {
+              "id": "56d28ecf59d6e414001460b2",
+              "question": "Each tradition has its own core what?",
+              "answers": [
+                {
+                  "text": "concepts",
+                  "answer_start": 87
+                }
+              ]
+            },
+            {
+              "id": "56d28ecf59d6e414001460b3",
+              "question": "there are common concepts to both major buddhist branches according to what organization?",
+              "answers": [
+                {
+                  "text": "Buddhist ecumenical organization",
+                  "answer_start": 244
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The concept of liberation (nirvāṇa)—the goal of the Buddhist path—is closely related to overcoming ignorance (avidyā), a fundamental misunderstanding or mis-perception of the nature of reality. In awakening to the true nature of the self and all phenomena one develops dispassion for the objects of clinging, and is liberated from suffering (dukkha) and the cycle of incessant rebirths (saṃsāra). To this end, the Buddha recommended viewing things as characterized by the three marks of existence.",
+          "qas": [
+            {
+              "id": "56d0ac6c234ae51400d9c414",
+              "question": "What is the goal of the Buddhist path?",
+              "answers": [
+                {
+                  "text": "liberation",
+                  "answer_start": 15
+                }
+              ]
+            },
+            {
+              "id": "56d0ac6c234ae51400d9c415",
+              "question": "Upon awakening to the true nature of the self, what is one is liberated from?",
+              "answers": [
+                {
+                  "text": "suffering (dukkha) and the cycle of incessant rebirths (saṃsāra)",
+                  "answer_start": 331
+                }
+              ]
+            },
+            {
+              "id": "56d1d7cbe7d4791d00902291",
+              "question": "Liberation is know as what?",
+              "answers": [
+                {
+                  "text": "nirvāṇa",
+                  "answer_start": 27
+                }
+              ]
+            },
+            {
+              "id": "56d1d7cbe7d4791d00902292",
+              "question": "What is the goal of the buddhist path?",
+              "answers": [
+                {
+                  "text": "nirvāṇa",
+                  "answer_start": 27
+                }
+              ]
+            },
+            {
+              "id": "56d1d7cbe7d4791d00902293",
+              "question": "In awakening to the true nature of the self, one no longer care about what?",
+              "answers": [
+                {
+                  "text": "objects",
+                  "answer_start": 288
+                }
+              ]
+            },
+            {
+              "id": "56d1d7cbe7d4791d00902294",
+              "question": "Buddha recommended viewing thing by how many marks of existence?",
+              "answers": [
+                {
+                  "text": "three",
+                  "answer_start": 472
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In the language of the Noble Eightfold Path, samyaksamādhi is \"right concentration\". The primary means of cultivating samādhi is meditation. Upon development of samādhi, one's mind becomes purified of defilement, calm, tranquil, and luminous.",
+          "qas": [
+            {
+              "id": "56d240dbb329da140004ec76",
+              "question": "What does the word samyaksamadhi mean?",
+              "answers": [
+                {
+                  "text": "right concentration",
+                  "answer_start": 63
+                }
+              ]
+            },
+            {
+              "id": "56d240dbb329da140004ec77",
+              "question": "Meditation is the primary means of cultivating what?",
+              "answers": [
+                {
+                  "text": "samādhi",
+                  "answer_start": 51
+                }
+              ]
+            },
+            {
+              "id": "56d240dbb329da140004ec78",
+              "question": "Upon development of samadhi, a person gets rid of what?",
+              "answers": [
+                {
+                  "text": "defilement, calm, tranquil, and luminous",
+                  "answer_start": 201
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhism is practiced by an estimated 488 million,[web 1] 495 million, or 535 million people as of the 2010s, representing 7% to 8% of the world's total population.",
+          "qas": [
+            {
+              "id": "56d28c4259d6e41400146082",
+              "question": "What religion is practiced by an estimated 488 to 535 million people?",
+              "answers": [
+                {
+                  "text": "Buddhism",
+                  "answer_start": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Theravada (\"Doctrine of the Elders\", or \"Ancient Doctrine\") is the oldest surviving Buddhist school. It is relatively conservative, and generally closest to early Buddhism. The name Theravāda comes from the ancestral Sthāvirīya, one of the early Buddhist schools, from which the Theravadins claim descent. After unsuccessfully trying to modify the Vinaya, a small group of \"elderly members\", i.e. sthaviras, broke away from the majority Mahāsāṃghika during the Second Buddhist council, giving rise to the Sthavira sect. Sinhalese Buddhist reformers in the late nineteenth and early twentieth centuries portrayed the Pali Canon as the original version of scripture. They also emphasized Theravada being rational and scientific.",
+          "qas": [
+            {
+              "id": "56d28f5159d6e414001460b7",
+              "question": "What is the oldest surviving Buddhist school?",
+              "answers": [
+                {
+                  "text": "Theravada",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d28f5159d6e414001460b8",
+              "question": "Where does the name theravada come from?",
+              "answers": [
+                {
+                  "text": "ancestral Sthāvirīya",
+                  "answer_start": 207
+                }
+              ]
+            },
+            {
+              "id": "56d28f5159d6e414001460b9",
+              "question": "Sinhalese buddhist reformer portrayed what Canon as the original version of scripture?",
+              "answers": [
+                {
+                  "text": "Pali Canon",
+                  "answer_start": 616
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Devotion is an important part of the practice of most Buddhists. Devotional practices include bowing, offerings, pilgrimage, and chanting. In Pure Land Buddhism, devotion to the Buddha Amitabha is the main practice. In Nichiren Buddhism, devotion to the Lotus Sutra is the main practice.",
+          "qas": [
+            {
+              "id": "56d20c93e7d4791d0090262f",
+              "question": "Devotion is an important part of the practice of most what?",
+              "answers": [
+                {
+                  "text": "Buddhists",
+                  "answer_start": 54
+                }
+              ]
+            },
+            {
+              "id": "56d20c93e7d4791d00902630",
+              "question": "What are the devotional practices?",
+              "answers": [
+                {
+                  "text": "bowing, offerings, pilgrimage, and chanting",
+                  "answer_start": 94
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Prajñā (Sanskrit) or paññā (Pāli) means wisdom that is based on a realization of dependent origination, The Four Noble Truths and the three marks of existence. Prajñā is the wisdom that is able to extinguish afflictions and bring about bodhi. It is spoken of as the principal means of attaining nirvāṇa, through its revelation of the true nature of all things as dukkha (unsatisfactoriness), anicca (impermanence) and anatta (not-self). Prajñā is also listed as the sixth of the six pāramitās of the Mahayana.",
+          "qas": [
+            {
+              "id": "56d24619b329da140004ecbf",
+              "question": "How many Noble Truths are there?",
+              "answers": [
+                {
+                  "text": "Four",
+                  "answer_start": 108
+                }
+              ]
+            },
+            {
+              "id": "56d24619b329da140004ecc0",
+              "question": "Prajna is the wisom that is able to extinguish afflictions and bring about what?",
+              "answers": [
+                {
+                  "text": "bodhi",
+                  "answer_start": 236
+                }
+              ]
+            },
+            {
+              "id": "56d24619b329da140004ecc1",
+              "question": "What is listed as the sixth of the six paramitas of the mahayana?",
+              "answers": [
+                {
+                  "text": "Prajñā",
+                  "answer_start": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The first truth explains the nature of dukkha. Dukkha is commonly translated as \"suffering\", \"anxiety\", \"unsatisfactoriness\", \"unease\", etc., and it is said to have the following three aspects:",
+          "qas": [
+            {
+              "id": "56d0a458234ae51400d9c3ee",
+              "question": "What does the first of the Four Noble Truths explain?",
+              "answers": [
+                {
+                  "text": "the nature of dukkha",
+                  "answer_start": 25
+                }
+              ]
+            },
+            {
+              "id": "56d0a458234ae51400d9c3ef",
+              "question": "What is Dukkha?",
+              "answers": [
+                {
+                  "text": "\"suffering\", \"anxiety\", \"unsatisfactoriness\", \"unease\", etc.",
+                  "answer_start": 80
+                }
+              ]
+            },
+            {
+              "id": "56d131e817492d1400aabbe6",
+              "question": "What does the first truth cover?",
+              "answers": [
+                {
+                  "text": "Dukkha",
+                  "answer_start": 47
+                }
+              ]
+            },
+            {
+              "id": "56d131e817492d1400aabbe7",
+              "question": "What is another word for Dukkha?",
+              "answers": [
+                {
+                  "text": "suffering",
+                  "answer_start": 81
+                }
+              ]
+            },
+            {
+              "id": "56d131e817492d1400aabbe8",
+              "question": "What is another nature of Dukkha?",
+              "answers": [
+                {
+                  "text": "anxiety",
+                  "answer_start": 94
+                }
+              ]
+            },
+            {
+              "id": "56d131e817492d1400aabbe9",
+              "question": "How many aspects are there to Dukkha?",
+              "answers": [
+                {
+                  "text": "three",
+                  "answer_start": 179
+                }
+              ]
+            },
+            {
+              "id": "56d131e817492d1400aabbea",
+              "question": "Dukkha can be translated as what word in regards to unhappiness?",
+              "answers": [
+                {
+                  "text": "unsatisfactoriness",
+                  "answer_start": 105
+                }
+              ]
+            },
+            {
+              "id": "56d1d169e7d4791d00902235",
+              "question": "Suffering, anxiety, unsatisfactoriness, and unease is the translation of what word?",
+              "answers": [
+                {
+                  "text": "Dukkha",
+                  "answer_start": 47
+                }
+              ]
+            },
+            {
+              "id": "56d1d169e7d4791d00902236",
+              "question": "How many aspects does dukkha have?",
+              "answers": [
+                {
+                  "text": "three",
+                  "answer_start": 179
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The above are further subdivided into 31 planes of existence.[web 4] Rebirths in some of the higher heavens, known as the Śuddhāvāsa Worlds or Pure Abodes, can be attained only by skilled Buddhist practitioners known as anāgāmis (non-returners). Rebirths in the Ārūpyadhātu (formless realms) can be attained by only those who can meditate on the arūpajhānas, the highest object of meditation.",
+          "qas": [
+            {
+              "id": "56d0a257234ae51400d9c3e0",
+              "question": "Rebirth into the Śuddhāvāsa Worlds or Pure Abodes can only be attained by who?",
+              "answers": [
+                {
+                  "text": "skilled Buddhist practitioners known as anāgāmis (non-returners)",
+                  "answer_start": 180
+                }
+              ]
+            },
+            {
+              "id": "56d0a257234ae51400d9c3e1",
+              "question": "Rebirth into the formless realms can only be attained by who?",
+              "answers": [
+                {
+                  "text": "those who can meditate on the arūpajhānas, the highest object of meditation",
+                  "answer_start": 316
+                }
+              ]
+            },
+            {
+              "id": "56d127f317492d1400aabab4",
+              "question": "How many planes of existence are there?",
+              "answers": [
+                {
+                  "text": "31",
+                  "answer_start": 38
+                }
+              ]
+            },
+            {
+              "id": "56d127f317492d1400aabab5",
+              "question": "What are the higher heavens called?",
+              "answers": [
+                {
+                  "text": "Pure Abodes",
+                  "answer_start": 143
+                }
+              ]
+            },
+            {
+              "id": "56d127f317492d1400aabab6",
+              "question": "What are skilled Buddhists called?",
+              "answers": [
+                {
+                  "text": "anāgāmis",
+                  "answer_start": 220
+                }
+              ]
+            },
+            {
+              "id": "56d127f317492d1400aabab7",
+              "question": "What is another name for Ārūpyadhātu?",
+              "answers": [
+                {
+                  "text": "formless realms",
+                  "answer_start": 275
+                }
+              ]
+            },
+            {
+              "id": "56d127f317492d1400aabab8",
+              "question": "What is the highest object of meditation called?",
+              "answers": [
+                {
+                  "text": "arūpajhānas",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "56d1cf79e7d4791d00902207",
+              "question": "How many planes of existence?",
+              "answers": [
+                {
+                  "text": "31",
+                  "answer_start": 38
+                }
+              ]
+            },
+            {
+              "id": "56d1cf79e7d4791d00902209",
+              "question": "Skilled buddhist practictioners that can get to the higher heavens are known as what?",
+              "answers": [
+                {
+                  "text": "anāgāmis",
+                  "answer_start": 220
+                }
+              ]
+            },
+            {
+              "id": "56d1cf79e7d4791d0090220a",
+              "question": "What is the highest object of meditation?",
+              "answers": [
+                {
+                  "text": "arūpajhānas",
+                  "answer_start": 346
+                }
+              ]
+            },
+            {
+              "id": "56d1cf79e7d4791d0090220b",
+              "question": "What does arupyadhatu mean?",
+              "answers": [
+                {
+                  "text": "formless realms",
+                  "answer_start": 275
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The teachings on the Four Noble Truths are regarded as central to the teachings of Buddhism, and are said to provide a conceptual framework for Buddhist thought. These four truths explain the nature of dukkha (suffering, anxiety, unsatisfactoriness), its causes, and how it can be overcome. The four truths are:[note 4]",
+          "qas": [
+            {
+              "id": "56d0a422234ae51400d9c3ea",
+              "question": "What is considered to be central to the teachings of Buddhism?",
+              "answers": [
+                {
+                  "text": "the Four Noble Truths",
+                  "answer_start": 17
+                }
+              ]
+            },
+            {
+              "id": "56d0a422234ae51400d9c3eb",
+              "question": "What do the Four Noble Truths explain?",
+              "answers": [
+                {
+                  "text": "the nature of dukkha (suffering, anxiety, unsatisfactoriness), its causes, and how it can be overcome",
+                  "answer_start": 188
+                }
+              ]
+            },
+            {
+              "id": "56d12a0417492d1400aabb06",
+              "question": "What teachings are the most important to Buddhism?",
+              "answers": [
+                {
+                  "text": "the Four Noble Truths",
+                  "answer_start": 17
+                }
+              ]
+            },
+            {
+              "id": "56d12a0417492d1400aabb0a",
+              "question": "What part of Dukkha deals with pain?",
+              "answers": [
+                {
+                  "text": "suffering",
+                  "answer_start": 210
+                }
+              ]
+            },
+            {
+              "id": "56d1d0bbe7d4791d00902227",
+              "question": "What is considered central to the teachings of Buddhism?",
+              "answers": [
+                {
+                  "text": "Four Noble Truths",
+                  "answer_start": 21
+                }
+              ]
+            },
+            {
+              "id": "56d1d0bbe7d4791d00902228",
+              "question": "The four truths explain the nature of what?",
+              "answers": [
+                {
+                  "text": "dukkha",
+                  "answer_start": 202
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhist meditation is fundamentally concerned with two themes: transforming the mind and using it to explore itself and other phenomena. According to Theravada Buddhism the Buddha taught two types of meditation, samatha meditation (Sanskrit: śamatha) and vipassanā meditation (Sanskrit: vipaśyanā). In Chinese Buddhism, these exist (translated chih kuan), but Chán (Zen) meditation is more popular. According to Peter Harvey, whenever Buddhism has been healthy, not only monks, nuns, and married lamas, but also more committed lay people have practiced meditation. According to Routledge's Encyclopedia of Buddhism, in contrast, throughout most of Buddhist history before modern times, serious meditation by lay people has been unusual. The evidence of the early texts suggests that at the time of the Buddha, many male and female lay practitioners did practice meditation, some even to the point of proficiency in all eight jhānas (see the next section regarding these).[note 11]",
+          "qas": [
+            {
+              "id": "56d24042b329da140004ec6a",
+              "question": "In Chinese Buddhism what meditation is more popular?",
+              "answers": [
+                {
+                  "text": "Zen",
+                  "answer_start": 367
+                }
+              ]
+            },
+            {
+              "id": "56d24042b329da140004ec6c",
+              "question": "Evidence has shown some lay people got to proficiency in all eight what?",
+              "answers": [
+                {
+                  "text": "jhānas",
+                  "answer_start": 926
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "While there is no convincing evidence for meditation in pre-Buddhist early Brahminic texts, Wynne argues that formless meditation originated in the Brahminic or Shramanic tradition, based on strong parallels between Upanishadic cosmological statements and the meditative goals of the two teachers of the Buddha as recorded in the early Buddhist texts. He mentions less likely possibilities as well. Having argued that the cosmological statements in the Upanishads also reflect a contemplative tradition, he argues that the Nasadiya Sukta contains evidence for a contemplative tradition, even as early as the late Rig Vedic period.",
+          "qas": [
+            {
+              "id": "56d21c3ae7d4791d0090264f",
+              "question": "In pre-buddhist early Brahminic texts there is no evidence for what?",
+              "answers": [
+                {
+                  "text": "meditation",
+                  "answer_start": 42
+                }
+              ]
+            },
+            {
+              "id": "56d21c3ae7d4791d00902651",
+              "question": "The upanishads statements reflect what type of tradition?",
+              "answers": [
+                {
+                  "text": "contemplative",
+                  "answer_start": 479
+                }
+              ]
+            },
+            {
+              "id": "56d21c3ae7d4791d00902652",
+              "question": "What contains evidence for a contemplative tradition?",
+              "answers": [
+                {
+                  "text": "Nasadiya Sukta",
+                  "answer_start": 523
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "At the same time, these movements were influenced by, and in some respects continued, philosophical thought within the Vedic tradition as reflected e.g. in the Upanishads. These movements included, besides Buddhism, various skeptics (such as Sanjaya Belatthiputta), atomists (such as Pakudha Kaccayana), materialists (such as Ajita Kesakambali), antinomians (such as Purana Kassapa); the most important ones in the 5th century BCE were the Ajivikas, who emphasized the rule of fate, the Lokayata (materialists), the Ajnanas (agnostics) and the Jains, who stressed that the soul must be freed from matter. Many of these new movements shared the same conceptual vocabulary—atman (\"Self\"), buddha (\"awakened one\"), dhamma (\"rule\" or \"law\"), karma (\"action\"), nirvana (\"extinguishing\"), samsara (\"eternal recurrence\") and yoga (\"spiritual practice\").[note 24] The shramanas rejected the Veda, and the authority of the brahmans, who claimed they possessed revealed truths not knowable by any ordinary human means. Moreover, they declared that the entire Brahmanical system was fraudulent: a conspiracy of the brahmans to enrich themselves by charging exorbitant fees to perform bogus rites and give useless advice.",
+          "qas": [
+            {
+              "id": "56d24e17b329da140004ed33",
+              "question": "Movements were influenced by philosophical thought within the Vedic tradition such as what?",
+              "answers": [
+                {
+                  "text": "in the Upanishads",
+                  "answer_start": 153
+                }
+              ]
+            },
+            {
+              "id": "56d24e17b329da140004ed34",
+              "question": "The movement included atomists such as what?",
+              "answers": [
+                {
+                  "text": "Pakudha Kaccayana",
+                  "answer_start": 284
+                }
+              ]
+            },
+            {
+              "id": "56d24e17b329da140004ed36",
+              "question": "What is the term for agnostics?",
+              "answers": [
+                {
+                  "text": "Ajnanas",
+                  "answer_start": 516
+                }
+              ]
+            },
+            {
+              "id": "56d24e17b329da140004ed37",
+              "question": "What movement focused on the idea that the sould must be freed from matter?",
+              "answers": [
+                {
+                  "text": "Jains",
+                  "answer_start": 544
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "A number of modern movements or tendencies in Buddhism emerged during the second half of the 20th Century, including the Dalit Buddhist movement (also sometimes called 'neo-Buddhism'), Engaged Buddhism, and the further development of various Western Buddhist traditions.",
+          "qas": [
+            {
+              "id": "56d28b6559d6e4140014606c",
+              "question": "When did a number of modern movement in Buddhism emerge?",
+              "answers": [
+                {
+                  "text": "second half of the 20th Century",
+                  "answer_start": 74
+                }
+              ]
+            },
+            {
+              "id": "56d28b6559d6e4140014606d",
+              "question": "What is the Dalit buddhist movement sometimes called?",
+              "answers": [
+                {
+                  "text": "neo-Buddhism",
+                  "answer_start": 169
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The Silk Road transmission of Buddhism to China is most commonly thought to have started in the late 2nd or the 1st century CE, though the literary sources are all open to question.[note 41] The first documented translation efforts by foreign Buddhist monks in China were in the 2nd century CE, probably as a consequence of the expansion of the Kushan Empire into the Chinese territory of the Tarim Basin.",
+          "qas": [
+            {
+              "id": "56d2786c59d6e41400146025",
+              "question": "When was the first documented translation efforts by foreign Buddhist monks in China?",
+              "answers": [
+                {
+                  "text": "2nd century CE",
+                  "answer_start": 279
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Information of the oldest teachings may be obtained by analysis of the oldest texts. One method to obtain information on the oldest core of Buddhism is to compare the oldest extant versions of the Theravadin Pali Canon and other texts.[note 27] The reliability of these sources, and the possibility to draw out a core of oldest teachings, is a matter of dispute.[page needed][page needed][page needed][page needed] According to Vetter, inconsistencies remain, and other methods must be applied to resolve those inconsistencies.[note 28]",
+          "qas": [
+            {
+              "id": "56d25056b329da140004ed51",
+              "question": "What is in dispute regarding the research into the core of the teachings?",
+              "answers": [
+                {
+                  "text": "The reliability",
+                  "answer_start": 245
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Therefore, according to Mahayana Buddhism, the arahant has attained only nirvana, thus still being subject to delusion, while the bodhisattva not only achieves nirvana but full liberation from delusion as well. He thus attains bodhi and becomes a buddha. In Theravada Buddhism, bodhi and nirvana carry the same meaning as in the early texts, that of being freed from greed, hate and delusion.",
+          "qas": [
+            {
+              "id": "56d1ee4ae7d4791d00902591",
+              "question": "What has achieved nirvana and also liberation from delusion?",
+              "answers": [
+                {
+                  "text": "bodhisattva",
+                  "answer_start": 130
+                }
+              ]
+            },
+            {
+              "id": "56d1ee4ae7d4791d00902592",
+              "question": "If bodhi is attained what do you become?",
+              "answers": [
+                {
+                  "text": "a buddha",
+                  "answer_start": 245
+                }
+              ]
+            },
+            {
+              "id": "56d1ee4ae7d4791d00902593",
+              "question": "In theravada buddhism, bodhi and what term have the same meaning?",
+              "answers": [
+                {
+                  "text": "nirvana",
+                  "answer_start": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In the 2nd century CE, Mahayana Sutras spread to China, and then to Korea and Japan, and were translated into Chinese. During the Indian period of Esoteric Buddhism (from the 8th century onwards), Buddhism spread from India to Tibet and Mongolia.",
+          "qas": [
+            {
+              "id": "56d278ee59d6e41400146028",
+              "question": "Mahayana Sutras spread to China during what century?",
+              "answers": [
+                {
+                  "text": "2nd century CE",
+                  "answer_start": 7
+                }
+              ]
+            },
+            {
+              "id": "56d278ee59d6e41400146029",
+              "question": "What two countries after China was the Mahayana sutras spread?",
+              "answers": [
+                {
+                  "text": "Korea and Japan",
+                  "answer_start": 68
+                }
+              ]
+            },
+            {
+              "id": "56d278ee59d6e4140014602a",
+              "question": "When did Buddhism apread from India to Tibet?",
+              "answers": [
+                {
+                  "text": "8th century onwards",
+                  "answer_start": 175
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Anthony Barber and Sree Padma note that \"historians of Buddhist thought have been aware for quite some time that such pivotally important Mahayana Buddhist thinkers as Nāgārjuna, Dignaga, Candrakīrti, Āryadeva, and Bhavaviveka, among many others, formulated their theories while living in Buddhist communities in Āndhra.\" They note that the ancient Buddhist sites in the lower Kṛṣṇa Valley, including Amaravati, Nāgārjunakoṇḍā and Jaggayyapeṭa \"can be traced to at least the third century BCE, if not earlier.\" Akira Hirakawa notes the \"evidence suggests that many Early Mahayana scriptures originated in South India.\"",
+          "qas": [
+            {
+              "id": "56d26d7d59d6e41400145fc7",
+              "question": "The ancient buddhist site  in the lower Krsna Valley can be traced to at least what century BCE?",
+              "answers": [
+                {
+                  "text": "third",
+                  "answer_start": 475
+                }
+              ]
+            },
+            {
+              "id": "56d26d7d59d6e41400145fc8",
+              "question": "Evidence suggests that many Early mahayana scriptures originated in what part of India?",
+              "answers": [
+                {
+                  "text": "South",
+                  "answer_start": 605
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Impermanence (Pāli: anicca) expresses the Buddhist notion that all compounded or conditioned phenomena (all things and experiences) are inconstant, unsteady, and impermanent. Everything we can experience through our senses is made up of parts, and its existence is dependent on external conditions. Everything is in constant flux, and so conditions and the thing itself are constantly changing. Things are constantly coming into being, and ceasing to be. Since nothing lasts, there is no inherent or fixed nature to any object or experience. According to the doctrine of impermanence, life embodies this flux in the aging process, the cycle of rebirth (saṃsāra), and in any experience of loss. The doctrine asserts that because things are impermanent, attachment to them is futile and leads to suffering (dukkha).",
+          "qas": [
+            {
+              "id": "56d0b63c234ae51400d9c418",
+              "question": "What is the meaning of impermanence in Buddhism?",
+              "answers": [
+                {
+                  "text": "all compounded or conditioned phenomena (all things and experiences) are inconstant, unsteady, and impermanent",
+                  "answer_start": 63
+                }
+              ]
+            },
+            {
+              "id": "56d0b63c234ae51400d9c419",
+              "question": "According to the Buddhist doctrine of impermanence, how does life express impermanence?",
+              "answers": [
+                {
+                  "text": "in the aging process, the cycle of rebirth (saṃsāra), and in any experience of loss",
+                  "answer_start": 609
+                }
+              ]
+            },
+            {
+              "id": "56d0b63c234ae51400d9c41a",
+              "question": "Why is attachment to things futile?",
+              "answers": [
+                {
+                  "text": "because things are impermanent",
+                  "answer_start": 720
+                }
+              ]
+            },
+            {
+              "id": "56d1e224e7d4791d0090233a",
+              "question": "What is in a constant flux?",
+              "answers": [
+                {
+                  "text": "Everything",
+                  "answer_start": 175
+                }
+              ]
+            },
+            {
+              "id": "56d1e224e7d4791d0090233b",
+              "question": "Everything is continuously coming into being and what?",
+              "answers": [
+                {
+                  "text": "ceasing to be",
+                  "answer_start": 440
+                }
+              ]
+            },
+            {
+              "id": "56d1e224e7d4791d0090233c",
+              "question": "The cycle of rebirth is also called what?",
+              "answers": [
+                {
+                  "text": "saṃsāra",
+                  "answer_start": 653
+                }
+              ]
+            },
+            {
+              "id": "56d1e224e7d4791d0090233d",
+              "question": "According to doctrine, because all thing don't last, attachment can lead to what?",
+              "answers": [
+                {
+                  "text": "suffering",
+                  "answer_start": 794
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Some scholars[note 44] use other schemes. Buddhists themselves have a variety of other schemes. Hinayana (literally \"lesser vehicle\") is used by Mahayana followers to name the family of early philosophical schools and traditions from which contemporary Theravada emerged, but as this term is rooted in the Mahayana viewpoint and can be considered derogatory, a variety of other terms are increasingly used instead, including Śrāvakayāna, Nikaya Buddhism, early Buddhist schools, sectarian Buddhism, conservative Buddhism, mainstream Buddhism and non-Mahayana Buddhism.",
+          "qas": [
+            {
+              "id": "56d28e7059d6e414001460a8",
+              "question": "What does Hinayana mean in English?",
+              "answers": [
+                {
+                  "text": "lesser vehicle",
+                  "answer_start": 117
+                }
+              ]
+            },
+            {
+              "id": "56d28e7059d6e414001460a9",
+              "question": "What is used by Mahayana followers to name the early schools?",
+              "answers": [
+                {
+                  "text": "Hinayana",
+                  "answer_start": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to Jan Nattier, the term Mahāyāna \"Great Vehicle\" was originally even an honorary synonym for Bodhisattvayāna \"Bodhisattva Vehicle.\" The Aṣṭasāhasrikā Prajñāpāramitā Sūtra, an early and important Mahayana text, contains a simple and brief definition for the term bodhisattva: \"Because he has enlightenment as his aim, a bodhisattva-mahāsattva is so called.\"",
+          "qas": [
+            {
+              "id": "56d1fd7ee7d4791d009025d6",
+              "question": "What term means \"great vehicle\"?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 206
+                }
+              ]
+            },
+            {
+              "id": "56d1fd7ee7d4791d009025d7",
+              "question": "What is an honorary synonym for Bodhisattvayana?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 206
+                }
+              ]
+            },
+            {
+              "id": "56d1fd7ee7d4791d009025d8",
+              "question": "The Astasahasrika Prajnaparamita Sutra is an important text of what type?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 206
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to Buddhist traditions a Buddha is a fully awakened being who has completely purified his mind of the three poisons of desire, aversion and ignorance. A Buddha is no longer bound by Samsara and has ended the suffering which unawakened people experience in life.",
+          "qas": [
+            {
+              "id": "56d1ef6ae7d4791d00902599",
+              "question": "Who is a fully awakened being who has purified his mind of the three poisons of desire, aversion, and ignorance?",
+              "answers": [
+                {
+                  "text": "a Buddha",
+                  "answer_start": 33
+                }
+              ]
+            },
+            {
+              "id": "56d1ef6ae7d4791d0090259a",
+              "question": "A Buddha is no longer bound by what?",
+              "answers": [
+                {
+                  "text": "Samsara",
+                  "answer_start": 192
+                }
+              ]
+            },
+            {
+              "id": "56d1ef6ae7d4791d0090259b",
+              "question": "What do unawakend people experience?",
+              "answers": [
+                {
+                  "text": "suffering",
+                  "answer_start": 218
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Zen Buddhism is divided into two main schools: Rinzai (臨済宗) and Sōtō (曹洞宗), the former greatly favouring the use in meditation on the koan (公案, a meditative riddle or puzzle) as a device for spiritual break-through, and the latter (while certainly employing koans) focusing more on shikantaza or \"just sitting\".[note 13]",
+          "qas": [
+            {
+              "id": "56d2485bb329da140004ece0",
+              "question": "Zen Buddhism is divided into how many main schools?",
+              "answers": [
+                {
+                  "text": "two",
+                  "answer_start": 29
+                }
+              ]
+            },
+            {
+              "id": "56d2485bb329da140004ece2",
+              "question": "Which schools of Zen likes the use of meditation on the koan for spiritual breakthroughs?",
+              "answers": [
+                {
+                  "text": "Rinzai",
+                  "answer_start": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Religious knowledge or \"vision\" was indicated as a result of practice both within and outside of the Buddhist fold. According to the Samaññaphala Sutta, this sort of vision arose for the Buddhist adept as a result of the perfection of \"meditation\" coupled with the perfection of \"discipline\" (Pali sīla; Skt. śīla). Some of the Buddha's meditative techniques were shared with other traditions of his day, but the idea that ethics are causally related to the attainment of \"transcendent wisdom\" (Pali paññā; Skt. prajñā) was original.[web 18]",
+          "qas": [
+            {
+              "id": "56d21aa5e7d4791d00902643",
+              "question": "Religious knowledge is also known as what?",
+              "answers": [
+                {
+                  "text": "vision",
+                  "answer_start": 24
+                }
+              ]
+            },
+            {
+              "id": "56d21aa5e7d4791d00902644",
+              "question": "What type of techniques were shared with other traditions of his day?",
+              "answers": [
+                {
+                  "text": "meditative",
+                  "answer_start": 337
+                }
+              ]
+            },
+            {
+              "id": "56d21aa5e7d4791d00902645",
+              "question": "There is an idea where ethics are causally related to the attainment of what?",
+              "answers": [
+                {
+                  "text": "transcendent wisdom",
+                  "answer_start": 473
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to the scriptures, soon after the death of the Buddha, the first Buddhist council was held; a monk named Mahākāśyapa (Pāli: Mahākassapa) presided. The goal of the council was to record the Buddha's teachings. Upāli recited the vinaya. Ānanda, the Buddha's personal attendant, was called upon to recite the dhamma. These became the basis of the Tripitaka. However, this record was initially transmitted orally in form of chanting, and was committed to text in the last century BCE. Both the sūtras and the vinaya of every Buddhist school contain a wide variety of elements including discourses on the Dharma, commentaries on other teachings, cosmological and cosmogonical texts, stories of the Gautama Buddha's previous lives, and various other subjects.",
+          "qas": [
+            {
+              "id": "56d29bca59d6e4140014612c",
+              "question": "Which monk presided after the death of the Buddha?",
+              "answers": [
+                {
+                  "text": "Mahākāśyapa",
+                  "answer_start": 115
+                }
+              ]
+            },
+            {
+              "id": "56d29bca59d6e4140014612d",
+              "question": "What was the goal of the council?",
+              "answers": [
+                {
+                  "text": "to record the Buddha's teachings",
+                  "answer_start": 185
+                }
+              ]
+            },
+            {
+              "id": "56d29bca59d6e4140014612e",
+              "question": "the vinaya was recited by?",
+              "answers": [
+                {
+                  "text": "Upāli",
+                  "answer_start": 219
+                }
+              ]
+            },
+            {
+              "id": "56d29bca59d6e4140014612f",
+              "question": "Who was the Buddha's personal attendant?",
+              "answers": [
+                {
+                  "text": "Ānanda",
+                  "answer_start": 245
+                }
+              ]
+            },
+            {
+              "id": "56d29bca59d6e41400146130",
+              "question": "Ananda was called upon to recite what?",
+              "answers": [
+                {
+                  "text": "dhamma",
+                  "answer_start": 316
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "A core problem in the study of early Buddhism is the relation between dhyana and insight. Schmithausen, in his often-cited article On some Aspects of Descriptions or Theories of 'Liberating Insight' and 'Enlightenment' in Early Buddhism notes that the mention of the four noble truths as constituting \"liberating insight\", which is attained after mastering the Rupa Jhanas, is a later addition to texts such as Majjhima Nikaya 36.[page needed]",
+          "qas": [
+            {
+              "id": "56d25b1c59d6e41400145eea",
+              "question": "A large problem in the study of early Buddhism is the relationship of dhyana and what else?",
+              "answers": [
+                {
+                  "text": "insight",
+                  "answer_start": 81
+                }
+              ]
+            },
+            {
+              "id": "56d25b1c59d6e41400145eeb",
+              "question": "Liberating insight is attained after mastering what?",
+              "answers": [
+                {
+                  "text": "Rupa Jhanas",
+                  "answer_start": 361
+                }
+              ]
+            },
+            {
+              "id": "56d25b1c59d6e41400145eec",
+              "question": "Later edition of texts such as what has the Rupa Jhanas?",
+              "answers": [
+                {
+                  "text": "Majjhima Nikaya",
+                  "answer_start": 411
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Bodhisattva means \"enlightenment being\", and generally refers to one who is on the path to buddhahood. Traditionally, a bodhisattva is anyone who, motivated by great compassion, has generated bodhicitta, which is a spontaneous wish to attain Buddhahood for the benefit of all sentient beings. Theravada Buddhism primarily uses the term in relation to Gautama Buddha's previous existences, but has traditionally acknowledged and respected the bodhisattva path as well.[web 17]",
+          "qas": [
+            {
+              "id": "56d1fc6ae7d4791d009025d1",
+              "question": "What does Bodhisattva mean?",
+              "answers": [
+                {
+                  "text": "enlightenment being",
+                  "answer_start": 19
+                }
+              ]
+            },
+            {
+              "id": "56d1fc6ae7d4791d009025d2",
+              "question": "What is the term for the spontaneous wish to attain Buddhahood for the benefit of all beings?",
+              "answers": [
+                {
+                  "text": "bodhicitta",
+                  "answer_start": 192
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The Pāli Tipitaka is the only early Tipitaka (Sanskrit: Tripiṭaka) to survive intact in its original language, but a number of early schools had their own recensions of the Tipitaka featuring much of the same material. We have portions of the Tipitakas of the Sārvāstivāda, Dharmaguptaka, Sammitya, Mahāsaṅghika, Kāśyapīya, and Mahīśāsaka schools, most of which survive in Chinese translation only. According to some sources, some early schools of Buddhism had five or seven pitakas.",
+          "qas": [
+            {
+              "id": "56d29b0e59d6e41400146128",
+              "question": "What is the only Tipitaka to survive intact in its original language?",
+              "answers": [
+                {
+                  "text": "Pāli Tipitaka",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "56d29b0e59d6e41400146129",
+              "question": "Is is said that some early schools of buddhism had how many pitakas?",
+              "answers": [
+                {
+                  "text": "five or seven",
+                  "answer_start": 461
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhists believe Gautama Buddha was the first to achieve enlightenment in this Buddha era and is therefore credited with the establishment of Buddhism. A Buddha era is the stretch of history during which people remember and practice the teachings of the earliest known Buddha. This Buddha era will end when all the knowledge, evidence and teachings of Gautama Buddha have vanished. This belief therefore maintains that many Buddha eras have started and ended throughout the course of human existence.[web 15][web 16] The Gautama Buddha, therefore, is the Buddha of this era, who taught directly or indirectly to all other Buddhas in it (see types of Buddhas).",
+          "qas": [
+            {
+              "id": "56d1f5e8e7d4791d009025c3",
+              "question": "Who is believed to have achieved enlightenment first?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 18
+                }
+              ]
+            },
+            {
+              "id": "56d1f5e8e7d4791d009025c4",
+              "question": "What is the term for the stretch of history during which people rmember and practice the teachings of the earliest known buddha?",
+              "answers": [
+                {
+                  "text": "A Buddha era",
+                  "answer_start": 153
+                }
+              ]
+            },
+            {
+              "id": "56d1f5e8e7d4791d009025c5",
+              "question": "Who is the Buddha of this Buddha era?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 18
+                }
+              ]
+            },
+            {
+              "id": "56d1f5e8e7d4791d009025c6",
+              "question": "Who taught directly or indirectly to all other Buddhas?",
+              "answers": [
+                {
+                  "text": "Gautama Buddha",
+                  "answer_start": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "During the period of Late Mahayana Buddhism, four major types of thought developed: Madhyamaka, Yogacara, Tathagatagarbha, and Buddhist Logic as the last and most recent. In India, the two main philosophical schools of the Mahayana were the Madhyamaka and the later Yogacara. According to Dan Lusthaus, Madhyamaka and Yogacara have a great deal in common, and the commonality stems from early Buddhism. There were no great Indian teachers associated with tathagatagarbha thought.",
+          "qas": [
+            {
+              "id": "56d2726659d6e41400145ff8",
+              "question": "What four types of thought developed during the period of late mahayna buddhism?",
+              "answers": [
+                {
+                  "text": "Madhyamaka, Yogacara, Tathagatagarbha, and Buddhist Logic",
+                  "answer_start": 84
+                }
+              ]
+            },
+            {
+              "id": "56d2726659d6e41400145ff9",
+              "question": "What was the latest thought type?",
+              "answers": [
+                {
+                  "text": "Buddhist Logic",
+                  "answer_start": 127
+                }
+              ]
+            },
+            {
+              "id": "56d2726659d6e41400145ffa",
+              "question": "In India the two main philosophical schools of the Mahayana were Madhyamaka and what else?",
+              "answers": [
+                {
+                  "text": "Yogacara",
+                  "answer_start": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Sentient beings always suffer throughout saṃsāra until they free themselves from this suffering (dukkha) by attaining Nirvana. Then the absence of the first Nidāna—ignorance—leads to the absence of the others.",
+          "qas": [
+            {
+              "id": "56d0bd38234ae51400d9c436",
+              "question": "How are sentient beings freed from suffering?",
+              "answers": [
+                {
+                  "text": "by attaining Nirvana",
+                  "answer_start": 105
+                }
+              ]
+            },
+            {
+              "id": "56d0bd38234ae51400d9c437",
+              "question": "What is the first Nidāna?",
+              "answers": [
+                {
+                  "text": "ignorance",
+                  "answer_start": 164
+                }
+              ]
+            },
+            {
+              "id": "56d0bd38234ae51400d9c438",
+              "question": "The absence of ignorance leads to what?",
+              "answers": [
+                {
+                  "text": "the absence of the others",
+                  "answer_start": 183
+                }
+              ]
+            },
+            {
+              "id": "56d1e8c3e7d4791d00902463",
+              "question": "Who always suffers throughout samsara?",
+              "answers": [
+                {
+                  "text": "Sentient beings",
+                  "answer_start": 0
+                }
+              ]
+            },
+            {
+              "id": "56d1e8c3e7d4791d00902464",
+              "question": "What is suffering also called?",
+              "answers": [
+                {
+                  "text": "dukkha",
+                  "answer_start": 97
+                }
+              ]
+            },
+            {
+              "id": "56d1e8c3e7d4791d00902465",
+              "question": "How do you free yourself of dukkha?",
+              "answers": [
+                {
+                  "text": "attaining Nirvana",
+                  "answer_start": 108
+                }
+              ]
+            },
+            {
+              "id": "56d1e8c3e7d4791d00902466",
+              "question": "What is the first Nidana?",
+              "answers": [
+                {
+                  "text": "ignorance",
+                  "answer_start": 164
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In the Mahayana, the Buddha tends not to be viewed as merely human, but as the earthly projection of a beginningless and endless, omnipresent being (see Dharmakaya) beyond the range and reach of thought. Moreover, in certain Mahayana sutras, the Buddha, Dharma and Sangha are viewed essentially as One: all three are seen as the eternal Buddha himself.",
+          "qas": [
+            {
+              "id": "56d1f2b4e7d4791d009025af",
+              "question": "In the Mahayana, who is thought to be an omnipresent being?",
+              "answers": [
+                {
+                  "text": "Buddha",
+                  "answer_start": 21
+                }
+              ]
+            },
+            {
+              "id": "56d1f2b4e7d4791d009025b0",
+              "question": "Who is thought to be beyond the range and reach of thought?",
+              "answers": [
+                {
+                  "text": "Buddha",
+                  "answer_start": 21
+                }
+              ]
+            },
+            {
+              "id": "56d1f2b4e7d4791d009025b1",
+              "question": "In what sutras are the Buddha, Dharma, and Sangha viewed as One?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In Eastern Buddhism, there is also a distinctive Vinaya and ethics contained within the Mahayana Brahmajala Sutra (not to be confused with the Pali text of that name) for Bodhisattvas, where, for example, the eating of meat is frowned upon and vegetarianism is actively encouraged (see vegetarianism in Buddhism). In Japan, this has almost completely displaced the monastic vinaya, and allows clergy to marry.",
+          "qas": [
+            {
+              "id": "56d23eaeb329da140004ec54",
+              "question": "Distinctive Vinaya and ethics are contained within what sutra?",
+              "answers": [
+                {
+                  "text": "Mahayana Brahmajala",
+                  "answer_start": 88
+                }
+              ]
+            },
+            {
+              "id": "56d23eaeb329da140004ec55",
+              "question": "Bodhisattvas are not encouraged to eat what?",
+              "answers": [
+                {
+                  "text": "meat",
+                  "answer_start": 219
+                }
+              ]
+            },
+            {
+              "id": "56d23eaeb329da140004ec57",
+              "question": "Where is the monastic vinaya displaced and clergy is allowed to marry?",
+              "answers": [
+                {
+                  "text": "Japan",
+                  "answer_start": 317
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Buddhist schools vary on the exact nature of the path to liberation, the importance and canonicity of various teachings and scriptures, and especially their respective practices. Buddhism denies a creator deity and posits that mundane deities such as Mahabrahma are misperceived to be a creator. The foundations of Buddhist tradition and practice are the Three Jewels: the Buddha, the Dharma (the teachings), and the Sangha (the community). Taking \"refuge in the triple gem\" has traditionally been a declaration and commitment to being on the Buddhist path, and in general distinguishes a Buddhist from a non-Buddhist. Other practices are Ten Meritorious Deeds including, giving charity to reduce the greediness; following ethical precepts; renouncing conventional living and becoming a monastic; the development of mindfulness and practice of meditation; cultivation of higher wisdom and discernment; study of scriptures; devotional practices; ceremonies; and in the Mahayana tradition, invocation of buddhas and bodhisattvas.",
+          "qas": [
+            {
+              "id": "56d07602234ae51400d9c2f4",
+              "question": "What are the Three Jewels of the Buddhist tradition?",
+              "answers": [
+                {
+                  "text": "the Buddha, the Dharma (the teachings), and the Sangha (the community)",
+                  "answer_start": 369
+                }
+              ]
+            },
+            {
+              "id": "56d07602234ae51400d9c2f5",
+              "question": "What is one of the Ten Meritorious Deeds of Buddhism?",
+              "answers": [
+                {
+                  "text": "cultivation of higher wisdom and discernment",
+                  "answer_start": 856
+                }
+              ]
+            },
+            {
+              "id": "56d0e34017492d1400aab682",
+              "question": "What other practices do Buddhists adhere to?",
+              "answers": [
+                {
+                  "text": "Ten Meritorious Deeds",
+                  "answer_start": 639
+                }
+              ]
+            },
+            {
+              "id": "56d0e34017492d1400aab683",
+              "question": "What is one of the Ten Meritorious Deeds?",
+              "answers": [
+                {
+                  "text": "renouncing conventional living and becoming a monastic",
+                  "answer_start": 741
+                }
+              ]
+            },
+            {
+              "id": "56d1be69e7d4791d009020fe",
+              "question": "Buddhism denies what kind of deity?",
+              "answers": [
+                {
+                  "text": "creator",
+                  "answer_start": 197
+                }
+              ]
+            },
+            {
+              "id": "56d1be69e7d4791d009020ff",
+              "question": "Of the Ten Meritorious Deeds, giving charity reduces what?",
+              "answers": [
+                {
+                  "text": "greediness",
+                  "answer_start": 701
+                }
+              ]
+            },
+            {
+              "id": "56d1be69e7d4791d00902101",
+              "question": "Invocation of buddhas and bodhisattvas is in what tradition?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 968
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to author Michael Carrithers, while there are good reasons to doubt the traditional account, \"the outline of the life must be true: birth, maturity, renunciation, search, awakening and liberation, teaching, death.\" In writing her biography of the Buddha, Karen Armstrong noted, \"It is obviously difficult, therefore, to write a biography of the Buddha that meets modern criteria, because we have very little information that can be considered historically sound... [but] we can be reasonably confident Siddhatta Gotama did indeed exist and that his disciples preserved the memory of his life and teachings as well as they could.\"[dubious – discuss]",
+          "qas": [
+            {
+              "id": "56d077d6234ae51400d9c2fe",
+              "question": "Who said \"the outline of the life must be true: birth, maturity, renunciation, search, awakening and liberation, teaching, death.\"?",
+              "answers": [
+                {
+                  "text": "Michael Carrithers",
+                  "answer_start": 20
+                }
+              ]
+            },
+            {
+              "id": "56d0f9af17492d1400aab6b5",
+              "question": "What are some of the outlines of life?",
+              "answers": [
+                {
+                  "text": "birth, maturity, renunciation",
+                  "answer_start": 142
+                }
+              ]
+            },
+            {
+              "id": "56d0f9af17492d1400aab6b6",
+              "question": "Who wrote a biography of Buddha?",
+              "answers": [
+                {
+                  "text": "Karen Armstrong",
+                  "answer_start": 265
+                }
+              ]
+            },
+            {
+              "id": "56d0f9af17492d1400aab6b8",
+              "question": "What do some say is Buddha's real name?",
+              "answers": [
+                {
+                  "text": "Siddhatta Gotama",
+                  "answer_start": 512
+                }
+              ]
+            },
+            {
+              "id": "56d0f9af17492d1400aab6b9",
+              "question": "What are the helpers called that helped Buddha?",
+              "answers": [
+                {
+                  "text": "disciples",
+                  "answer_start": 559
+                }
+              ]
+            },
+            {
+              "id": "56d1c3cae7d4791d0090212b",
+              "question": "Who believes \"the outline of the life must be true\" in reference to Buddha?",
+              "answers": [
+                {
+                  "text": "Michael Carrithers",
+                  "answer_start": 20
+                }
+              ]
+            },
+            {
+              "id": "56d1c3cae7d4791d0090212c",
+              "question": "Karen Armstrong wrote a biography on who?",
+              "answers": [
+                {
+                  "text": "the Buddha",
+                  "answer_start": 253
+                }
+              ]
+            },
+            {
+              "id": "56d1c3cae7d4791d0090212d",
+              "question": "Karen Armstrong has said that we can be confident who existed?",
+              "answers": [
+                {
+                  "text": "Siddhatta Gotama",
+                  "answer_start": 512
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "While he searched for enlightenment, Gautama combined the yoga practice of his teacher Kalama with what later became known as \"the immeasurables\".[dubious – discuss] Gautama thus invented a new kind of human, one without egotism.[dubious – discuss] What Thich Nhat Hanh calls the \"Four Immeasurable Minds\" of love, compassion, joy, and equanimity[full citation needed] are also known as brahmaviharas, divine abodes, or simply as four immeasurables.[web 5] Pema Chödrön calls them the \"four limitless ones\". Of the four, mettā or loving-kindness meditation is perhaps the best known.[web 5] The Four Immeasurables are taught as a form of meditation that cultivates \"wholesome attitudes towards all sentient beings.\"[web 6][web 7]",
+          "qas": [
+            {
+              "id": "56d0a987234ae51400d9c404",
+              "question": "During his search for enlightenment, Gautama combined what teachings?",
+              "answers": [
+                {
+                  "text": "the yoga practice of his teacher Kalama with what later became known as \"the immeasurables\"",
+                  "answer_start": 54
+                }
+              ]
+            },
+            {
+              "id": "56d0a987234ae51400d9c405",
+              "question": "What was the new kind of human invented by Gautama?",
+              "answers": [
+                {
+                  "text": "one without egotism",
+                  "answer_start": 209
+                }
+              ]
+            },
+            {
+              "id": "56d0a987234ae51400d9c406",
+              "question": "What are the Four Immeasurable Minds also known as?",
+              "answers": [
+                {
+                  "text": "brahmaviharas, divine abodes, or simply as four immeasurables",
+                  "answer_start": 387
+                }
+              ]
+            },
+            {
+              "id": "56d0a987234ae51400d9c407",
+              "question": "What is the best known of the four immeasurables?",
+              "answers": [
+                {
+                  "text": "mettā or loving-kindness meditation",
+                  "answer_start": 521
+                }
+              ]
+            },
+            {
+              "id": "56d0a987234ae51400d9c408",
+              "question": "The Four Immeasurables are taught as a form of meditation that cultivates what?",
+              "answers": [
+                {
+                  "text": "wholesome attitudes towards all sentient beings",
+                  "answer_start": 666
+                }
+              ]
+            },
+            {
+              "id": "56d1d5e8e7d4791d0090227f",
+              "question": "Gautama combined the yoga practice of what teacher?",
+              "answers": [
+                {
+                  "text": "Kalama",
+                  "answer_start": 87
+                }
+              ]
+            },
+            {
+              "id": "56d1d5e8e7d4791d00902280",
+              "question": "Gautama invented a new kind of human without what?",
+              "answers": [
+                {
+                  "text": "egotism",
+                  "answer_start": 221
+                }
+              ]
+            },
+            {
+              "id": "56d1d5e8e7d4791d00902281",
+              "question": "What are the \"four Immeasurable minds\"?",
+              "answers": [
+                {
+                  "text": "love, compassion, joy, and equanimity",
+                  "answer_start": 309
+                }
+              ]
+            },
+            {
+              "id": "56d1d5e8e7d4791d00902282",
+              "question": "Who calls the four immeasurable minds \"four limitless ones\"?",
+              "answers": [
+                {
+                  "text": "Pema Chödrön",
+                  "answer_start": 457
+                }
+              ]
+            },
+            {
+              "id": "56d1d5e8e7d4791d00902283",
+              "question": "The Four Immeasurables are taught as a form of what?",
+              "answers": [
+                {
+                  "text": "meditation",
+                  "answer_start": 546
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Initially, prajñā is attained at a conceptual level by means of listening to sermons (dharma talks), reading, studying, and sometimes reciting Buddhist texts and engaging in discourse. Once the conceptual understanding is attained, it is applied to daily life so that each Buddhist can verify the truth of the Buddha's teaching at a practical level. Notably, one could in theory attain Nirvana at any point of practice, whether deep in meditation, listening to a sermon, conducting the business of one's daily life, or any other activity.",
+          "qas": [
+            {
+              "id": "56d246e7b329da140004ecce",
+              "question": "Initially prajna is attained at a conceptual level by means of listening to what?",
+              "answers": [
+                {
+                  "text": "sermons",
+                  "answer_start": 77
+                }
+              ]
+            },
+            {
+              "id": "56d246e7b329da140004eccf",
+              "question": "In theory when can one attain Nirvana during practice?",
+              "answers": [
+                {
+                  "text": "at any point",
+                  "answer_start": 394
+                }
+              ]
+            },
+            {
+              "id": "56d246e7b329da140004ecd0",
+              "question": "What can be applied to daily life once it is attained?",
+              "answers": [
+                {
+                  "text": "conceptual understanding",
+                  "answer_start": 194
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "According to Vetter, the description of the Buddhist path may initially have been as simple as the term \"the middle way\". In time, this short description was elaborated, resulting in the description of the eightfold path.",
+          "qas": [
+            {
+              "id": "56d260ee59d6e41400145f2c",
+              "question": "A description of the Buddhist path may have been as simplistic as what term?",
+              "answers": [
+                {
+                  "text": "the middle way",
+                  "answer_start": 105
+                }
+              ]
+            },
+            {
+              "id": "56d260ee59d6e41400145f2d",
+              "question": "The description of buddhism was broadened resulting in what path?",
+              "answers": [
+                {
+                  "text": "eightfold",
+                  "answer_start": 206
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The Sthaviras gave rise to several schools, one of which was the Theravāda school. Originally, these schisms were caused by disputes over vinaya, and monks following different schools of thought seem to have lived happily together in the same monasteries, but eventually, by about 100 CE if not earlier, schisms were being caused by doctrinal disagreements too.",
+          "qas": [
+            {
+              "id": "56d269b759d6e41400145f96",
+              "question": "Who gave rise to the Theravada school?",
+              "answers": [
+                {
+                  "text": "Sthaviras",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "56d269b759d6e41400145f97",
+              "question": "Monks following different schools of thought seem to have lived happily together in the same what?",
+              "answers": [
+                {
+                  "text": "monasteries",
+                  "answer_start": 243
+                }
+              ]
+            },
+            {
+              "id": "56d269b759d6e41400145f98",
+              "question": "By the latest at around 100 CE, schisms were being caused by what type of desagreements?",
+              "answers": [
+                {
+                  "text": "doctrinal",
+                  "answer_start": 333
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Mahayana Buddhism flourished in India from the 5th century CE onwards, during the dynasty of the Guptas. Mahāyāna centres of learning were established, the most important one being the Nālandā University in north-eastern India.",
+          "qas": [
+            {
+              "id": "56d2929e59d6e414001460c9",
+              "question": "What was the most important Mahayana centre of learning?",
+              "answers": [
+                {
+                  "text": "Nālandā University",
+                  "answer_start": 185
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "The Mahayana sutras often claim to articulate the Buddha's deeper, more advanced doctrines, reserved for those who follow the bodhisattva path. That path is explained as being built upon the motivation to liberate all living beings from unhappiness. Hence the name Mahāyāna (lit., the Great Vehicle).",
+          "qas": [
+            {
+              "id": "56d29dd059d6e4140014614a",
+              "question": "What sutras are reserved for those who follow the bodhisattva path?",
+              "answers": [
+                {
+                  "text": "Mahayana",
+                  "answer_start": 4
+                }
+              ]
+            },
+            {
+              "id": "56d29dd059d6e4140014614b",
+              "question": "What does Mahayana mean?",
+              "answers": [
+                {
+                  "text": "the Great Vehicle",
+                  "answer_start": 281
+                }
+              ]
+            },
+            {
+              "id": "56d29dd059d6e4140014614c",
+              "question": "What path is described as being built upon the motivation to liberate all living beings?",
+              "answers": [
+                {
+                  "text": "bodhisattva path",
+                  "answer_start": 126
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "Mahayana Buddhism received significant theoretical grounding from Nagarjuna (perhaps c. 150–250 CE), arguably the most influential scholar within the Mahayana tradition. Nagarjuna's primary contribution to Buddhist philosophy was the systematic exposition of the concept of śūnyatā, or \"emptiness\", widely attested in the Prajñāpāramitā sutras that emerged in his era. The concept of emptiness brings together other key Buddhist doctrines, particularly anatta and dependent origination, to refute the metaphysics of Sarvastivada and Sautrantika (extinct non-Mahayana schools). For Nagarjuna, it is not merely sentient beings that are empty of ātman; all phenomena (dharmas) are without any svabhava (literally \"own-nature\" or \"self-nature\"), and thus without any underlying essence; they are \"empty\" of being independent; thus the heterodox theories of svabhava circulating at the time were refuted on the basis of the doctrines of early Buddhism. Nagarjuna's school of thought is known as the Mādhyamaka. Some of the writings attributed to Nagarjuna made explicit references to Mahayana texts, but his philosophy was argued within the parameters set out by the agamas. He may have arrived at his positions from a desire to achieve a consistent exegesis of the Buddha's doctrine as recorded in the Canon. In the eyes of Nagarjuna the Buddha was not merely a forerunner, but the very founder of the Mādhyamaka system.",
+          "qas": [
+            {
+              "id": "56d1e9ace7d4791d009024b2",
+              "question": "Nagarjuna's main contribution was the exposition of the concept of what?",
+              "answers": [
+                {
+                  "text": "śūnyatā",
+                  "answer_start": 274
+                }
+              ]
+            },
+            {
+              "id": "56d1e9ace7d4791d009024b3",
+              "question": "What does sunyata mean?",
+              "answers": [
+                {
+                  "text": "emptiness",
+                  "answer_start": 287
+                }
+              ]
+            },
+            {
+              "id": "56d1e9ace7d4791d009024b4",
+              "question": "Nagarjuna said that sentient beings are empty of what?",
+              "answers": [
+                {
+                  "text": "ātman",
+                  "answer_start": 643
+                }
+              ]
+            },
+            {
+              "id": "56d1e9ace7d4791d009024b5",
+              "question": "What does dharmas mean?",
+              "answers": [
+                {
+                  "text": "phenomena",
+                  "answer_start": 654
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "context": "In Buddhist practice, it is said that while samatha meditation can calm the mind, only vipassanā meditation can reveal how the mind was disturbed to start with, which is what leads to insight knowledge (jñāna; Pāli ñāṇa) and understanding (prajñā Pāli paññā), and thus can lead to nirvāṇa (Pāli nibbāna). When one is in jhana, all defilements are suppressed temporarily. Only understanding (prajñā or vipassana) eradicates the defilements completely. Jhanas are also states that Arahants abide in order to rest.",
+          "qas": [
+            {
+              "id": "56d2429fb329da140004ec92",
+              "question": "In Buddhism, samatha meditation can calm the what?",
+              "answers": [
+                {
+                  "text": "mind",
+                  "answer_start": 76
+                }
+              ]
+            },
+            {
+              "id": "56d2429fb329da140004ec93",
+              "question": "Vipassana meditation can reveal how the mind was what?",
+              "answers": [
+                {
+                  "text": "disturbed",
+                  "answer_start": 136
+                }
+              ]
+            },
+            {
+              "id": "56d2429fb329da140004ec94",
+              "question": "What is the term for insight knowledge?",
+              "answers": [
+                {
+                  "text": "jñāna",
+                  "answer_start": 203
+                }
+              ]
+            },
+            {
+              "id": "56d2429fb329da140004ec95",
+              "question": "What is the term for understanding?",
+              "answers": [
+                {
+                  "text": "prajñā",
+                  "answer_start": 240
+                }
+              ]
+            },
+            {
+              "id": "56d2429fb329da140004ec96",
+              "question": "What eradicates the defilements completely?",
+              "answers": [
+                {
+                  "text": "understanding",
+                  "answer_start": 225
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

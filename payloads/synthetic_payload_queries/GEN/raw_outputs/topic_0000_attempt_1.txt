@@ -1,0 +1,23 @@
+{
+  "domain": "healthcare and public health",
+  "topic": "Genetic Testing",
+  "questions": [
+    {
+      "question": "Should genetic testing be made mandatory for all newborns?",
+      "support_arguments": [
+        "Mandatory genetic testing for newborns can lead to early detection and intervention for genetic disorders, improving quality of life and reducing the burden on healthcare systems. For instance, early diagnosis of conditions like cystic fibrosis allows for timely medical management, which can prevent complications and reduce hospitalizations, thereby lowering overall healthcare costs.",
+        "Genetic testing can empower parents with knowledge about potential health risks their children might face, enabling them to make informed decisions regarding lifestyle choices and future healthcare planning. This proactive approach can lead to better health outcomes and reduced anxiety for families dealing with genetic conditions.",
+        "Identifying genetic predispositions early can facilitate personalized medicine, where treatments are tailored to individual genetic profiles, potentially increasing efficacy and reducing side effects. This precision in treatment can result in more effective disease management and improved patient satisfaction.",
+        "Mandatory testing ensures that no child is left undiagnosed, which is particularly crucial for rare genetic conditions that might otherwise go unnoticed until symptoms appear. Early identification can prevent delayed diagnoses and the associated complications, leading to better long-term health outcomes.",
+        "Public health initiatives can use the data collected from mandatory genetic testing to develop targeted interventions and preventive measures, contributing to the overall improvement of public health and reducing the incidence of genetic diseases over time."
+      ],
+      "oppose_arguments": [
+        "Forcing genetic testing on newborns without parental consent infringes on personal autonomy and privacy rights. Parents may feel coerced into accepting testing, which could lead to unnecessary stress and anxiety, especially if results are inconclusive or negative.",
+        "The high cost of genetic testing and subsequent treatments can place a significant financial burden on families and healthcare systems, particularly those with limited resources. Mandatory testing could exacerbate healthcare disparities and widen the gap between the rich and poor.",
+        "False positives from genetic testing can lead to unnecessary anxiety and further invasive testing, such as biopsies or amniocentesis, which carry their own risks. This can create a cycle of unnecessary medical interventions and increased healthcare costs.",
+        "There is a risk of genetic discrimination if the results of mandatory testing are shared with employers or insurance companies. This could lead to job loss or denial of coverage based on genetic predispositions, which could have severe social and economic consequences for individuals and families.",
+        "The ethical implications of mandating genetic testing are complex and unresolved. It raises questions about the right to know versus the right to be ignorant, and the potential for misuse of genetic information by governments or corporations, which could have far-reaching societal impacts."
+      ]
+    }
+  ]
+}
